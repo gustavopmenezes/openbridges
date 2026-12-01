@@ -1,0 +1,1732 @@
+{
+  "type": "FeatureCollection",
+  "name": "rota_sc_bauru_bridges",
+  "metadata": {
+    "descricao": "Inventário georreferenciado real das OAEs (pontes e viadutos) da rota São Carlos (EESC-USP) → Bauru (SP-310 → SP-225), acrescido da Ponte Campos Salles (ponto histórico adjacente no Rio Tietê).",
+    "rota_referencia_km": 173.27,
+    "total_features": 39,
+    "total_oaes_na_rota": 38,
+    "total_adjacentes_tiete": 1,
+    "total_confianca_verificada": 17,
+    "total_confianca_estimado_satelite_osm": 22,
+    "fontes": [
+      "OSRM (OpenStreetMap Routing Machine)",
+      "Overpass API / OpenStreetMap",
+      "DER-SP / ARTESP / Eixo SP / Arteris ViaPaulista / EcoNoroeste / ViaRondon",
+      "Marinha do Brasil (Capitania Fluvial do Tietê-Paraná - Roteiro da Hidrovia Tietê-Paraná)",
+      "CONDEPHAAT / Prefeitura de Barra Bonita"
+    ],
+    "gerado_em": "2026-12-01T05:37:43.487490+00:00"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.885645,
+          -22.021016
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-01",
+        "nome": "Ponte sobre o Córrego do Gregório (Saída Centro São Carlos / Av. Alfredo Maffei)",
+        "rodovia": "Via Urbana (Rua São Paulo / Av. Comendador Alfredo Maffei)",
+        "km_rodovia": "Trecho urbano — Centro de São Carlos",
+        "km_rota": 2.78,
+        "municipio": "São Carlos",
+        "curso_agua_ou_obstaculo": "Córrego do Gregório (canalizado)",
+        "orgao_concessionaria": "Prefeitura Municipal de São Carlos",
+        "extensao_m": 14.3,
+        "largura_m": 13.0,
+        "faixas": 2,
+        "tipologia_estrutural": "Ponte em laje/vigas de concreto armado moldado in loco sobre canal urbano",
+        "ano_construcao_ou_duplicacao": "Décadas de 1970–1990 (readequações de macrodrenagem do Córrego do Gregório)",
+        "classe_carga_estimada": "TB-36 / TB-45 (via arterial urbana)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 3,
+        "previsao_manutencao": "Monitoramento de erosão/solapamento em cheias urbanas do Córrego do Gregório, drenagem e recuperação de guarda-corpos.",
+        "solucao_adotada_porque": "Vão curto (~14 m) em ambiente urbano denso: tabuleiro baixo em concreto armado maximiza a seção hidráulica livre em eventos de enxurrada.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.021016,-47.885645",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.021016,-47.885645,180m/data=!3m1!1e3",
+        "lat": -22.021016,
+        "lon": -47.885645,
+        "notas": "Primeira travessia da rota após saída da EESC-USP rumo à SP-310 via Av. Com. Alfredo Maffei / Av. Getúlio Vargas. Trecho sujeito a alagamentos históricos no vale do Gregório.",
+        "adjacente_tiete": false,
+        "pista_dupla": false,
+        "pistas_agrupadas_osm": 1,
+        "extensao_osm_m": 14.3,
+        "osm_ids": [
+          229710362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.848862,
+          -22.065477
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-02",
+        "nome": "Ponte sobre o Córrego do Monjolinho (SP-310 Sul)",
+        "rodovia": "SP-310 / BR-364 (Rodovia Washington Luís)",
+        "km_rodovia": "km 224,7 (estimado por calibração)",
+        "km_rota": 9.97,
+        "municipio": "São Carlos",
+        "curso_agua_ou_obstaculo": "Córrego do Monjolinho (tributário sul)",
+        "orgao_concessionaria": "Eixo SP (trecho SP-310 sul até km 227+800; interface com EcoNoroeste logo ao norte)",
+        "extensao_m": 11.1,
+        "largura_m": 23.6,
+        "faixas": 4,
+        "tipologia_estrutural": "Ponte curta / galeria celular dupla em concreto armado (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Duplicação histórica SP-310 (década de 1970/1980) com revitalizações Centrovias/Eixo SP",
+        "classe_carga_estimada": "TB-36 original / verificada para TB-45 (concessão paulista)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção periódica de juntas, guarda-rodas New Jersey e desobstrução hidráulica dos bueiros/encontros (NBR 9452).",
+        "solucao_adotada_porque": "Vão reduzido (~11 m) sobre córrego de baixa vazão favorece tabuleiro rígido ou célula de concreto armado com manutenção mínima.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.065477,-47.848862",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.065477,-47.848862,180m/data=!3m1!1e3",
+        "lat": -22.065477,
+        "lon": -47.848862,
+        "notas": "No OSM apenas uma das pistas apresenta tag bridge=yes neste ponto, porém a SP-310 opera integralmente em pista dupla (2+2 faixas). A divisa contratual EcoNoroeste / Eixo SP na SP-310 localiza-se no km 227+800, 3 km ao norte.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 1,
+        "extensao_osm_m": 11.1,
+        "osm_ids": [
+          909729197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.843699,
+          -22.07344
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-03",
+        "nome": "Viaduto de Retorno e Acesso Sul de São Carlos (SP-310)",
+        "rodovia": "SP-310 / BR-364 (Rodovia Washington Luís)",
+        "km_rodovia": "km 223,6 (estimado por calibração)",
+        "km_rota": 11.01,
+        "municipio": "São Carlos",
+        "curso_agua_ou_obstaculo": "Passagem inferior / dispositivo de retorno (alça SP-310)",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 42.4,
+        "largura_m": 23.6,
+        "faixas": 4,
+        "tipologia_estrutural": "Viaduto em vigas pré-moldadas de concreto protendido sobre pilares de concreto armado (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Readequação de dispositivos SP-310 (Centrovias / Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Substituição cíclica de juntas de dilatação elastoméricas e inspeção de aparelhos de apoio de neoprene fretado.",
+        "solucao_adotada_porque": "Transposição em desnível para retorno e acesso rural/industrial sem interferir no fluxo expresso da SP-310; vigas pré-moldadas aceleram montagem sobre tráfego.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.073440,-47.843699",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.073440,-47.843699,180m/data=!3m1!1e3",
+        "lat": -22.07344,
+        "lon": -47.843699,
+        "notas": "OAE em pista dupla (4 faixas, 2 tabuleiros paralelos de ~42,4 m no OSM) na saída sul de São Carlos.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 42.4,
+        "osm_ids": [
+          156651135,
+          156651136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.834961,
+          -22.086816
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-04",
+        "nome": "Ponte sobre o Córrego São João / São José (SP-310)",
+        "rodovia": "SP-310 / BR-364 (Rodovia Washington Luís)",
+        "km_rodovia": "km 221,9 (estimado por calibração)",
+        "km_rota": 12.75,
+        "municipio": "São Carlos",
+        "curso_agua_ou_obstaculo": "Córrego São João / São José (sub-bacia do Jacaré-Guaçu)",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 32.7,
+        "largura_m": 23.6,
+        "faixas": 4,
+        "tipologia_estrutural": "Ponte em vigas de concreto armado/protendido em pista dupla (2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-310 (reabilitações Centrovias / Eixo SP)",
+        "classe_carga_estimada": "TB-36 / TB-45",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção de cabeceiras contra erosão pluvial, limpeza de drenos de tabuleiro e proteção de armaduras.",
+        "solucao_adotada_porque": "Vão de ~33 m sobre vale encaixado de córrego tributário da bacia do Jacaré-Guaçu exige superestrutura em vigas longitudinais elevadas.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.086816,-47.834961",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.086816,-47.834961,180m/data=!3m1!1e3",
+        "lat": -22.086816,
+        "lon": -47.834961,
+        "notas": "Mapeada em pista dupla no OSM (extensão 32,7 m). Integra a drenagem da bacia do Rio Jacaré-Guaçu.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 32.7,
+        "osm_ids": [
+          226298346,
+          226298354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.826054,
+          -22.100956
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-05",
+        "nome": "Ponte sobre Córrego Tributário (SP-310 km 220,1 — São Carlos)",
+        "rodovia": "SP-310 / BR-364 (Rodovia Washington Luís)",
+        "km_rodovia": "km 220,1 (estimado por calibração)",
+        "km_rota": 14.56,
+        "municipio": "São Carlos",
+        "curso_agua_ou_obstaculo": "Córrego tributário sem denominação oficial no OSM (sub-bacia local)",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 22.2,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-310 (décadas de 1970–1980; modernizações Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (22.2 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.100956,-47.826054",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.100956,-47.826054,180m/data=!3m1!1e3",
+        "lat": -22.100956,
+        "lon": -47.826054,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [909181932]; 1 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 22.2 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 1,
+        "extensao_osm_m": 22.2,
+        "osm_ids": [
+          909181932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.821304,
+          -22.108396
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-06",
+        "nome": "Ponte sobre Córrego Tributário (SP-310 km 219,1 — São Carlos)",
+        "rodovia": "SP-310 / BR-364 (Rodovia Washington Luís)",
+        "km_rodovia": "km 219,1 (estimado por calibração)",
+        "km_rota": 15.51,
+        "municipio": "São Carlos",
+        "curso_agua_ou_obstaculo": "Córrego tributário sem denominação oficial no OSM (sub-bacia local)",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 33.8,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-310 (décadas de 1970–1980; modernizações Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (33.8 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.108396,-47.821304",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.108396,-47.821304,180m/data=!3m1!1e3",
+        "lat": -22.108396,
+        "lon": -47.821304,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [909181936]; 1 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 33.8 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 1,
+        "extensao_osm_m": 33.8,
+        "osm_ids": [
+          909181936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.814666,
+          -22.118684
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-07",
+        "nome": "Viaduto sobre Estrada Vicinal Rural (SP-310 km 217,8 — São Carlos)",
+        "rodovia": "SP-310 / BR-364 (Rodovia Washington Luís)",
+        "km_rodovia": "km 217,8 (estimado por calibração)",
+        "km_rota": 16.86,
+        "municipio": "São Carlos",
+        "curso_agua_ou_obstaculo": "Passagem sobre estrada vicinal rural",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 20.2,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-310 (décadas de 1970–1980; modernizações Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (20.2 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.118684,-47.814666",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.118684,-47.814666,180m/data=!3m1!1e3",
+        "lat": -22.118684,
+        "lon": -47.814666,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [56063757, 56063759]; 2 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 20.2 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 20.2,
+        "osm_ids": [
+          56063757,
+          56063759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.796739,
+          -22.148072
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-08",
+        "nome": "Ponte sobre o Ribeirão do Feijão (Divisa São Carlos / Itirapina — SP-310)",
+        "rodovia": "SP-310 / BR-364 (Rodovia Washington Luís)",
+        "km_rodovia": "km 214,0 (verificado)",
+        "km_rota": 20.62,
+        "municipio": "Divisa São Carlos / Itirapina",
+        "curso_agua_ou_obstaculo": "Ribeirão do Feijão (formador do Rio Jacaré-Guaçu)",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 33.6,
+        "largura_m": 23.6,
+        "faixas": 4,
+        "tipologia_estrutural": "Ponte rodoviária em vigas de concreto armado/protendido em pista dupla (2 obras paralelas)",
+        "ano_construcao_ou_duplicacao": "Implantação/duplicação SP-310 (décadas de 1970–1980) com conservação contínua Centrovias/Eixo SP",
+        "classe_carga_estimada": "TB-36 original / adequada a TB-45",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Monitoramento de encontros e pilares em área de manancial (Ribeirão do Feijão abastece São Carlos), manutenção de juntas e defensas para contenção de derramamento de cargas perigosas.",
+        "solucao_adotada_porque": "Travessia sobre manancial estratégico em vale aberto (~34 m), demandando vão livre sem interferência excessiva no leito e contenção lateral reforçada.",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.148072,-47.796739",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.148072,-47.796739,180m/data=!3m1!1e3",
+        "lat": -22.148072,
+        "lon": -47.796739,
+        "notas": "Ponto de referência hidrográfico e administrativo (divisa São Carlos–Itirapina, km 214 da SP-310). O Ribeirão do Feijão junta-se ao Rio do Lobo formando o Rio Jacaré-Guaçu.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 33.6,
+        "osm_ids": [
+          226298345,
+          226298349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.786645,
+          -22.170587
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-09",
+        "nome": "Viaduto sobre Passagem Inferior / Talvegue (SP-310 km 211,3 — Itirapina)",
+        "rodovia": "SP-310 / BR-364 (Rodovia Washington Luís)",
+        "km_rodovia": "km 211,3 (estimado por calibração)",
+        "km_rota": 23.33,
+        "municipio": "Itirapina",
+        "curso_agua_ou_obstaculo": "Passagem inferior rural / dispositivo viário ou talvegue (identificado via OSM/satélite)",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 26.5,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-310 (décadas de 1970–1980; modernizações Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (26.5 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.170587,-47.786645",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.170587,-47.786645,180m/data=!3m1!1e3",
+        "lat": -22.170587,
+        "lon": -47.786645,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [226298343, 226298351]; 2 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 26.5 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 26.5,
+        "osm_ids": [
+          226298343,
+          226298351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.783628,
+          -22.177514
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-10",
+        "nome": "Ponte sobre o Córrego das Cobras (SP-310 — Itirapina)",
+        "rodovia": "SP-310 / BR-364 (Rodovia Washington Luís)",
+        "km_rodovia": "km 210,5 (estimado por calibração)",
+        "km_rota": 24.15,
+        "municipio": "Itirapina",
+        "curso_agua_ou_obstaculo": "Córrego das Cobras",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 14.5,
+        "largura_m": 23.6,
+        "faixas": 4,
+        "tipologia_estrutural": "Ponte curta em concreto armado em pista dupla",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-310 (conservação Eixo SP)",
+        "classe_carga_estimada": "TB-36 / TB-45",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Limpeza periódica de drenagem e inspeção rotineira NBR 9452.",
+        "solucao_adotada_porque": "Vão curto (~14,5 m) sobre córrego de planalto em solos arenosos de Itirapina, priorizando proteção de taludes contra erosão.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.177514,-47.783628",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.177514,-47.783628,180m/data=!3m1!1e3",
+        "lat": -22.177514,
+        "lon": -47.783628,
+        "notas": "Localizada cerca de 4 km antes do trevo SP-310/SP-225 em Itirapina.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 1,
+        "extensao_osm_m": 14.5,
+        "osm_ids": [
+          909177649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.810473,
+          -22.24234
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-11",
+        "nome": "Viaduto da SP-225 sobre a Ferrovia Paulista (Itirapina)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Engenheiro Paulo Nilo Romano)",
+        "km_rodovia": "km 96,7 (estimado por calibração)",
+        "km_rota": 34.13,
+        "municipio": "Itirapina",
+        "curso_agua_ou_obstaculo": "Linha Tronco Ferrovia Paulista (Rumo Malha Paulista) e vale adjacente",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 274.1,
+        "largura_m": 22.8,
+        "faixas": 4,
+        "tipologia_estrutural": "Viaduto extenso em múltiplos vãos de vigas pré-moldadas de concreto protendido sobre pilares em pórtico (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Implantação original DER-SP / duplicação SP-225 (anos 2000, Centrovias / atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção de juntas de dilatação em múltiplos vãos, aparelhos de apoio elastoméricos e gabarito ferroviário inferior.",
+        "solucao_adotada_porque": "A transposição oblíqua da ferrovia ativa em Itirapina e o desnível topográfico exigiram viaduto longo (até ~274 m na pista mapeada) com pré-moldados protendidos para evitar interdição ferroviária durante a obra.",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.242340,-47.810473",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.242340,-47.810473,180m/data=!3m1!1e3",
+        "lat": -22.24234,
+        "lon": -47.810473,
+        "notas": "Segunda maior extensão mapeada no OSM em toda a rota (274,1 m em uma pista e 52,4 m no segmento estritamente sobre a ferrovia na pista paralela, refletindo heterogeneidade de mapeamento OSM nas rampas de aproximação).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 274.1,
+        "osm_ids": [
+          219451512,
+          219451513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.816484,
+          -22.245515
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-12",
+        "nome": "Viaduto sobre Acesso Secundário (SP-225 km 97,4 — Itirapina)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Engenheiro Paulo Nilo Romano)",
+        "km_rodovia": "km 97,4 (estimado por calibração)",
+        "km_rota": 34.81,
+        "municipio": "Itirapina",
+        "curso_agua_ou_obstaculo": "Passagem sobre via de acesso secundário",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 39.8,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (início dos anos 2000 — Centrovias; gestão atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (39.8 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.245515,-47.816484",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.245515,-47.816484,180m/data=!3m1!1e3",
+        "lat": -22.245515,
+        "lon": -47.816484,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [295598066, 295598068]; 2 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 39.8 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 39.8,
+        "osm_ids": [
+          295598066,
+          295598068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.836265,
+          -22.250409
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-13",
+        "nome": "Viaduto sobre Passagem Inferior / Talvegue (SP-225 km 99,7 — Itirapina)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Engenheiro Paulo Nilo Romano)",
+        "km_rodovia": "km 99,7 (estimado por calibração)",
+        "km_rota": 37.08,
+        "municipio": "Itirapina",
+        "curso_agua_ou_obstaculo": "Passagem inferior rural / dispositivo viário ou talvegue (identificado via OSM/satélite)",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 49.7,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (início dos anos 2000 — Centrovias; gestão atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (49.7 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.250409,-47.836265",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.250409,-47.836265,180m/data=!3m1!1e3",
+        "lat": -22.250409,
+        "lon": -47.836265,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [175427658, 175427660]; 2 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 49.7 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 49.7,
+        "osm_ids": [
+          175427658,
+          175427660
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.087691,
+          -22.291539
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-14",
+        "nome": "Viaduto sobre Acesso Principal (SP-225 km 126,4 — Brotas)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Engenheiro Paulo Nilo Romano)",
+        "km_rodovia": "km 126,4 (estimado por calibração)",
+        "km_rota": 63.86,
+        "municipio": "Brotas",
+        "curso_agua_ou_obstaculo": "Passagem sobre rodovia / acesso principal",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 33.4,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (início dos anos 2000 — Centrovias; gestão atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (33.4 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.291539,-48.087691",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.291539,-48.087691,180m/data=!3m1!1e3",
+        "lat": -22.291539,
+        "lon": -48.087691,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [154213817, 154213832]; 2 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 33.4 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 33.4,
+        "osm_ids": [
+          154213817,
+          154213832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.10843,
+          -22.283415
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-15",
+        "nome": "Viaduto sobre o Ramal Ferroviário Itirapina–Panorama (Brotas)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Engenheiro Paulo Nilo Romano)",
+        "km_rodovia": "km 128,9 (estimado por calibração)",
+        "km_rota": 66.29,
+        "municipio": "Brotas",
+        "curso_agua_ou_obstaculo": "Ramal Ferroviário Itirapina–Panorama (antiga Cia. Paulista)",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 43.2,
+        "largura_m": 22.8,
+        "faixas": 4,
+        "tipologia_estrutural": "Viaduto em vigas pré-moldadas de concreto protendido (pista dupla, 2 obras paralelas)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (Centrovias, início anos 2000; atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira de juntas, guarda-rodas e drenagem superficial (NBR 9452).",
+        "solucao_adotada_porque": "Passagem superior sobre faixa ferroviária histórica com vão aproximado de 43 m para garantir gabarito e ângulo de esconsidade adequados.",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.283415,-48.108430",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.283415,-48.108430,180m/data=!3m1!1e3",
+        "lat": -22.283415,
+        "lon": -48.10843,
+        "notas": "Localizado no contorno rodoviário de Brotas, pouco antes do acesso principal da cidade e da travessia do Rio Jacaré-Pepira.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 43.2,
+        "osm_ids": [
+          154213819,
+          154213847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.125866,
+          -22.270748
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-16",
+        "nome": "Ponte sobre o Córrego da Lagoa Seca (SP-225 — Brotas)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Engenheiro Paulo Nilo Romano)",
+        "km_rodovia": "km 131,2 (estimado por calibração)",
+        "km_rota": 68.58,
+        "municipio": "Brotas",
+        "curso_agua_ou_obstaculo": "Córrego da Lagoa Seca",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 28.4,
+        "largura_m": 22.8,
+        "faixas": 4,
+        "tipologia_estrutural": "Ponte em vigas de concreto protendido pré-moldado (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (anos 2000, Centrovias / Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Controle de erosão em encontros, limpeza de drenagem e inspeção de juntas.",
+        "solucao_adotada_porque": "Vão único ou em 2 tramos (~28,4 m) padronizado em pré-moldados para agilizar a duplicação da SP-225.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.270748,-48.125866",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.270748,-48.125866,180m/data=!3m1!1e3",
+        "lat": -22.270748,
+        "lon": -48.125866,
+        "notas": "Travessia hídrica em pista dupla no município de Brotas (sub-bacia do Jacaré-Pepira).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 28.4,
+        "osm_ids": [
+          562046800,
+          562046801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.228855,
+          -22.263284
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-17",
+        "nome": "Ponte sobre o Rio Jacaré-Pepira (SP-225 — Brotas)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Engenheiro Paulo Nilo Romano)",
+        "km_rodovia": "km 142,0 (verificado)",
+        "km_rota": 79.42,
+        "municipio": "Brotas",
+        "curso_agua_ou_obstaculo": "Rio Jacaré-Pepira",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 190.8,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "Ponte em múltiplos vãos de vigas pré-moldadas de concreto protendido sobre pilares de concreto armado (pista dupla — 2 pontes paralelas)",
+        "ano_construcao_ou_duplicacao": "Ponte original reforçada/alargada + obra paralela na duplicação SP-225 (Centrovias / Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — reforçada/duplicada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Monitoramento de solapamento de pilares no leito do Rio Jacaré-Pepira, manutenção de juntas de dilatação e inspeção especial quinquenal (NBR 9452).",
+        "solucao_adotada_porque": "A extensa várzea e a calha do Rio Jacaré-Pepira (~191 m de travessia) tornam ideal uma sequência modular de vãos isostáticos/contínuos em vigas protendidas pré-moldadas, minimizando escoramento no rio preservado.",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.263284,-48.228855",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.263284,-48.228855,180m/data=!3m1!1e3",
+        "lat": -22.263284,
+        "lon": -48.228855,
+        "notas": "Principal travessia hídrica entre Itirapina e Jaú (km 142 da SP-225, ~190,8 m na pista oeste e 178,4 m na pista leste no OSM). Rio ícone do ecoturismo de Brotas; a praça de pedágio de Dois Córregos situa-se logo adiante no km 143+800.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 190.8,
+        "osm_ids": [
+          254535356,
+          254535359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.266925,
+          -22.244988
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-18",
+        "nome": "Viaduto sobre Passagem Inferior / Talvegue (SP-225 km 146,8 — Dois Córregos)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Engenheiro Paulo Nilo Romano)",
+        "km_rodovia": "km 146,8 (estimado por calibração)",
+        "km_rota": 84.19,
+        "municipio": "Dois Córregos",
+        "curso_agua_ou_obstaculo": "Passagem inferior rural / dispositivo viário ou talvegue (identificado via OSM/satélite)",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 31.6,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (início dos anos 2000 — Centrovias; gestão atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (31.6 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.244988,-48.266925",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.244988,-48.266925,180m/data=!3m1!1e3",
+        "lat": -22.244988,
+        "lon": -48.266925,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [154211846, 154211889]; 2 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 31.6 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 31.6,
+        "osm_ids": [
+          154211846,
+          154211889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.297653,
+          -22.245727
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-19",
+        "nome": "Viaduto sobre Estrada Vicinal (SP-225 km 150,1 — Dois Córregos)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Engenheiro Paulo Nilo Romano)",
+        "km_rodovia": "km 150,1 (estimado por calibração)",
+        "km_rota": 87.5,
+        "municipio": "Dois Córregos",
+        "curso_agua_ou_obstaculo": "Passagem sobre estrada vicinal / terciária",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 29.0,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (início dos anos 2000 — Centrovias; gestão atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (29.0 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.245727,-48.297653",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.245727,-48.297653,180m/data=!3m1!1e3",
+        "lat": -22.245727,
+        "lon": -48.297653,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [154211841, 154211886]; 2 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 29.0 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 29.0,
+        "osm_ids": [
+          154211841,
+          154211886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.38111,
+          -22.264862
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-20",
+        "nome": "Viaduto de Acesso a Dois Córregos (Via Dr. Fernando de Oliveira Simões — SP-225)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Engenheiro Paulo Nilo Romano)",
+        "km_rodovia": "km 159,6 (estimado por calibração)",
+        "km_rota": 97.02,
+        "municipio": "Dois Córregos",
+        "curso_agua_ou_obstaculo": "Via de Acesso Doutor Fernando de Oliveira Simões (acesso principal a Dois Córregos)",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 35.5,
+        "largura_m": 22.8,
+        "faixas": 4,
+        "tipologia_estrutural": "Viaduto rodoviário em vigas pré-moldadas protendidas (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (Centrovias / Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção de juntas, guarda-rodas e sinalização de gabarito vertical na passagem inferior.",
+        "solucao_adotada_porque": "Eliminação de cruzamento em nível no principal acesso urbano de Dois Córregos (~35,5 m em pista dupla).",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.264862,-48.381110",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.264862,-48.381110,180m/data=!3m1!1e3",
+        "lat": -22.264862,
+        "lon": -48.38111,
+        "notas": "Dispositivo principal de ligação entre a SP-225 e a área urbana de Dois Córregos.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 35.5,
+        "osm_ids": [
+          154206362,
+          154206367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.513752,
+          -22.265769
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-21",
+        "nome": "Viaduto sobre Acesso Secundário (SP-225 km 173,4 — Jaú)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Engenheiro Paulo Nilo Romano)",
+        "km_rodovia": "km 173,4 (estimado por calibração)",
+        "km_rota": 110.86,
+        "municipio": "Jaú",
+        "curso_agua_ou_obstaculo": "Passagem sobre via de acesso secundário",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 32.8,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (início dos anos 2000 — Centrovias; gestão atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (32.8 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.265769,-48.513752",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.265769,-48.513752,180m/data=!3m1!1e3",
+        "lat": -22.265769,
+        "lon": -48.513752,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [154206360, 154206366]; 2 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 32.8 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 32.8,
+        "osm_ids": [
+          154206360,
+          154206366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.540841,
+          -22.25961
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-22",
+        "nome": "Viaduto sobre Avenida Deputado João Lázaro de Almeida Prado (SP-225 km 176,3 — Jaú)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Engenheiro Paulo Nilo Romano)",
+        "km_rodovia": "km 176,3 (estimado por calibração)",
+        "km_rota": 113.74,
+        "municipio": "Jaú",
+        "curso_agua_ou_obstaculo": "Passagem sobre Avenida Deputado João Lázaro de Almeida Prado",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 12.0,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (início dos anos 2000 — Centrovias; gestão atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (12.0 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.259610,-48.540841",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.259610,-48.540841,180m/data=!3m1!1e3",
+        "lat": -22.25961,
+        "lon": -48.540841,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [1058013222, 1058013224]; 2 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 12.0 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 12.0,
+        "osm_ids": [
+          1058013222,
+          1058013224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.550898,
+          -22.256766
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-23",
+        "nome": "Viaduto do Entroncamento SP-225 / SP-255 (Acesso Leste de Jaú)",
+        "rodovia": "SP-255 / SP-225 / BR-369 (Entroncamento Jaú)",
+        "km_rodovia": "km 177,5 (estimado por calibração)",
+        "km_rota": 115.25,
+        "municipio": "Jaú",
+        "curso_agua_ou_obstaculo": "Entroncamento Rod. Eng. Paulo Nilo Romano (SP-225) / Rod. Com. João Ribeiro de Barros (SP-255)",
+        "orgao_concessionaria": "Arteris ViaPaulista / Eixo SP (interface de concessões)",
+        "extensao_m": 74.0,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "Viaduto de interconexão em vigas pré-moldadas de concreto protendido (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Implantação do Contorno Rodoviário de Jaú / duplicação (anos 2000)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção de juntas de dilatação, aparelhos de apoio e reparos de pavimento nas lajes de aproximação.",
+        "solucao_adotada_porque": "Obra de ~74 m em esconsidade acentuada para separar em dois níveis dois grandes corredores rodoviários paulistas (SP-225 e SP-255).",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.256766,-48.550898",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.256766,-48.550898,180m/data=!3m1!1e3",
+        "lat": -22.256766,
+        "lon": -48.550898,
+        "notas": "Marca o início do trecho concorrente pelo Contorno Rodoviário Antônio Prado Galvão de Barros em Jaú (onde também converge a rota alternativa vinda de Araraquara pela SP-255).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 74.0,
+        "osm_ids": [
+          154039547,
+          154052263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.556613,
+          -22.264707
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-24",
+        "nome": "Viaduto Antônio Manoel Caseiro (Contorno de Jaú — SP-255/SP-225)",
+        "rodovia": "SP-255 / SP-225 / BR-369 (Contorno Rodoviário Antônio Prado Galvão de Barros)",
+        "km_rodovia": "km 178,9 (verificado)",
+        "km_rota": 116.32,
+        "municipio": "Jaú",
+        "curso_agua_ou_obstaculo": "Via arterial secundária de acesso urbano a Jaú",
+        "orgao_concessionaria": "Arteris ViaPaulista (interface Eixo SP)",
+        "extensao_m": 50.4,
+        "largura_m": 22.8,
+        "faixas": 4,
+        "tipologia_estrutural": "Viaduto urbano-rodoviário em vigas pré-moldadas protendidas (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Contorno de Jaú (início dos anos 2000)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Conservação de juntas, drenagem e proteção contra colisões em pilares centrais.",
+        "solucao_adotada_porque": "Transposição de acesso urbano de Jaú (~50,4 m) mantendo velocidade diretriz rodoviária no contorno.",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.264707,-48.556613",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.264707,-48.556613,180m/data=!3m1!1e3",
+        "lat": -22.264707,
+        "lon": -48.556613,
+        "notas": "Integra a sequência de 5 OAEs do Contorno Rodoviário Antônio Prado Galvão de Barros (Jaú).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 50.4,
+        "osm_ids": [
+          154052108,
+          154052256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.561043,
+          -22.270964
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-25",
+        "nome": "Viaduto Irmãos Carinhato (Av. Adelina Malpelli Sanzovo — Contorno de Jaú)",
+        "rodovia": "SP-255 / SP-225 / BR-369 (Contorno Rodoviário Antônio Prado Galvão de Barros)",
+        "km_rodovia": "km 179,5 (verificado)",
+        "km_rota": 117.14,
+        "municipio": "Jaú",
+        "curso_agua_ou_obstaculo": "Avenida Adelina Malpelli Sanzovo / Rua Fernando Almeida Prado Júnior",
+        "orgao_concessionaria": "Arteris ViaPaulista (interface Eixo SP)",
+        "extensao_m": 38.5,
+        "largura_m": 22.8,
+        "faixas": 4,
+        "tipologia_estrutural": "Viaduto rodoviário em concreto protendido pré-moldado (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Contorno de Jaú (início dos anos 2000)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Manutenção preventiva de juntas, drenos e revestimento asfáltico.",
+        "solucao_adotada_porque": "Passagem superior de ~38,5 m sobre avenida urbana de Jaú para segregar tráfego local e rodoviário.",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.270964,-48.561043",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.270964,-48.561043,180m/data=!3m1!1e3",
+        "lat": -22.270964,
+        "lon": -48.561043,
+        "notas": "Denominação oficial confirmada em registros viários do Contorno de Jaú (km 179,5).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 38.5,
+        "osm_ids": [
+          328033807,
+          328033813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.566806,
+          -22.279072
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-26",
+        "nome": "Ponte sobre o Rio Jaú / Trevo Ides Baptista Gatto (Contorno de Jaú)",
+        "rodovia": "SP-255 / SP-225 / BR-369 (Contorno Rodoviário Antônio Prado Galvão de Barros)",
+        "km_rodovia": "km 180,5 (verificado)",
+        "km_rota": 118.22,
+        "municipio": "Jaú",
+        "curso_agua_ou_obstaculo": "Rio Jaú e alça viária marginal (Trevo Ides Baptista Gatto)",
+        "orgao_concessionaria": "Arteris ViaPaulista (interface Eixo SP)",
+        "extensao_m": 119.4,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "Ponte-viaduto em múltiplos vãos de vigas pré-moldadas de concreto protendido sobre pilares de concreto armado (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Contorno de Jaú (início dos anos 2000)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Monitoramento de fundações na várzea do Rio Jaú, drenagem pluvial e juntas elastoméricas (NBR 9452).",
+        "solucao_adotada_porque": "A transposição simultânea da calha do Rio Jaú e de vias marginais exigiu estrutura contínua/modular de ~119,4 m em pista dupla.",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.279072,-48.566806",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.279072,-48.566806,180m/data=!3m1!1e3",
+        "lat": -22.279072,
+        "lon": -48.566806,
+        "notas": "Quarta maior OAE da rota (~119,4 m na pista principal e 116,5 m na pista paralela no OSM), no km 180,5 do Contorno de Jaú.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 119.4,
+        "osm_ids": [
+          154052101,
+          154052250
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.577747,
+          -22.288061
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-27",
+        "nome": "Viaduto Giordano Sanzovo (Rua João Ávila Franco — Contorno de Jaú)",
+        "rodovia": "SP-255 / SP-225 / BR-369 (Contorno Rodoviário Antônio Prado Galvão de Barros)",
+        "km_rodovia": "km 181,3 (verificado)",
+        "km_rota": 119.87,
+        "municipio": "Jaú",
+        "curso_agua_ou_obstaculo": "Rua João Ávila Franco / Rua Léo Araújo de Melo",
+        "orgao_concessionaria": "Arteris ViaPaulista (interface Eixo SP)",
+        "extensao_m": 41.2,
+        "largura_m": 22.8,
+        "faixas": 4,
+        "tipologia_estrutural": "Viaduto em vigas pré-moldadas protendidas (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Contorno de Jaú (início dos anos 2000)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção periódica NBR 9452 de juntas, aparelhos de apoio e contenções de aterro.",
+        "solucao_adotada_porque": "Passagem superior (~41,2 m) garantindo continuidade urbana dos bairros periféricos de Jaú sob o contorno.",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.288061,-48.577747",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.288061,-48.577747,180m/data=!3m1!1e3",
+        "lat": -22.288061,
+        "lon": -48.577747,
+        "notas": "Denominação oficial registrada no Contorno de Jaú (km 181,3).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 41.2,
+        "osm_ids": [
+          154052096,
+          154052271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.576449,
+          -22.297099
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-28",
+        "nome": "Viaduto Eugênio Espricigo (Av. Caetano Perlati — Contorno de Jaú)",
+        "rodovia": "SP-255 / SP-225 / BR-369 (Contorno Rodoviário Antônio Prado Galvão de Barros)",
+        "km_rodovia": "km 182,0 (verificado)",
+        "km_rota": 120.88,
+        "municipio": "Jaú",
+        "curso_agua_ou_obstaculo": "Avenida Caetano Perlati / Av. Inácio Curi / Av. Ver. Manoel Galvão",
+        "orgao_concessionaria": "Arteris ViaPaulista / Eixo SP (transição para SP-225 oeste)",
+        "extensao_m": 37.5,
+        "largura_m": 22.8,
+        "faixas": 4,
+        "tipologia_estrutural": "Viaduto em vigas pré-moldadas protendidas (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Contorno de Jaú (início dos anos 2000)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Manutenção de juntas, guarda-rodas e controle de recalque nas lajes de transição.",
+        "solucao_adotada_porque": "Passagem superior (~37,5 m) na saída oeste de Jaú, fechando o anel rodoviário rumo à SP-225/Pederneiras.",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.297099,-48.576449",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.297099,-48.576449,180m/data=!3m1!1e3",
+        "lat": -22.297099,
+        "lon": -48.576449,
+        "notas": "Último grande viaduto do Contorno de Jaú antes da retomada do trecho exclusivo da SP-225 sentido Pederneiras/Bauru.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 37.5,
+        "osm_ids": [
+          400420789,
+          400420790
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.686108,
+          -22.309188
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-29",
+        "nome": "Ponte sobre Córrego da Barra Mansa (SP-225 km 195,0 — Jaú)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Comandante João Ribeiro de Barros)",
+        "km_rodovia": "km 195,0 (estimado por calibração)",
+        "km_rota": 132.8,
+        "municipio": "Jaú",
+        "curso_agua_ou_obstaculo": "Córrego da Barra Mansa",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 10.7,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "Ponte curta / galeria celular em concreto armado (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (início dos anos 2000 — Centrovias; gestão atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão reduzido (10.7 m) permite tabuleiro rígido ou galeria celular em concreto armado com baixo custo de manutenção.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.309188,-48.686108",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.309188,-48.686108,180m/data=!3m1!1e3",
+        "lat": -22.309188,
+        "lon": -48.686108,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [1520920793]; 1 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 10.7 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 1,
+        "extensao_osm_m": 10.7,
+        "osm_ids": [
+          1520920793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.713617,
+          -22.311614
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-30",
+        "nome": "Viaduto sobre Estrada Vicinal (SP-225 km 197,9 — Jaú)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Comandante João Ribeiro de Barros)",
+        "km_rodovia": "km 197,9 (estimado por calibração)",
+        "km_rota": 135.65,
+        "municipio": "Jaú",
+        "curso_agua_ou_obstaculo": "Passagem sobre estrada vicinal / terciária",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 35.1,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (início dos anos 2000 — Centrovias; gestão atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (35.1 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.311614,-48.713617",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.311614,-48.713617,180m/data=!3m1!1e3",
+        "lat": -22.311614,
+        "lon": -48.713617,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [154052099, 154052248]; 2 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 35.1 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 35.1,
+        "osm_ids": [
+          154052099,
+          154052248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.72927,
+          -22.321144
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-31",
+        "nome": "Ponte Prefeito Michel Neme (Ponte sobre o Rio Tietê — SP-225 Jaú–Pederneiras)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Comandante João Ribeiro de Barros)",
+        "km_rodovia": "km 199,8 (verificado — ALESP / DER-SP / Marinha km 25,2 da carta)",
+        "km_rota": 137.59,
+        "municipio": "Divisa Jaú / Pederneiras",
+        "curso_agua_ou_obstaculo": "Rio Tietê / Reservatório de Bariri (Hidrovia Tietê-Paraná)",
+        "orgao_concessionaria": "Eixo SP (rodovia) / Departamento Hidroviário-SEMIL e Marinha do Brasil-CFTP (hidrovia)",
+        "extensao_m": 300.8,
+        "largura_m": 23.6,
+        "faixas": 4,
+        "tipologia_estrutural": "Ponte rodoviária em concreto protendido em pista dupla (2 obras paralelas): vão central navegável em viga-caixão celular / balanço sucessivo (41 m no roteiro hidroviário original; ampliação até ~70 m na obra duplicada) + vãos de aproximação em vigas protendidas sobre tubulões/estacas submersas [reconstituído]",
+        "ano_construcao_ou_duplicacao": "Ponte original DER-SP (interditada em dez/1997 após avarias/choques de barcaças; desmontada a partir de nov/2003); nova ponte duplicada entregue em set/2001 (Centrovias / atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — obra de 2001; original projetada sob TB-36)",
+        "status_projeto": "reconstituido",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Plano prioritário NBR 9452: inspeção subaquática de fundações e dolfins/defensas anticolisão de comboios fluviais, substituição periódica de juntas de dilatação de grande movimentação, desobstrução de drenagem de tabuleiro e monitoramento de fissuração/protensão no vão navegável.",
+        "solucao_adotada_porque": "A travessia da Hidrovia Tietê-Paraná sobre lâmina d'água profunda do Reservatório de Bariri exige pilares escassos, gabarito vertical mínimo de 7,4 m acima da cota 427,50 m.s.n.m. e vão navegável livre (>= 41 m a ~70 m), inviabilizando cimbramento convencional sobre o canal e impondo concreto protendido (balanço sucessivo / pré-moldado protendido) com proteção de pilares contra impacto de barcaças.",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.321144,-48.729270",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.321144,-48.729270,180m/data=!3m1!1e3",
+        "lat": -22.321144,
+        "lon": -48.72927,
+        "notas": "Grande OAE emblemática da rota São Carlos → Bauru (alvo do estudo de reconstituição estrutural preliminar da Frente 3). Extensão medida no OSM sobre o espelho d'água principal: 300,8 m (pista leste) e 297,0 m (pista oeste); registros de imprensa/obra de 2003 citam ~526 m considerando a travessia total com aproximações na calha do reservatório. A praça de pedágio de Jaú fica imediatamente antes, no km 199+400. A ponte ferroviária Ayrosa Galvão situa-se nas proximidades sobre o mesmo reservatório.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 300.8,
+        "osm_ids": [
+          154052122,
+          154052273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.760161,
+          -22.331262
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-32",
+        "nome": "Viaduto sobre a Rodovia Osni Mateus (SP-261 — Pederneiras)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Comandante João Ribeiro de Barros)",
+        "km_rodovia": "km 203,2 (estimado por calibração)",
+        "km_rota": 141.02,
+        "municipio": "Pederneiras",
+        "curso_agua_ou_obstaculo": "Rodovia Osni Mateus (SP-261 — ligação Pederneiras / Macatuba / Lençóis Paulista)",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 38.9,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "Viaduto rodoviário em vigas pré-moldadas de concreto protendido (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (inaugurada em set/2001 — Centrovias; atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira de juntas, aparelhos de apoio e sinalização de altura livre sobre a SP-261.",
+        "solucao_adotada_porque": "Intersecção em dois níveis (~38,9 m) entre duas rodovias estaduais estratégicas (SP-225 e SP-261) logo após o Rio Tietê, atendendo ao acesso do polo multimodal de Pederneiras.",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.331262,-48.760161",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.331262,-48.760161,180m/data=!3m1!1e3",
+        "lat": -22.331262,
+        "lon": -48.760161,
+        "notas": "Localizado 3,4 km a oeste da Ponte Prefeito Michel Neme, próximo ao acesso ao Terminal Intermodal de Pederneiras (Hidrovia Tietê-Paraná + ferrovia + rodovia).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 38.9,
+        "osm_ids": [
+          154052085,
+          154052115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.774642,
+          -22.333776
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-33",
+        "nome": "Viaduto sobre Av. Vicentina Martins Dário / Estrada Saltino (Pederneiras)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Comandante João Ribeiro de Barros)",
+        "km_rodovia": "km 204,7 (estimado por calibração)",
+        "km_rota": 142.54,
+        "municipio": "Pederneiras",
+        "curso_agua_ou_obstaculo": "Avenida Vicentina Martins Dário / Estrada Saltino",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 30.2,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "Viaduto em vigas pré-moldadas protendidas (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (set/2001 — Centrovias / atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Manutenção periódica de juntas, drenagem e guarda-rodas (NBR 9452).",
+        "solucao_adotada_porque": "Passagem superior (~30,2 m) no acesso urbano principal de Pederneiras (próximo ao km 205, onde ocorreu a cerimônia de entrega da duplicação em 2001).",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.333776,-48.774642",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.333776,-48.774642,180m/data=!3m1!1e3",
+        "lat": -22.333776,
+        "lon": -48.774642,
+        "notas": "Região do km 205 da SP-225, marco da solenidade de inauguração da duplicação Jaú–Pederneiras–Bauru em setembro de 2001.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 30.2,
+        "osm_ids": [
+          154052128,
+          154052133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.804276,
+          -22.338646
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-34",
+        "nome": "Viaduto sobre Estrada Vicinal (SP-225 km 207,8 — Pederneiras)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Comandante João Ribeiro de Barros)",
+        "km_rodovia": "km 207,8 (estimado por calibração)",
+        "km_rota": 145.63,
+        "municipio": "Pederneiras",
+        "curso_agua_ou_obstaculo": "Passagem sobre estrada vicinal / terciária",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 33.4,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (início dos anos 2000 — Centrovias; gestão atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (33.4 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.338646,-48.804276",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.338646,-48.804276,180m/data=!3m1!1e3",
+        "lat": -22.338646,
+        "lon": -48.804276,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [154052094, 154052105]; 2 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 33.4 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 33.4,
+        "osm_ids": [
+          154052094,
+          154052105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.822561,
+          -22.34171
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-35",
+        "nome": "Viaduto sobre Passagem Inferior / Talvegue (SP-225 km 209,8 — Pederneiras)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Comandante João Ribeiro de Barros)",
+        "km_rodovia": "km 209,8 (estimado por calibração)",
+        "km_rota": 147.54,
+        "municipio": "Pederneiras",
+        "curso_agua_ou_obstaculo": "Passagem inferior rural / dispositivo viário ou talvegue (identificado via OSM/satélite)",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 46.1,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (início dos anos 2000 — Centrovias; gestão atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (46.1 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.341710,-48.822561",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.341710,-48.822561,180m/data=!3m1!1e3",
+        "lat": -22.34171,
+        "lon": -48.822561,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [154052116, 154052131]; 2 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 46.1 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 46.1,
+        "osm_ids": [
+          154052116,
+          154052131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.830678,
+          -22.342959
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-36",
+        "nome": "Viaduto sobre a Rodovia Vicinal João dos Santos (Pederneiras)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Comandante João Ribeiro de Barros)",
+        "km_rodovia": "km 210,6 (estimado por calibração)",
+        "km_rota": 148.39,
+        "municipio": "Pederneiras",
+        "curso_agua_ou_obstaculo": "Rodovia Vicinal João dos Santos",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 33.4,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "Viaduto em vigas pré-moldadas protendidas (pista dupla)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (2001 — Centrovias / Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira NBR 9452 de juntas e taludes dos encontros.",
+        "solucao_adotada_porque": "Separação em nível (~33,4 m) de vicinal agrícola de escoamento sucroenergético em Pederneiras.",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.342959,-48.830678",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.342959,-48.830678,180m/data=!3m1!1e3",
+        "lat": -22.342959,
+        "lon": -48.830678,
+        "notas": "Pista dupla (4 faixas) em excelente padrão geométrico na SP-225.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 33.4,
+        "osm_ids": [
+          154052089,
+          154052123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.929903,
+          -22.328817
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-37",
+        "nome": "Viaduto sobre Passagem Inferior / Talvegue (SP-225 km 221,0 — Bauru)",
+        "rodovia": "SP-225 / BR-369 (Rodovia Comandante João Ribeiro de Barros)",
+        "km_rodovia": "km 221,0 (estimado por calibração)",
+        "km_rota": 158.75,
+        "municipio": "Bauru",
+        "curso_agua_ou_obstaculo": "Passagem inferior rural / dispositivo viário ou talvegue (identificado via OSM/satélite)",
+        "orgao_concessionaria": "Eixo SP",
+        "extensao_m": 36.7,
+        "largura_m": 23.0,
+        "faixas": 4,
+        "tipologia_estrutural": "OAE em vigas pré-moldadas de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Duplicação SP-225 (início dos anos 2000 — Centrovias; gestão atual Eixo SP)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — rodovia estadual concessionada)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 4,
+        "previsao_manutencao": "Inspeção rotineira anual (NBR 9452), substituição periódica de juntas de dilatação, limpeza de drenagem e monitoramento de taludes/encontros.",
+        "solucao_adotada_porque": "Vão intermediário (36.7 m) típico do padrão DER-SP/concessionárias, resolvido em vigas pré-moldadas sobre encontros em aterro reforçado.",
+        "confianca_dados": "estimado_satelite_osm",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.328817,-48.929903",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.328817,-48.929903,180m/data=!3m1!1e3",
+        "lat": -22.328817,
+        "lon": -48.929903,
+        "notas": "Extraída automaticamente via Overpass OSM (ways [154052083, 154052106]; 2 pista(s) mapeada(s) como bridge no OSM; extensão geodésica OSM = 36.7 m).",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 36.7,
+        "osm_ids": [
+          154052083,
+          154052106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.054005,
+          -22.318651
+        ]
+      },
+      "properties": {
+        "id": "sc-bauru-38",
+        "nome": "Viaduto da Avenida Rodrigues Alves sobre a SP-300 (Rodovia Marechal Rondon — Bauru)",
+        "rodovia": "Av. Rodrigues Alves / SPA 228/225 sobre SP-300 (Rodovia Marechal Rondon)",
+        "km_rodovia": "Acesso urbano de Bauru (cruzamento SP-300 km ~338)",
+        "km_rota": 172.29,
+        "municipio": "Bauru",
+        "curso_agua_ou_obstaculo": "Rodovia Marechal Rondon (SP-300) e vias marginais de Bauru",
+        "orgao_concessionaria": "ViaRondon (SP-300) / Prefeitura de Bauru (Emdurb) — interface com Eixo SP (SPA 228/225)",
+        "extensao_m": 164.4,
+        "largura_m": 21.0,
+        "faixas": 4,
+        "tipologia_estrutural": "Viaduto urbano-rodoviário em múltiplos vãos de concreto protendido (pista dupla — 2 tabuleiros paralelos)",
+        "ano_construcao_ou_duplicacao": "Implantação original SP-300/acesso Bauru com reformas e adequações recentes de marginais (ViaRondon)",
+        "classe_carga_estimada": "TB-45 (NBR 7188 — corredor de acesso pesado a Bauru)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 3,
+        "previsao_manutencao": "Reabilitação periódica de juntas de dilatação, pavimentação sob alto VDM urbano-rodoviário e acompanhamento de reformas de marginais da SP-300.",
+        "solucao_adotada_porque": "Transposição longa (~164,4 m no OSM) sobre o eixo expresso da SP-300 e suas marginais, ligando a chegada da SP-225 diretamente ao eixo estrutural central da Av. Rodrigues Alves (próximo à bacia do Rio Bauru).",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.318651,-49.054005",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.318651,-49.054005,180m/data=!3m1!1e3",
+        "lat": -22.318651,
+        "lon": -49.054005,
+        "notas": "Terceira maior OAE da rota (~164,4 m pista sentido centro e 158,8 m pista sentido rodovia no OSM). Alvo recorrente de intervenções da ViaRondon em conjunto com a Emdurb nas obras das vias marginais da SP-300 em Bauru.",
+        "adjacente_tiete": false,
+        "pista_dupla": true,
+        "pistas_agrupadas_osm": 2,
+        "extensao_osm_m": 164.4,
+        "osm_ids": [
+          184278892,
+          184278893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.561235,
+          -22.500032
+        ]
+      },
+      "properties": {
+        "id": "tiete-adj-campos-salles",
+        "nome": "Ponte Campos Salles (Ponte dos Arcos — Barra Bonita / Igaraçu do Tietê)",
+        "rodovia": "Ligação Urbana / Acesso Histórico Barra Bonita – Igaraçu do Tietê (fora do eixo SP-225)",
+        "km_rodovia": "Adjacente (~27 km a montante na calha do Rio Tietê / ~26 km ao sul de Jaú)",
+        "km_rota": null,
+        "municipio": "Divisa Barra Bonita / Igaraçu do Tietê",
+        "curso_agua_ou_obstaculo": "Rio Tietê (trecho turístico / eclusa de Barra Bonita)",
+        "orgao_concessionaria": "Prefeituras de Barra Bonita e Igaraçu do Tietê / CONDEPHAAT (Patrimônio Tombado)",
+        "extensao_m": 149.6,
+        "largura_m": 6.4,
+        "faixas": 2,
+        "tipologia_estrutural": "Treliça metálica alemã (MAN — Maschinenfabrik Augsburg-Nürnberg) em 3 vãos fixos com vigas semi-parabólicas de 45 m (altura ~6,33 m ao centro) + vão central levadiço ('alçapão') de 12 m sobre pilares de alvenaria/concreto",
+        "ano_construcao_ou_duplicacao": "Inaugurada em 05/03/1915 (idealizada por Campos Salles em 1911; tombada pelo CONDEPHAAT em dez/2015)",
+        "classe_carga_estimada": "Restrita a veículos leves e pedestres (preservação patrimonial; concebida para cargas de 1915)",
+        "status_projeto": "falta-projeto",
+        "nota_sgo_estimada": 3,
+        "previsao_manutencao": "Conservação patrimonial contínua: tratamento anticorrosivo e pintura da treliça metálica rebitada, inspeção de rebites/chapas de nó, restrição rigorosa de peso e monitoramento de pilares históricos.",
+        "solucao_adotada_porque": "Em 1911–1915 o Rio Tietê não possuía barragens nem eclusas e sofria grandes cheias; a estrutura metálica importada da Alemanha (MAN) com trecho central levadiço ('alçapão' de 12 m) substituiu balsas precárias, escoou o café regional até as ferrovias e preservou a navegação de vapores.",
+        "confianca_dados": "verificado",
+        "street_view_url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=-22.500032,-48.561235",
+        "satellite_3d_url": "https://www.google.com/maps/@-22.500032,-48.561235,180m/data=!3m1!1e3",
+        "lat": -22.500032,
+        "lon": -48.561235,
+        "notas": "Ponto de interesse histórico e técnico adjacente no Rio Tietê (marcado com adjacente_tiete=true) incluído na investigação sobre as lendas de pontes do Tietê contadas na região Jaú–Bauru–Barra Bonita. Extensão oficial documentada = 149,6 m (OSM way principal = 162.1 m). Campos Salles faleceu em 1913 antes da inauguração; não há registro histórico de suicídio de engenheiro nesta obra.",
+        "adjacente_tiete": true,
+        "pista_dupla": false,
+        "pistas_agrupadas_osm": 1,
+        "extensao_osm_m": 162.1,
+        "osm_ids": [
+          211561513
+        ]
+      }
+    }
+  ]
+}

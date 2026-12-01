@@ -1,0 +1,3529 @@
+{
+  "professores_set_eesc": [
+    {
+      "nome": "Marcus Vinícius Filiagi Pastore",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Doutor",
+      "status": "ativo",
+      "relevancia_pontes": "direta",
+      "numero_usp": "5912156",
+      "formacao": [
+        "Eng. Civil EESC-USP (2011)",
+        "Mestre em Eng. de Estruturas USP (2015)",
+        "Doutor em Eng. Civil, Imperial College London (2021)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de concreto"
+      ],
+      "disciplinas": [
+        {
+          "codigo": "SET0412",
+          "nome": "Pontes de Concreto",
+          "papel": "docente responsável; professor da turma 2027.1 (ter 13:20-16:00)"
+        },
+        {
+          "codigo": "SET0411",
+          "nome": "Concreto Protendido",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0608",
+          "nome": "Estruturas de Concreto Pré-Moldado",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0634",
+          "nome": "Modelagem Computacional para Estruturas de Concreto",
+          "papel": "docente responsável"
+        }
+      ],
+      "ligacao_com_pontes": "Atual professor de Pontes de Concreto (SET0412): turma 2027.1 no JupiterWeb e turma 2026.2 no material de aula.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+        "https://uspdigital.usp.br/jupiterweb/obterTurma?sgldis=SET0412",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0411",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0608",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0634",
+        "Material de aula SET 412 2026.2 (slides 'Aula 01 - Introdução às pontes-2026', arquivo local do aluno; não publicado)"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Ricardo Carrazedo",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Associado",
+      "status": "ativo",
+      "relevancia_pontes": "direta",
+      "numero_usp": "3354605",
+      "formacao": [
+        "Eng. Civil UNIOESTE (2000)",
+        "Mestre em Eng. de Estruturas USP (2002)",
+        "Doutor em Eng. de Estruturas USP (2005)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de concreto e alvenaria",
+        "Materiais e mecânica dos materiais"
+      ],
+      "disciplinas": [
+        {
+          "codigo": "SET0412",
+          "nome": "Pontes de Concreto",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0605",
+          "nome": "Estruturas de Concreto C",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0634",
+          "nome": "Modelagem Computacional para Estruturas de Concreto",
+          "papel": "docente responsável"
+        }
+      ],
+      "ligacao_com_pontes": "Docente responsável cadastrado em SET0412.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0605",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0634"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Vladimir Guilherme Haach",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Associado",
+      "status": "ativo",
+      "relevancia_pontes": "direta",
+      "numero_usp": "5007497",
+      "formacao": [
+        "Eng. Civil UFPR (2002)",
+        "Mestre em Eng. de Estruturas USP (2005)",
+        "Doutor em Eng. de Estruturas, Universidade do Minho (2009)",
+        "Pós-doutorado USP (2011)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de concreto e alvenaria"
+      ],
+      "disciplinas": [
+        {
+          "codigo": "SET0412",
+          "nome": "Pontes de Concreto",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0411",
+          "nome": "Concreto Protendido",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0409",
+          "nome": "Estruturas de Concreto Armado I",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0410",
+          "nome": "Estruturas de Concreto Armado II",
+          "papel": "docente responsável"
+        }
+      ],
+      "ligacao_com_pontes": "Docente responsável cadastrado em SET0412 e SET0411.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0411",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0409",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0410"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Marcela Novischi Kataoka",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professora Doutora",
+      "status": "ativo",
+      "relevancia_pontes": "direta",
+      "numero_usp": "5352670",
+      "formacao": [
+        "Eng. Civil UFSCar (2004)",
+        "Mestre em Construção Civil UFSCar (2007)",
+        "Doutora em Eng. de Estruturas USP (2011)",
+        "Pós-doutorado USP (2011-2018)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas metálicas",
+        "Estruturas de concreto e alvenaria"
+      ],
+      "disciplinas": [
+        {
+          "codigo": "SET0633",
+          "nome": "Estruturas Mistas de Aço e Concreto",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0608",
+          "nome": "Estruturas de Concreto Pré-Moldado",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0411",
+          "nome": "Concreto Protendido",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0409",
+          "nome": "Estruturas de Concreto Armado I",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0410",
+          "nome": "Estruturas de Concreto Armado II",
+          "papel": "docente responsável"
+        }
+      ],
+      "ligacao_com_pontes": "Pré-moldado, protendido e estruturas mistas (sistemas típicos de superestrutura de ponte).",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20260512003634/https://set.eesc.usp.br/estruturas-metalicas/",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0633",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0608",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0411"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Renato Silva Nicoletti",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Doutor",
+      "status": "ativo",
+      "relevancia_pontes": "direta",
+      "numero_usp": "11028036",
+      "formacao": [
+        "Eng. Civil UFSCar (2019)",
+        "Mestre em Eng. Civil UFSCar (2021)",
+        "Doutor em Eng. Civil UFSCar (2023)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas mistas de aço e concreto",
+        "Estruturas em situação de incêndio",
+        "Pontes mistas de aço e concreto",
+        "Concreto com agregados de resíduos de concreto",
+        "Concreto reforçado com barras de FRP"
+      ],
+      "disciplinas": [
+        {
+          "codigo": "SET0633",
+          "nome": "Estruturas Mistas de Aço e Concreto",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0632",
+          "nome": "Estruturas em Situação de Incêndio",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0605",
+          "nome": "Estruturas de Concreto C",
+          "papel": "docente responsável"
+        }
+      ],
+      "ligacao_com_pontes": "Único docente ativo com 'Pontes mistas de aço e concreto' como linha de pesquisa declarada na página do SET.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0633",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0632",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0605"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Maximiliano Malite",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Titular",
+      "status": "ativo",
+      "relevancia_pontes": "direta",
+      "numero_usp": "66651",
+      "formacao": [
+        "Eng. Civil USP (1988)",
+        "Mestre em Eng. de Estruturas USP (1990)",
+        "Doutor em Eng. de Estruturas USP (1993)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas metálicas"
+      ],
+      "disciplinas": [
+        {
+          "codigo": "SET0622",
+          "nome": "Pontes Metálicas",
+          "papel": "docente responsável; professor da turma 2027.1 (ter 10:10-12:00)"
+        },
+        {
+          "codigo": "SET0417",
+          "nome": "Estruturas Metálicas 1",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0418",
+          "nome": "Estruturas Metálicas 2",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0618",
+          "nome": "Estrutura de Aço em Perfis Formados a Frio",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0610",
+          "nome": "Análise Experimental de Estruturas",
+          "papel": "docente responsável"
+        }
+      ],
+      "ligacao_com_pontes": "Ministra Pontes Metálicas (SET0622). Chefe do SET 2015-2017 (vice 2013-2015).",
+      "obras_referencia": [
+        "MALITE, M. et al. Ponte rodoferroviária sobre o rio Paraná: prova-de-carga. São Carlos: EESC-USP, 1998. Relatório técnico (citado na bibliografia de SET0622).",
+        "GONÇALVES, R. M.; MUNAIAR NETO, J.; SÁLES, J. J.; MALITE, M. Ação do vento nas edificações: teoria e exemplos. São Carlos: EESC-USP, 2007. 138 p.",
+        "SÁLES, J. J.; MUNAIAR NETO, J.; MALITE, M.; DIAS, A. A.; GONÇALVES, R. M. Sistemas estruturais: teoria e exemplos. São Carlos: EESC-USP, 2009.",
+        "SÁLES, J. J.; MUNAIAR NETO, J.; MALITE, M.; DIAS, A. A.; GONÇALVES, R. M. Segurança nas estruturas: teoria e exemplos. São Carlos: EESC-USP, 2010 (2. ed. Elsevier, 2015)."
+      ],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622",
+        "https://uspdigital.usp.br/jupiterweb/obterTurma?sgldis=SET0622",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0417",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0418"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Julio Cesar Molina",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Doutor",
+      "status": "ativo",
+      "relevancia_pontes": "direta",
+      "numero_usp": "5227760",
+      "formacao": [
+        "Eng. Civil UNESP (2001)",
+        "Mestre em Eng. Civil UNESP (2004)",
+        "Doutor em Eng. de Estruturas USP (2008)",
+        "Pós-doutorado Michigan State University (2011)",
+        "Pós-doutorado USP (2012)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de madeira"
+      ],
+      "disciplinas": [
+        {
+          "codigo": "SET0617",
+          "nome": "Pontes de Madeira",
+          "papel": "professor da turma 2027.1 (qua 08:10-10:00); a disciplina não tem docente responsável cadastrado"
+        },
+        {
+          "codigo": "SET0406",
+          "nome": "Estruturas de Madeira",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0615",
+          "nome": "Telhados de Madeira",
+          "papel": "docente responsável"
+        }
+      ],
+      "ligacao_com_pontes": "Atual professor de Pontes de Madeira (SET0617, turma 2027.1).",
+      "obras_referencia": [
+        "CALIL JUNIOR, C.; MOLINA, J. C. Coberturas em estruturas de madeira: exemplos de cálculo. São Paulo: Pini, 2010. 207 p."
+      ],
+      "observacoes": "Provável nome pretendido no pedido como 'Julio Soriano' (que é da FEAGRI-UNICAMP).",
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/",
+        "https://uspdigital.usp.br/jupiterweb/obterTurma?sgldis=SET0617",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0406",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0615"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Francisco Antonio Rocco Lahr",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Titular",
+      "status": "ativo",
+      "relevancia_pontes": "direta",
+      "numero_usp": "2084227",
+      "formacao": [
+        "Eng. Civil EESC-USP (1975)",
+        "Mestre em Eng. de Estruturas USP (1978)",
+        "Doutor em Eng. de Estruturas USP (1983)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de madeira"
+      ],
+      "disciplinas": [
+        {
+          "codigo": "SET0406",
+          "nome": "Estruturas de Madeira",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0615",
+          "nome": "Telhados de Madeira",
+          "papel": "docente responsável"
+        }
+      ],
+      "ligacao_com_pontes": "LaMEM / madeira estrutural. Chefe do SET 1999-2001.",
+      "obras_referencia": [],
+      "observacoes": "A página do SET (out/2026) o lista como 'Professor Titular' sem a marca '(Aposentado)'.",
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20261016063106/https://set.eesc.usp.br/estruturas-de-madeira/",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0406"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Gisele Cristina Antunes Martins",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professora Doutora",
+      "status": "ativo",
+      "relevancia_pontes": "correlata",
+      "formacao": [
+        "Eng. Civil UFOP (2010)",
+        "Mestre em Eng. de Estruturas USP (2012)",
+        "Doutora em Eng. de Estruturas USP (2016)",
+        "Pós-doutorado USP (2017)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de madeira",
+        "Estruturas em situação de incêndio",
+        "Estruturas de armazenamento de grãos"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Madeira estrutural (base para pontes de madeira).",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Davi Fagundes Leal",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Doutor",
+      "status": "ativo",
+      "relevancia_pontes": "direta",
+      "formacao": [
+        "Eng. Civil UFV (2009)",
+        "Mestre em Eng. de Estruturas USP (2011)",
+        "Doutor em Eng. de Estruturas USP (2022)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas metálicas",
+        "Estruturas mistas de aço e concreto",
+        "Estruturas em situação de incêndio"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Estruturas mistas aço-concreto.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Jorge Munaiar Neto",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Associado",
+      "status": "ativo",
+      "relevancia_pontes": "correlata",
+      "formacao": [
+        "Eng. Civil EESC-USP (1988)",
+        "Mestre em Eng. de Estruturas USP (1994)",
+        "Doutor em Eng. de Estruturas USP (1998)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Mecânica das estruturas",
+        "Estruturas metálicas"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Estruturas de aço e mistas (inclusive incêndio). Chefe do SET a partir de jun/2021 segundo o histórico do departamento (vice: Edson Denner Leonel).",
+      "obras_referencia": [
+        "MORI, D. D.; MUNAIAR NETO, J. Flexo-torção: barras de seção aberta e paredes delgadas. 2. ed. São Carlos: EESC-USP, 2017.",
+        "Coautor de 'Ação do vento nas edificações' (2007), 'Sistemas estruturais' (2009) e 'Segurança nas estruturas' (2010)."
+      ],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20260512003634/https://set.eesc.usp.br/estruturas-metalicas/",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Alessandra Lorenzetti de Castro",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professora Doutora",
+      "status": "ativo",
+      "relevancia_pontes": "correlata",
+      "numero_usp": "2252030",
+      "formacao": [
+        "Eng. Civil EESC-USP (2000)",
+        "Doutora (direto) em Ciência e Eng. de Materiais USP (2007)",
+        "Pós-doutorado UFSCar (2008)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Materiais e mecânica dos materiais",
+        "Estruturas de concreto e alvenaria"
+      ],
+      "disciplinas": [
+        {
+          "codigo": "SET0629",
+          "nome": "Patologia e Recuperação das Estruturas de Concreto",
+          "papel": "docente responsável"
+        },
+        {
+          "codigo": "SET0628",
+          "nome": "Tecnologia do Concreto Estrutural",
+          "papel": "docente responsável"
+        }
+      ],
+      "ligacao_com_pontes": "Durabilidade, patologia e recuperação de estruturas de concreto (manutenção de OAE).",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0629",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0628"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Rogério Carrazedo",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Associado",
+      "status": "ativo",
+      "relevancia_pontes": "correlata",
+      "formacao": [
+        "Eng. Civil PUC-PR (2000)",
+        "Mestre em Métodos Numéricos em Engenharia UFPR (2004)",
+        "Doutor em Eng. de Estruturas USP (2009)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de concreto e alvenaria",
+        "Materiais e mecânica dos materiais",
+        "Métodos numéricos"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Humberto Breves Coda",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Titular",
+      "status": "ativo",
+      "relevancia_pontes": "correlata",
+      "formacao": [
+        "Eng. Civil UFSCar (1986)",
+        "Mestre em Eng. de Estruturas USP (1990)",
+        "Doutor em Eng. Civil (Estruturas) USP (1993)",
+        "Pós-doutorado Wessex Institute of Technology (1998) e Universidade de Cambridge (2007)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Métodos numéricos",
+        "Mecânica das estruturas",
+        "Materiais e mecânica dos materiais"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Mecânica computacional (análise não linear de estruturas), área correlata.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Sergio Persival Baroncini Proença",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Titular",
+      "status": "ativo",
+      "relevancia_pontes": "correlata",
+      "formacao": [
+        "Eng. Civil UFPR (1978)",
+        "Mestre em Eng. de Estruturas USP (1981)",
+        "Doutor em Eng. de Estruturas USP (1988)",
+        "Pós-doutorado Politécnico de Milão (1990-1991)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Materiais e mecânica dos materiais",
+        "Métodos numéricos"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Mecânica dos materiais e métodos numéricos. Chefe do SET 2009-2011 (vice 2001-2003 e 2005-2009).",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Edson Denner Leonel",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Associado",
+      "status": "ativo",
+      "relevancia_pontes": "correlata",
+      "formacao": [
+        "Eng. Civil UFMG (2003)",
+        "Mestre em Eng. de Estruturas USP (2006)",
+        "Doutor em Eng. de Estruturas USP (2009)",
+        "Pós-doutorado Université de Nantes (2010) e Durham University (2019-2020)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Mecânica das estruturas",
+        "Materiais e mecânica dos materiais",
+        "Métodos numéricos"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Métodos numéricos e mecânica da fratura, área correlata. Vice-chefe do SET a partir de jun/2021 segundo o histórico do departamento.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Rodrigo Ribeiro Paccola",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Associado",
+      "status": "ativo",
+      "relevancia_pontes": "correlata",
+      "formacao": [
+        "Eng. Civil UNESP (1998)",
+        "Mestre em Eng. Civil UNICAMP (2001)",
+        "Doutor em Eng. de Estruturas USP (2004)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Materiais e mecânica dos materiais",
+        "Métodos numéricos"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Mecânica computacional, área correlata.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "André Teófilo Beck",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Associado",
+      "status": "ativo",
+      "relevancia_pontes": "correlata",
+      "formacao": [
+        "Eng. Mecânico UFRGS (1996)",
+        "Mestre em Eng. Mecânica UFSC (1998)",
+        "Doutor em Eng. Civil, University of Newcastle, Austrália (2003)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Confiabilidade e risco em engenharia de estruturas",
+        "Métodos numéricos",
+        "Mecânica das estruturas"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Confiabilidade estrutural (calibração de normas, avaliação de estruturas existentes).",
+      "obras_referencia": [
+        "BECK, A. T. Confiabilidade e segurança das estruturas. Rio de Janeiro: GEN LTC/Elsevier, 2019 (listado na página de livros do SET)."
+      ],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Adair Roberto Aguiar",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Associado",
+      "status": "ativo",
+      "relevancia_pontes": "periférica",
+      "formacao": [
+        "Eng. Mecânico UFSC (1987)",
+        "Mestre em Eng. Mecânica PUC-Rio (1989)",
+        "Doutor em Mecânica, University of Minnesota (1998)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Materiais e mecânica dos materiais",
+        "Métodos numéricos"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Ayrton Ribeiro Ferreira",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Doutor",
+      "status": "ativo",
+      "relevancia_pontes": "periférica",
+      "formacao": [
+        "Eng. Civil USP (2012)",
+        "Doutor em Eng. de Estruturas USP e em Mecânica dos Materiais, ENS Paris-Saclay (2019)",
+        "Pós-doutorados USP (2019-2021) e Politecnico di Milano (2021-2024)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Métodos numéricos",
+        "Materiais e mecânica dos materiais",
+        "Mecânica das estruturas"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "João Batista de Paiva",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Associado",
+      "status": "ativo",
+      "relevancia_pontes": "periférica",
+      "formacao": [
+        "Eng. Civil USP (1976)",
+        "Mestre USP (1980)",
+        "Doutor USP (1987)",
+        "Pós-doutorado Univ. de Southampton (1992)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Mecânica das estruturas",
+        "Métodos numéricos"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Rodolfo André Kuche Sanches",
+      "categoria": "docente_ativo_set",
+      "cargo_registrado": "Professor Associado",
+      "status": "ativo",
+      "relevancia_pontes": "periférica",
+      "formacao": [
+        "Eng. Civil UNIOESTE (2004)",
+        "Mestre em Eng. de Estruturas USP (2006)",
+        "Doutor em Eng. de Estruturas USP (2011)",
+        "Pós-doutorado Rice University (2017-2018)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Materiais e mecânica dos materiais",
+        "Métodos numéricos"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Mounir Khalil El Debs",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "Professor Titular (Aposentado)",
+      "status": "aposentado",
+      "relevancia_pontes": "direta",
+      "formacao": [
+        "Eng. Civil USP (1972)",
+        "Mestre em Eng. de Estruturas USP (1976)",
+        "Doutor em Eng. de Estruturas USP (1984)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de concreto e alvenaria"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Autor dos textos-base de SET 412 (com T. Takeya) e do livro de pontes com ênfase em pré-moldados (2021). Chefe do SET 2011-2013 (vice 2009-2011). Ainda listado como 'docente envolvido' na linha de concreto (página de 03/2026).",
+      "obras_referencia": [
+        "EL DEBS, M. K. Pontes de concreto com ênfase na aplicação de elementos pré-moldados. 1. ed. São Paulo: Oficina de Textos, 2021. 480 p.",
+        "EL DEBS, M. K. Concreto pré-moldado: fundamentos e aplicações. 2. ed. São Paulo: Oficina de Textos, 2017. 456 p. ISBN 978-85-7975-279-7.",
+        "EL DEBS, M. K.; TAKEYA, T. Introdução às pontes de concreto. Texto provisório de apoio à disciplina SET 412. São Carlos: EESC-USP, 2010 (versão anterior de 2007).",
+        "EL DEBS, M. K.; TAKEYA, T. Pontes de concreto. São Carlos: EESC-USP, 1995 (notas de aula; 'fascículos 1 a 7')."
+      ],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20260315141325/https://set.eesc.usp.br/estruturas-de-concreto-e-alvenaria/",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+        "https://www.deciv.ufscar.br/wp-content/uploads/2026/07/PPC-2025-ECiv-Vers%C3%A3o-Final-Corrigida.pdf"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Ana Lúcia Homce de Cresce El Debs",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "Professora Associada (Aposentada)",
+      "status": "aposentado",
+      "relevancia_pontes": "direta",
+      "formacao": [
+        "Eng. Civil USP (1977)",
+        "Mestre em Eng. de Estruturas USP (1983)",
+        "Doutora em Eng. de Estruturas USP (1990)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de concreto e alvenaria",
+        "Estruturas metálicas (listada na linha)"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Concreto e estruturas mistas. Chefe do SET a partir de jun/2019 (vice 2015-2017).",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20260512003634/https://set.eesc.usp.br/estruturas-metalicas/",
+        "https://web.archive.org/web/20260315141325/https://set.eesc.usp.br/estruturas-de-concreto-e-alvenaria/",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Carlito Calil Junior",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "Professor Titular (Aposentado)",
+      "status": "aposentado",
+      "relevancia_pontes": "direta",
+      "formacao": [
+        "Eng. Civil, Escola de Engenharia de Piracicaba (1975)",
+        "Mestre em Eng. de Estruturas USP (1978)",
+        "Doutor em Engenharia Industrial, Universidade Politécnica da Catalunha (1982)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de madeira",
+        "Mecânica das estruturas",
+        "Materiais e mecânica dos materiais"
+      ],
+      "disciplinas": [
+        {
+          "codigo": "SET0617",
+          "nome": "Pontes de Madeira",
+          "papel": "registrado em 'atividades didáticas' da turma 2027.1 (carga 0 h)"
+        }
+      ],
+      "ligacao_com_pontes": "Primeiro autor do Manual de pontes de madeira (2006) e das notas de aula de pontes de madeira (1997); orientou a tese de Okimoto (2001) e a dissertação de Fonte (2004), que construiu a primeira ponte protendida de madeira da América do Sul. Chefe do SET 2005-2009 (vice 2003-2005).",
+      "obras_referencia": [
+        "CALIL JUNIOR, C. et al. Manual de projeto e construção de pontes de madeira. São Carlos: Suprema, 2006. 252 p. ISBN 85-98156-19-1.",
+        "CALIL JUNIOR, C.; OKIMOTO, F. S. Pontes de madeira. Notas de aula. São Carlos: EESC-USP, 1997. 72 p.",
+        "CALIL JUNIOR, C.; BRITO, L. D. Manual de projeto e construção de estruturas com peças roliças de madeira de reflorestamento. São Carlos: EESC-USP, 2010.",
+        "CALIL JUNIOR, C.; MOLINA, J. C. Coberturas em estruturas de madeira: exemplos de cálculo. São Paulo: Pini, 2010."
+      ],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20261016063106/https://set.eesc.usp.br/estruturas-de-madeira/",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/",
+        "https://uspdigital.usp.br/jupiterweb/obterTurma?sgldis=SET0617",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0617",
+        "https://producaocientifica.eesc.usp.br/producao/2002DO_FernandoSergioOkimoto.pdf",
+        "https://producaocientifica.eesc.usp.br/producao/2004ME_ThalitaFernandesdaFonte.pdf"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Antonio Alves Dias",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "Professor Associado (in memoriam)",
+      "status": "in_memoriam",
+      "relevancia_pontes": "direta",
+      "formacao": [
+        "Eng. Civil EESC-USP (1982)",
+        "Mestre em Eng. de Estruturas USP (1987)",
+        "Doutor em Eng. de Estruturas USP (1994)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de madeira"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Coautor do Manual de projeto e construção de pontes de madeira (2006); linha de madeira do LaMEM.",
+      "obras_referencia": [
+        "CALIL JUNIOR, C.; DIAS, A. A.; GÓES, J. L. N.; CHEUNG, A. B.; STAMATO, G. C.; PIGOZZO, J. C.; OKIMOTO, F. S.; LOGSDON, N. B.; BRAZOLIN, S.; LANA, E. L. Manual de projeto e construção de pontes de madeira. São Carlos: Suprema, 2006.",
+        "CALIL JR., C.; DIAS, A. A. Análise experimental de materiais e estruturas. São Carlos: EESC-USP/LaMEM, 2003 (notas de aula; bibliografia de SET5816)."
+      ],
+      "observacoes": "A página do SET grafa 'in memorian'.",
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20261016063106/https://set.eesc.usp.br/estruturas-de-madeira/",
+        "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/",
+        "https://web.archive.org/web/20260309121906/https://ppgset.eesc.usp.br/catalogo-completo-de-disciplinas/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "José Elias Laier",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "Professor Titular (Aposentado)",
+      "status": "aposentado",
+      "relevancia_pontes": "periférica",
+      "formacao": [
+        "Eng. Civil USP (1971)",
+        "Mestre USP (1975)",
+        "Doutor USP (1978)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Mecânica das estruturas",
+        "Métodos numéricos"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Chefe do SET 1990-1995 e 2001-2003.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Marcio Antonio Ramalho",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "Professor Titular (aposentado)",
+      "status": "aposentado",
+      "relevancia_pontes": "periférica",
+      "formacao": [
+        "Eng. Civil USP (1980)",
+        "Mestre USP (1983)",
+        "Doutor USP (1990)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de concreto e alvenaria",
+        "Mecânica das estruturas"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Alvenaria estrutural. Chefe do SET 2013-2015.",
+      "obras_referencia": [
+        "RAMALHO, M. A.; CORRÊA, M. R. S. Projeto de edifícios de alvenaria estrutural. São Paulo: Pini, 2008."
+      ],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Márcio Roberto Silva Corrêa",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "Professor Associado (aposentado)",
+      "status": "aposentado",
+      "relevancia_pontes": "periférica",
+      "formacao": [
+        "Eng. Civil UFJF (1979)",
+        "Mestre USP (1983)",
+        "Doutor USP (1991)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de concreto e alvenaria",
+        "Métodos numéricos"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Roberto Luiz de Arruda Barbato",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "Professor Associado (Aposentado)",
+      "status": "aposentado",
+      "relevancia_pontes": "periférica",
+      "formacao": [
+        "Eng. Civil Univ. de Uberaba (1966)",
+        "Mestre USP (1972)",
+        "Doutor USP (1975)"
+      ],
+      "linhas_pesquisa_registradas": [],
+      "disciplinas": [],
+      "ligacao_com_pontes": "",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Walter Savassi",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "Professor Titular (Aposentado)",
+      "status": "aposentado",
+      "relevancia_pontes": "correlata",
+      "formacao": [
+        "Eng. Civil USP (1963)",
+        "Doutor USP (1972)"
+      ],
+      "linhas_pesquisa_registradas": [],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Assistente da Cadeira de Estruturas de Concreto desde 1964; chefe do SET 1984-1988.",
+      "obras_referencia": [
+        "SAVASSI, W. Introdução ao método dos elementos finitos em análise linear de estruturas. São Carlos: EESC-USP, 1996."
+      ],
+      "fontes": [
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Toshiaki Takeya",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "aposentado (lista oficial do SET, 2019)",
+      "status": "aposentado",
+      "relevancia_pontes": "direta",
+      "numero_usp": "48320",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [],
+      "disciplinas": [
+        {
+          "codigo": "SET0610",
+          "nome": "Análise Experimental de Estruturas",
+          "papel": "ainda cadastrado como docente responsável no JupiterWeb"
+        }
+      ],
+      "ligacao_com_pontes": "Coautor, com M. K. El Debs, dos textos-base de SET 412 (1995; 2007/2010).",
+      "obras_referencia": [
+        "EL DEBS, M. K.; TAKEYA, T. Introdução às pontes de concreto. São Carlos: EESC-USP, 2010."
+      ],
+      "fontes": [
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0610",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "José Samuel Giongo",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "aposentado (lista oficial do SET, 2019)",
+      "status": "aposentado",
+      "relevancia_pontes": "correlata",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Concreto armado; ainda listado como 'docente envolvido' na linha de concreto e alvenaria (página de 03/2026).",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados",
+        "https://web.archive.org/web/20260315141325/https://set.eesc.usp.br/estruturas-de-concreto-e-alvenaria/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Libânio Miranda Pinheiro",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "aposentado (lista oficial do SET, 2019)",
+      "status": "aposentado",
+      "relevancia_pontes": "correlata",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Concreto armado (área-base de Pontes de Concreto).",
+      "obras_referencia": [],
+      "observacoes": "Disciplinas e obras não verificadas em fonte oficial nesta rodada.",
+      "fontes": [
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "João Bento de Hanai",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "aposentado (lista oficial do SET, 2019)",
+      "status": "aposentado",
+      "relevancia_pontes": "correlata",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Concreto protendido e pré-moldado. Chefe do SET 1995-1997 (vice 1990-1992 e 1997-1999).",
+      "obras_referencia": [
+        "HANAI, J. B. Fundamentos do concreto protendido. São Carlos: EESC-USP, 2005. 110 p. (e-book; bibliografia de CV815/UNICAMP)."
+      ],
+      "fontes": [
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "José Jairo de Sáles",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "aposentado (lista oficial do SET, 2019)",
+      "status": "aposentado",
+      "relevancia_pontes": "direta",
+      "numero_usp": "56490",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [
+        "Estruturas metálicas (por coautoria)"
+      ],
+      "disciplinas": [
+        {
+          "codigo": "SET0622",
+          "nome": "Pontes Metálicas",
+          "papel": "ainda cadastrado como docente responsável no JupiterWeb"
+        }
+      ],
+      "ligacao_com_pontes": "Aço; coautor dos livros didáticos do grupo de metálicas.",
+      "obras_referencia": [
+        "SÁLES, J. J.; MUNAIAR NETO, J.; MALITE, M. Segurança nas estruturas. 2. ed. Rio de Janeiro: Elsevier, 2015."
+      ],
+      "fontes": [
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622",
+        "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Roberto Martins Gonçalves",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "aposentado (lista oficial do SET, 2019)",
+      "status": "aposentado",
+      "relevancia_pontes": "direta",
+      "numero_usp": "2088019",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [
+        "Estruturas metálicas (por coautoria)"
+      ],
+      "disciplinas": [
+        {
+          "codigo": "SET0622",
+          "nome": "Pontes Metálicas",
+          "papel": "ainda cadastrado como docente responsável"
+        },
+        {
+          "codigo": "SET0418",
+          "nome": "Estruturas Metálicas 2",
+          "papel": "ainda cadastrado como docente responsável"
+        }
+      ],
+      "ligacao_com_pontes": "Tese de doutorado sobre inspeção e recuperação de pontes de aço, citada em SET0622 e SET5816.",
+      "obras_referencia": [
+        "GONÇALVES, R. M. Alguns aspectos relativos à inspeção e recuperação de pontes de aço: ênfase em pontes ferroviárias. Tese (Doutorado). São Carlos: EESC-USP, 1992."
+      ],
+      "fontes": [
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622",
+        "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0418",
+        "https://web.archive.org/web/20260309121906/https://ppgset.eesc.usp.br/catalogo-completo-de-disciplinas/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Wilson Sergio Venturini",
+      "categoria": "aposentado_ou_in_memoriam_set",
+      "cargo_registrado": "aposentado (lista do SET, 2019); falecimento noticiado pela Agência FAPESP",
+      "status": "in_memoriam",
+      "relevancia_pontes": "correlata",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [
+        "Método dos elementos de contorno"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Métodos numéricos (MEC). Chefe do SET 1997-1999 e 2003-2005.",
+      "obras_referencia": [
+        "VENTURINI, W. S. Boundary element method in geomechanics. Berlin: Springer-Verlag, 1983 (Lecture Notes in Engineering)."
+      ],
+      "fontes": [
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados",
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/",
+        "https://agencia.fapesp.br/index.php/engenheiro-wilson-venturini-morre-aos-62-anos/12505"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Dante Ângelo Osvaldo Martinelli",
+      "categoria": "historico_set",
+      "cargo_registrado": "aposentado em 1986 (histórico do SET)",
+      "status": "aposentado",
+      "relevancia_pontes": "histórica",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de concreto; análise experimental"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Regente da Cadeira de Estruturas de Concreto (1963), fundador do Laboratório de Estruturas (1958), diretor da EESC; chefe do SET 1975-1980.",
+      "obras_referencia": [
+        "MARTINELLI, D. A. O. Contribuição ao emprego de extensômetros elétricos de resistência no estudo de estruturas. Tese (Doutorado). São Carlos: EESC-USP, 1961 (bibliografia de SET5816)."
+      ],
+      "observacoes": "Falecimento não confirmado em fonte consultada; não afirmar 'in memoriam'.",
+      "fontes": [
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados",
+        "https://web.archive.org/web/20260309121906/https://ppgset.eesc.usp.br/catalogo-completo-de-disciplinas/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Frederico Schiel",
+      "categoria": "historico_set",
+      "cargo_registrado": "aposentado em 1975 como Professor Emérito (histórico do SET)",
+      "status": "aposentado",
+      "relevancia_pontes": "histórica",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [
+        "Ciência das construções"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Regente da Cadeira de Ciência das Construções desde 1955; primeiro chefe do Departamento de Estruturas (1970).",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Hermann Schulte",
+      "categoria": "historico_set",
+      "cargo_registrado": "aposentado em 1976 (histórico do SET)",
+      "status": "aposentado",
+      "relevancia_pontes": "histórica",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [
+        "Estruturas metálicas"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Regente da Cadeira de Estruturas Metálicas (1968), origem do grupo de aço do SET.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "João César Hellmeister",
+      "categoria": "historico_set",
+      "cargo_registrado": "aposentado (lista oficial do SET, 2019)",
+      "status": "aposentado",
+      "relevancia_pontes": "histórica",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de madeira"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Contratado em 1969; levou o SET às estruturas de madeira; Laboratório de Madeiras e Estruturas de Madeira (LaMEM) instalado em 1970.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Ílio Montanari",
+      "categoria": "historico_set",
+      "cargo_registrado": "aposentado (lista oficial do SET, 2019)",
+      "status": "aposentado",
+      "relevancia_pontes": "histórica",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de concreto"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Assistente da Cadeira de Estruturas de Concreto; coordenador da pós-graduação em 1970; chefe do SET 1980-1984 e 1988-1990.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Eddie Mancini",
+      "categoria": "historico_set",
+      "cargo_registrado": "aposentado (lista oficial do SET, 2019)",
+      "status": "aposentado",
+      "relevancia_pontes": "histórica",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [
+        "Estruturas de concreto"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Instrutor (1968) e Professor Assistente (1972) da Cadeira de Estruturas de Concreto.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://web.archive.org/web/20260414152031/https://set.eesc.usp.br/historico/",
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Dagoberto Dario Mori",
+      "categoria": "historico_set",
+      "cargo_registrado": "aposentado (lista oficial do SET, 2019)",
+      "status": "aposentado",
+      "relevancia_pontes": "correlata",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Flexo-torção de barras de paredes delgadas (aço).",
+      "obras_referencia": [
+        "MORI, D. D.; MUNAIAR NETO, J. Flexo-torção: barras de seção aberta e paredes delgadas. 2. ed. São Carlos: EESC-USP, 2017."
+      ],
+      "fontes": [
+        "https://web.archive.org/web/20191228003719/http://www.set.eesc.usp.br/portal/pt/docentes/52-aposentados",
+        "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "Julio Soriano",
+      "categoria": "citado_no_pedido_sem_vinculo_set",
+      "cargo_registrado": "Professor Associado, FEAGRI-UNICAMP",
+      "status": "ativo_em_outra_instituicao",
+      "relevancia_pontes": "correlata",
+      "formacao": [],
+      "linhas_pesquisa_registradas": [
+        "Estruturas mistas concreto-madeira",
+        "Estruturas de madeira",
+        "Concreto armado",
+        "Estruturas metálicas"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Pesquisa em estruturas mistas concreto-madeira e MLC reforçada; livre-docência UNICAMP (2017). Não é docente do SET/EESC.",
+      "obras_referencia": [],
+      "observacoes": "O docente de madeira do SET com prenome Julio é Julio Cesar Molina.",
+      "fontes": [
+        "https://www.escavador.com/sobre/1033923/julio-soriano",
+        "https://bv.fapesp.br/pt/pesquisador/666294/"
+      ],
+      "data_consulta": "2026-12-01"
+    },
+    {
+      "nome": "André Luis Christoforo",
+      "categoria": "citado_no_pedido_sem_vinculo_set",
+      "cargo_registrado": "Professor, Departamento de Engenharia Civil (DECiv) UFSCar",
+      "status": "ativo_em_outra_instituicao",
+      "relevancia_pontes": "correlata",
+      "formacao": [
+        "Doutorado em Engenharia de Estruturas, EESC-USP (2007; programa 18134)"
+      ],
+      "linhas_pesquisa_registradas": [
+        "Mecânica das estruturas",
+        "Estruturas de madeira"
+      ],
+      "disciplinas": [],
+      "ligacao_com_pontes": "Formado no programa de pós do SET, mas docente da UFSCar (antes UFSJ). Não é docente do SET/EESC.",
+      "obras_referencia": [],
+      "fontes": [
+        "https://bv.fapesp.br/pt/pesquisador/686907/",
+        "https://teses.usp.br/teses/disponiveis/18/18134/tde-10042008-092846/"
+      ],
+      "data_consulta": "2026-12-01"
+    }
+  ],
+  "universidades_comparativo": [
+    {
+      "instituicao": "EESC-USP (São Carlos)",
+      "departamento": "SET - Departamento de Engenharia de Estruturas",
+      "curso": "18023 - Engenharia Civil (currículo com início em 01/01/2027; 10 semestres ideais)",
+      "verificacao": "verificado em fonte oficial (JupiterWeb e páginas do SET via Wayback)",
+      "disciplinas_graduacao": [
+        {
+          "codigo": "SET0412",
+          "nome": "Pontes de Concreto",
+          "carater": "obrigatória",
+          "semestre_ideal": 9,
+          "carga_horaria_h": 75,
+          "creditos": "3 aula + 1 trabalho",
+          "docentes": [
+            "Marcus Vinícius Filiagi Pastore",
+            "Ricardo Carrazedo",
+            "Vladimir Guilherme Haach"
+          ],
+          "oferecimento_verificado": "Turma 2027.1: Pastore, ter 13:20-16:00, 28 vagas obrigatórias. 2026.2: Pastore (material de aula).",
+          "ementa_resumo": "Introdução às pontes; ações; sistemas estruturais (viga, pórtico, arco, estaiada, pênsil); seções (laje maciça/vazada, viga T, caixão); aparelhos de apoio, pilares e fundações; esforços na super e infraestrutura (trem-tipo, linhas e superfícies de influência, distribuição de esforços); dimensionamento e detalhamento, inclusive fadiga.",
+          "bibliografia_destaque": [
+            "NBR 6118:2023",
+            "NBR 7187:2021",
+            "NBR 7188:2013 (no JupiterWeb; os slides de 2026.2 já usam a NBR 7188:2024)",
+            "NBR 8681:2003",
+            "El Debs & Takeya (1995) Pontes de concreto",
+            "El Debs (2021) Pontes de concreto com ênfase na aplicação de elementos pré-moldados",
+            "Leonhardt (1979) v. 6",
+            "Pfeil (1979) Pontes em concreto armado"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+            "https://uspdigital.usp.br/jupiterweb/obterTurma?sgldis=SET0412",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N",
+            "Material de aula SET 412 2026.2 (slides 'Aula 01 - Introdução às pontes-2026', arquivo local do aluno; não publicado)"
+          ],
+          "observacoes": "Trabalho prático de 2026.2: anteprojeto de ponte rodoviária de concreto armado em grupos de até 3, com 4 vistos e apresentação."
+        },
+        {
+          "codigo": "SET0411",
+          "nome": "Concreto Protendido",
+          "carater": "obrigatória",
+          "semestre_ideal": 9,
+          "carga_horaria_h": 75,
+          "creditos": "3 aula + 1 trabalho",
+          "docentes": [
+            "Marcela Novischi Kataoka",
+            "Marcus Vinícius Filiagi Pastore",
+            "Vladimir Guilherme Haach"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0411",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        },
+        {
+          "codigo": "SET0409",
+          "nome": "Estruturas de Concreto Armado I",
+          "carater": "obrigatória",
+          "semestre_ideal": 7,
+          "carga_horaria_h": 60,
+          "creditos": "4 aula",
+          "docentes": [
+            "Marcela Novischi Kataoka",
+            "Vladimir Guilherme Haach"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0409",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        },
+        {
+          "codigo": "SET0410",
+          "nome": "Estruturas de Concreto Armado II",
+          "carater": "obrigatória",
+          "semestre_ideal": 8,
+          "carga_horaria_h": 90,
+          "creditos": "4 aula + 1 trabalho",
+          "docentes": [
+            "Marcela Novischi Kataoka",
+            "Vladimir Guilherme Haach"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0410",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        },
+        {
+          "codigo": "SET0417",
+          "nome": "Estruturas Metálicas 1",
+          "carater": "obrigatória",
+          "semestre_ideal": 7,
+          "carga_horaria_h": 45,
+          "creditos": "3 aula",
+          "docentes": [
+            "Maximiliano Malite"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0417",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        },
+        {
+          "codigo": "SET0418",
+          "nome": "Estruturas Metálicas 2",
+          "carater": "obrigatória",
+          "semestre_ideal": 8,
+          "carga_horaria_h": 75,
+          "creditos": "3 aula + 1 trabalho",
+          "docentes": [
+            "Maximiliano Malite",
+            "Roberto Martins Gonçalves (cadastro; aposentado)"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0418",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        },
+        {
+          "codigo": "SET0406",
+          "nome": "Estruturas de Madeira",
+          "carater": "obrigatória",
+          "semestre_ideal": 7,
+          "carga_horaria_h": 60,
+          "creditos": "2 aula + 1 trabalho",
+          "docentes": [
+            "Francisco Antonio Rocco Lahr",
+            "Julio Cesar Molina"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0406",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        },
+        {
+          "codigo": "SET0408",
+          "nome": "Estruturas de Fundações",
+          "carater": "obrigatória",
+          "semestre_ideal": 10,
+          "carga_horaria_h": 30,
+          "creditos": "2 aula",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        },
+        {
+          "codigo": "SET0622",
+          "nome": "Pontes Metálicas",
+          "carater": "optativa livre",
+          "semestre_ideal": 9,
+          "carga_horaria_h": 60,
+          "creditos": "2 aula + 1 trabalho",
+          "docentes": [
+            "José Jairo de Sáles (cadastro; aposentado)",
+            "Maximiliano Malite",
+            "Roberto Martins Gonçalves (cadastro; aposentado)"
+          ],
+          "oferecimento_verificado": "Turma 2027.1: Malite, ter 10:10-12:00, 20 vagas optativa livre.",
+          "ementa_resumo": "Histórico; sistemas (viga reta, treliça, pórtico, arco, suspensas); sistemas construtivos; ações e trens-tipo rodo e ferroviários; dimensionamento pela AASHTO; vigas mistas no tabuleiro (flexão, cortante, enrijecedores); fadiga e redundância; inspeção, manutenção e reforço. Avaliação: projeto de tabuleiro em viga mista.",
+          "bibliografia_destaque": [
+            "AASHTO LRFD (2012)",
+            "AREMA (2009)",
+            "NBR 7188:2013",
+            "NBR 7189:1985 (cancelada em 2015)",
+            "Mason (1976) Pontes metálicas e mistas em viga reta",
+            "Pinho & Bellei (2007) Pontes e viadutos em vigas mistas",
+            "Gonçalves (1992) tese",
+            "Malite et al. (1998) prova de carga",
+            "Siderbrás (1989)",
+            "Harding (1990)",
+            "Meyer (1996)",
+            "Petroski (1995)"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622",
+            "https://uspdigital.usp.br/jupiterweb/obterTurma?sgldis=SET0622",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ],
+          "observacoes": "Bibliografia não cita a NBR 16694:2020 (norma brasileira de pontes de aço e mistas)."
+        },
+        {
+          "codigo": "SET0617",
+          "nome": "Pontes de Madeira",
+          "carater": "optativa livre",
+          "semestre_ideal": 9,
+          "carga_horaria_h": 60,
+          "creditos": "2 aula + 1 trabalho",
+          "docentes": [
+            "nenhum docente responsável cadastrado"
+          ],
+          "oferecimento_verificado": "Turma 2027.1: Julio Cesar Molina, qua 08:10-10:00; Carlito Calil Junior em 'atividades didáticas' (0 h).",
+          "ementa_resumo": "Deficiência da infraestrutura viária; madeiras nativas e de reflorestamento; viabilidade técnica e econômica; pontes em viga (peças roliças, serradas e MLC), em placa protendida, em treliça e em placas mistas de peças roliças com tabuleiro de concreto; preservação, inspeção, manutenção e fundações.",
+          "bibliografia_destaque": [
+            "NBR 7190/1996 [sic] (desatualizada: vigente NBR 7190:2022)",
+            "Calil Jr. & Okimoto (1997) notas de aula",
+            "TBIRC (1991) Timber bridges",
+            "Bakht & Jaeger (1985)",
+            "Anais EBRAMEM I-V"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0617",
+            "https://uspdigital.usp.br/jupiterweb/obterTurma?sgldis=SET0617",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        },
+        {
+          "codigo": "SET0633",
+          "nome": "Estruturas Mistas de Aço e Concreto",
+          "carater": "optativa livre",
+          "semestre_ideal": 8,
+          "carga_horaria_h": 30,
+          "creditos": "2 aula",
+          "docentes": [
+            "Marcela Novischi Kataoka",
+            "Renato Silva Nicoletti"
+          ],
+          "oferecimento_verificado": "Sem oferecimento cadastrado em 01/12/2026.",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0633",
+            "https://uspdigital.usp.br/jupiterweb/obterTurma?sgldis=SET0633"
+          ]
+        },
+        {
+          "codigo": "SET0608",
+          "nome": "Estruturas de Concreto Pré-Moldado",
+          "carater": "optativa livre",
+          "semestre_ideal": 9,
+          "carga_horaria_h": 60,
+          "creditos": "2 aula + 1 trabalho",
+          "docentes": [
+            "Marcela Novischi Kataoka",
+            "Marcus Vinícius Filiagi Pastore"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0608",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        },
+        {
+          "codigo": "SET0610",
+          "nome": "Análise Experimental de Estruturas",
+          "carater": "optativa livre",
+          "semestre_ideal": 8,
+          "carga_horaria_h": 60,
+          "creditos": "2 aula + 1 trabalho",
+          "docentes": [
+            "Maximiliano Malite",
+            "Toshiaki Takeya (cadastro; aposentado)"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0610",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        },
+        {
+          "codigo": "SET0629",
+          "nome": "Patologia e Recuperação das Estruturas de Concreto",
+          "carater": "optativa livre",
+          "semestre_ideal": 6,
+          "carga_horaria_h": 60,
+          "creditos": "2 aula + 1 trabalho",
+          "docentes": [
+            "Alessandra Lorenzetti de Castro"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0629",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        },
+        {
+          "codigo": "SET0634",
+          "nome": "Modelagem Computacional para Estruturas de Concreto",
+          "carater": "optativa livre",
+          "semestre_ideal": 9,
+          "carga_horaria_h": 60,
+          "creditos": "2 aula + 1 trabalho",
+          "docentes": [
+            "Marcus Vinícius Filiagi Pastore",
+            "Ricardo Carrazedo"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0634",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        },
+        {
+          "codigo": "SET0614",
+          "nome": "Laboratório de Madeiras e de Estruturas de Madeira",
+          "carater": "optativa livre",
+          "semestre_ideal": 4,
+          "carga_horaria_h": 60,
+          "creditos": "2 aula + 1 trabalho",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        },
+        {
+          "codigo": "SET0613",
+          "nome": "Formas e Cimbramentos de Madeira",
+          "carater": "optativa livre",
+          "semestre_ideal": 8,
+          "carga_horaria_h": 60,
+          "creditos": "2 aula + 1 trabalho",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N"
+          ]
+        }
+      ],
+      "pos_graduacao": {
+        "programa": "Engenharia Civil (Engenharia de Estruturas) - PPGSET/EESC",
+        "achado": "O catálogo completo (snapshot 09/03/2026) tem 41 disciplinas e nenhuma com 'Pontes' no título.",
+        "disciplinas_correlatas": [
+          "SET5816 Análise Experimental de Estruturas (provas de carga; cita Gonçalves 1992 e Harding 1990)",
+          "SET5978 Estruturas Mistas de Aço e Concreto",
+          "SET5981 Dimensionamento e Verificação de Estruturas de Concreto pela Teoria da Plasticidade",
+          "SET5847 Dinâmica das Estruturas",
+          "SET5854 Complementos de Dinâmica das Estruturas",
+          "SET5878 Instabilidade dos Elementos Estruturais de Aço",
+          "SET5855 Flexo-Torção",
+          "SET5923 Propriedades de Resistência e de Rigidez de Peças Estruturais de Madeira",
+          "SET5977 Estruturas em Situação de Incêndio",
+          "SET5915 Confiabilidade Estrutural",
+          "SET5952 Confiabilidade Estrutural Avançada",
+          "SET5976 Internet das Coisas Aplicada ao Monitoramento da Saúde Estrutural",
+          "SET5974 Sistemas de Construção Híbridos e Compostos Não Normalizados"
+        ],
+        "fontes": [
+          "https://web.archive.org/web/20260309121906/https://ppgset.eesc.usp.br/catalogo-completo-de-disciplinas/"
+        ]
+      },
+      "observacoes": [
+        "É a única das três paulistas com três disciplinas com 'Pontes' no título: concreto (obrigatória), metálicas e madeira (optativas).",
+        "A grade prevê certificado de especialidade em Engenharia de Estruturas para quem cursar ao menos 16 créditos-aula do conjunto de optativas.",
+        "O campo 'docente responsável' do JupiterWeb mantém aposentados (Sáles, Gonçalves, Takeya); quem leciona foi conferido nas turmas 2027.1."
+      ],
+      "fontes": [
+        "https://uspdigital.usp.br/jupiterweb/jupDisciplinaLista?codcg=18&pfxdisval=SET&tipo=D",
+        "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=18&codcur=18023&codhab=0&tipo=N",
+        "https://web.archive.org/web/20261021044059/https://set.eesc.usp.br/docentes/"
+      ],
+      "professores_referencia": [],
+      "laboratorio": null
+    },
+    {
+      "instituicao": "Escola Politécnica da USP",
+      "departamento": "PEF - Departamento de Engenharia de Estruturas e Geotécnica",
+      "curso": "Engenharia Civil (habilitação no curso 3022/3023; grade 2027)",
+      "verificacao": "verificado em fonte oficial (JupiterWeb e página de docentes do PEF)",
+      "disciplinas_graduacao": [
+        {
+          "codigo": "PEF3404",
+          "nome": "Pontes e Grandes Estruturas",
+          "carater": "período ideal 8 na habilitação Engenharia Civil (lista de requisitos); caráter obrigatório não explícito na grade 2027",
+          "semestre_ideal": 8,
+          "carga_horaria_h": 60,
+          "creditos": "2 aula + 1 trabalho",
+          "docentes": [
+            "Rui Nobhiro Oyamada",
+            "Ruy Marcelo de Oliveira Pauletti"
+          ],
+          "oferecimento_verificado": "Sem oferecimento em 2027.1 (consulta 01/12/2026).",
+          "ementa_resumo": "Disciplina de concepção, não de projeto: sistemas estruturais; história e classificação das pontes; ações; meso e infraestrutura (vinculação, rigidez de apoios, distribuição longitudinal, P-Delta); edifícios altos e especiais; estruturas mistas; membranas, cascas delgadas e reticuladas.",
+          "bibliografia_destaque": [
+            "Fusco (1976) Fundamentos do projeto estrutural",
+            "Leonhardt & Mönnig (1977)",
+            "Pfeil, Pontes de concreto armado",
+            "Mason, Pontes de concreto armado e protendido",
+            "Mathivat & Ferroux",
+            "Montoya et al. (2009)",
+            "Margarido (2003)",
+            "obras de cascas e membranas"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3404",
+            "https://uspdigital.usp.br/jupiterweb/listarCursosRequisitos?coddis=PEF3404",
+            "https://uspdigital.usp.br/jupiterweb/obterTurma?sgldis=PEF3404"
+          ],
+          "observacoes": "Código anterior com o mesmo nome: PEF2404 Pontes e Grandes Estruturas (2003; responsável cadastrado: Kalil José Skaf)."
+        },
+        {
+          "codigo": "PEF3523",
+          "nome": "Tópicos Avançados em Pontes",
+          "carater": "optativa eletiva (Trilha Especialização em Engenharia Estrutural e Geotécnica)",
+          "semestre_ideal": 9,
+          "carga_horaria_h": 60,
+          "creditos": "4 aula",
+          "docentes": [
+            "Kalil José Skaf",
+            "Rui Nobhiro Oyamada"
+          ],
+          "oferecimento_verificado": "Turma 2027.1: Oyamada, qui 09:20-11:00 e sex 07:30-09:10, 25 vagas.",
+          "ementa_resumo": "Seções celulares (análise longitudinal e transversal); obras executadas por fases (redistribuição por fluência); balanços sucessivos e controle de flechas; estaiadas (forças de implantação nos estais); lançamentos incrementais; cimbramentos móveis.",
+          "bibliografia_destaque": [
+            "Fusco (1976)",
+            "Leonhardt & Mönnig (1977)",
+            "Montoya et al. (2009)",
+            "Pfeil",
+            "Mason",
+            "Mathivat & Ferroux"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3523",
+            "https://uspdigital.usp.br/jupiterweb/obterTurma?sgldis=PEF3523",
+            "https://uspdigital.usp.br/jupiterweb/listarCursosRequisitos?coddis=PEF3523",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=3&codcur=3023&codhab=3000&tipo=N"
+          ]
+        },
+        {
+          "codigo": "PEF2404",
+          "nome": "Pontes e Grandes Estruturas (código antigo)",
+          "carater": "código anterior (ativação 2003); o atual é PEF3404",
+          "semestre_ideal": null,
+          "carga_horaria_h": 60,
+          "creditos": null,
+          "docentes": [
+            "Kalil José Skaf"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF2404"
+          ]
+        },
+        {
+          "codigo": "PEF3402",
+          "nome": "Estruturas de Aço",
+          "carater": "obrigatória",
+          "semestre_ideal": 7,
+          "carga_horaria_h": 75,
+          "creditos": null,
+          "docentes": [
+            "Eduardo de Morais Barreto Campello"
+          ],
+          "oferecimento_verificado": "Turmas 2027.1 obrigatórias (EC-3).",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3402",
+            "https://uspdigital.usp.br/jupiterweb/listarCursosRequisitos?coddis=PEF3402",
+            "https://uspdigital.usp.br/jupiterweb/obterTurma?sgldis=PEF3402"
+          ]
+        },
+        {
+          "codigo": "PEF3303",
+          "nome": "Estruturas de Concreto I",
+          "carater": "obrigatória",
+          "semestre_ideal": 6,
+          "carga_horaria_h": 60,
+          "creditos": null,
+          "docentes": [
+            "Januário Pellegrino Neto",
+            "Túlio Nogueira Bittencourt"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3303",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=3&codcur=3023&codhab=3000&tipo=N"
+          ]
+        },
+        {
+          "codigo": "PEF3403",
+          "nome": "Estruturas de Concreto II",
+          "carater": "obrigatória",
+          "semestre_ideal": null,
+          "carga_horaria_h": 60,
+          "creditos": null,
+          "docentes": [
+            "Januário Pellegrino Neto",
+            "Túlio Nogueira Bittencourt"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3403"
+          ]
+        },
+        {
+          "codigo": "PEF3525",
+          "nome": "Tópicos Especiais em Estruturas de Concreto",
+          "carater": "optativa eletiva",
+          "semestre_ideal": 9,
+          "carga_horaria_h": 60,
+          "creditos": null,
+          "docentes": [
+            "Cláudius de Sousa Barbosa",
+            "Henrique Campelo Gomes",
+            "Januário Pellegrino Neto",
+            "Luís Antônio Guimarães Bitencourt Júnior"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3525",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=3&codcur=3023&codhab=3000&tipo=N"
+          ]
+        },
+        {
+          "codigo": "PEF3503",
+          "nome": "Diagnóstico, Recuperação e Reforço de Estruturas",
+          "carater": "optativa eletiva",
+          "semestre_ideal": 9,
+          "carga_horaria_h": 60,
+          "creditos": null,
+          "docentes": [
+            "Cláudius de Sousa Barbosa",
+            "Januário Pellegrino Neto",
+            "Leila Cristina Meneghetti Valverdes"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3503",
+            "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=3&codcur=3023&codhab=3000&tipo=N"
+          ]
+        },
+        {
+          "codigo": "PEF3530",
+          "nome": "Estruturas de Madeiras: Projeto e Análise",
+          "carater": "não confirmado na grade",
+          "semestre_ideal": null,
+          "carga_horaria_h": 60,
+          "creditos": null,
+          "docentes": [
+            "Leila Cristina Meneghetti Valverdes",
+            "Marcelo José Bianco",
+            "Ruy Marcelo de Oliveira Pauletti"
+          ],
+          "oferecimento_verificado": "Ativação 15/07/2026; sem oferecimento em 2027.1.",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3530",
+            "https://uspdigital.usp.br/jupiterweb/obterTurma?sgldis=PEF3530"
+          ]
+        },
+        {
+          "codigo": "PEF3508",
+          "nome": "Tópicos Especiais em Geotecnia Ambiental",
+          "carater": "optativa eletiva",
+          "semestre_ideal": 10,
+          "carga_horaria_h": 30,
+          "creditos": null,
+          "docentes": [
+            "Maria Eugênia Gimenez Boscov"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3508"
+          ],
+          "observacoes": "Citada no pedido como disciplina de pontes: não é."
+        },
+        {
+          "codigo": "PEF3512",
+          "nome": "Trabalho de Formatura em Projeto Estrutural e Geotécnico II",
+          "carater": "trabalho de formatura",
+          "semestre_ideal": null,
+          "carga_horaria_h": 90,
+          "creditos": null,
+          "docentes": [
+            "Ruy Marcelo de Oliveira Pauletti"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3512"
+          ],
+          "observacoes": "Citada no pedido como disciplina de pontes: é TCC de projeto estrutural/geotécnico."
+        }
+      ],
+      "professores_referencia": [
+        {
+          "nome": "Rui Nobhiro Oyamada",
+          "situacao": "no quadro do PEF; leciona PEF3523 em 2027.1; responsável por PEF3404",
+          "fontes": [
+            "https://sites.usp.br/pef/docentes/",
+            "https://uspdigital.usp.br/jupiterweb/obterTurma?sgldis=PEF3523"
+          ]
+        },
+        {
+          "nome": "Kalil José Skaf",
+          "situacao": "no quadro do PEF; responsável por PEF3523 e PEF2404",
+          "fontes": [
+            "https://sites.usp.br/pef/docentes/",
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3523"
+          ]
+        },
+        {
+          "nome": "Ruy Marcelo de Oliveira Pauletti",
+          "situacao": "no quadro do PEF; responsável por PEF3404 (parte de membranas e cascas)",
+          "fontes": [
+            "https://sites.usp.br/pef/docentes/",
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3404"
+          ]
+        },
+        {
+          "nome": "Fernando Rebouças Stucchi",
+          "situacao": "no quadro do PEF; pesquisa em pontes celulares (interação flexão-cortante em almas de caixão, 2001); cargo e disciplinas atuais não confirmados",
+          "fontes": [
+            "https://sites.usp.br/pef/docentes/",
+            "https://repositorio.usp.br/item/002126161"
+          ]
+        },
+        {
+          "nome": "Túlio Nogueira Bittencourt",
+          "situacao": "no quadro do PEF; responsável por PEF3303/PEF3403",
+          "fontes": [
+            "https://sites.usp.br/pef/docentes/",
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3403"
+          ]
+        },
+        {
+          "nome": "Valério da Silva Almeida",
+          "situacao": "no quadro do PEF; disciplinas de pontes não confirmadas",
+          "fontes": [
+            "https://sites.usp.br/pef/docentes/"
+          ]
+        },
+        {
+          "nome": "Péricles Brasiliense Fusco",
+          "situacao": "não consta do quadro atual do PEF; status (aposentado/in memoriam) não confirmado; obra citada em PEF3404/PEF3523",
+          "fontes": [
+            "https://sites.usp.br/pef/docentes/",
+            "https://bv.fapesp.br/pt/pesquisador/807/",
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3404"
+          ]
+        },
+        {
+          "nome": "João Cyro André",
+          "situacao": "não consta do quadro atual do PEF; aparece em material da PEF3401 (08/2023); status não confirmado",
+          "fontes": [
+            "https://sites.usp.br/pef/docentes/",
+            "https://edisciplinas.usp.br/mod/resource/view.php?id=4951914"
+          ]
+        }
+      ],
+      "observacoes": [
+        "Na Poli, pontes entram numa disciplina de concepção de 60 h (PEF3404) e numa eletiva avançada de 60 h (PEF3523). Não há disciplina de pontes metálicas nem de madeira.",
+        "Códigos do pedido conferidos: PEF3404 existe e é de pontes; PEF3508 e PEF3512 não são."
+      ],
+      "fontes": [
+        "https://uspdigital.usp.br/jupiterweb/jupDisciplinaLista?codcg=3&pfxdisval=PEF&tipo=D",
+        "https://uspdigital.usp.br/jupiterweb/listarGradeCurricular?codcg=3&codcur=3023&codhab=3000&tipo=N",
+        "https://sites.usp.br/pef/docentes/"
+      ],
+      "pos_graduacao": null,
+      "laboratorio": null
+    },
+    {
+      "instituicao": "UNICAMP",
+      "departamento": "FECFAU - DES (Departamento de Estruturas, criado em 1995; 17 docentes)",
+      "curso": "12 - Engenharia Civil (Integral), catálogo 2026",
+      "verificacao": "verificado em fonte oficial (catálogo DAC 2026 e páginas da FECFAU)",
+      "disciplinas_graduacao": [
+        {
+          "codigo": "CV817",
+          "nome": "Estruturas de Pontes",
+          "carater": "obrigatória (núcleo comum)",
+          "semestre_ideal": 8,
+          "carga_horaria_h": 30,
+          "creditos": "2",
+          "docentes": [
+            "não confirmado"
+          ],
+          "oferecimento_verificado": "Oferecida em períodos pares (2º semestre).",
+          "ementa_resumo": "Pontes: definições, nomenclatura, classificação. Ações em pontes de concreto: longarinas, transversinas e lajes. (15 h teóricas + 15 h práticas; pré-requisito parcial CV716.)",
+          "bibliografia_destaque": [
+            "NBR 7187 (2021)",
+            "'NBR-7189' (2013) [erro de catálogo: o título citado é o da NBR 7188:2013; a NBR 7189 é ferroviária e foi cancelada em 2015]",
+            "NBR 8681 (2003)",
+            "Leonhardt (1979) v. 6",
+            "Rüsch (1965) Berechnungstafeln für rechtwinklige Fahrbahnplatten",
+            "Pfeil (1979)",
+            "Marchetti (2008)"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/curriculo.html",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/sugestao.html"
+          ]
+        },
+        {
+          "codigo": "CV815",
+          "nome": "Estruturas de Concreto Protendido",
+          "carater": "obrigatória (núcleo comum)",
+          "semestre_ideal": 8,
+          "carga_horaria_h": 30,
+          "creditos": "2",
+          "docentes": [
+            "não confirmado"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "Protensão; materiais e sistemas; ELS e ELU; perdas; traçado de cabos; cisalhamento.",
+          "bibliografia_destaque": [
+            "NBR 6118 (2014)",
+            "NBR 7483 (2020)",
+            "Cholfe & Bonilha (2018)",
+            "Souza & Migliore Jr. (2021)",
+            "Carvalho (2017)",
+            "Hanai (2005)"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/sugestao.html"
+          ]
+        },
+        {
+          "codigo": "CV716",
+          "nome": "Estruturas de Concreto Armado I",
+          "carater": "obrigatória",
+          "semestre_ideal": 7,
+          "carga_horaria_h": 60,
+          "creditos": "4",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/sugestao.html"
+          ]
+        },
+        {
+          "codigo": "CV816",
+          "nome": "Estruturas de Concreto Armado II",
+          "carater": "obrigatória",
+          "semestre_ideal": 8,
+          "carga_horaria_h": 60,
+          "creditos": "4",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/sugestao.html"
+          ]
+        },
+        {
+          "codigo": "CV717",
+          "nome": "Estruturas Metálicas",
+          "carater": "obrigatória",
+          "semestre_ideal": 7,
+          "carga_horaria_h": 60,
+          "creditos": "4",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "Aço e produtos; tração, compressão, flexão, flexão composta, ligações; noções de elementos mistos e incêndio.",
+          "bibliografia_destaque": [
+            "NBR 8800:2008 (desatualizada: vigente NBR 8800:2024)",
+            "NBR 14323:2013",
+            "Fakury, Silva & Caldas (2016)",
+            "Pfeil & Pfeil (2009)",
+            "Andrade & Vellasco (2016)",
+            "Salmon, Johnson & Malhas (2009)",
+            "Queiroz, Pimenta & Mata (2001)",
+            "Sáles, Munaiar Neto & Malite (2015)",
+            "Silva (2001)"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/sugestao.html"
+          ]
+        },
+        {
+          "codigo": "CV614",
+          "nome": "Estruturas de Madeira",
+          "carater": "obrigatória",
+          "semestre_ideal": 6,
+          "carga_horaria_h": 30,
+          "creditos": "2",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "Madeira como material sustentável; NBR 7190; MLC e CLT; ligações.",
+          "bibliografia_destaque": [
+            "NBR 7190 (2022)",
+            "Eurocode 5 parte 1-1 (2004)",
+            "Wood Handbook FPL-GTR-190 (2010)",
+            "Calil Jr. et al. (Elsevier, 2019)",
+            "CLT Handbook (2019)",
+            "Vilela (2020)"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/sugestao.html"
+          ]
+        },
+        {
+          "codigo": "CV092",
+          "nome": "Instabilidade e Flexo-Torção em Elementos de Estruturas Metálicas",
+          "carater": "eletiva",
+          "semestre_ideal": null,
+          "carga_horaria_h": 45,
+          "creditos": "3",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/curriculo.html"
+          ]
+        },
+        {
+          "codigo": "CV912",
+          "nome": "Estruturas Metálicas Compostas de Chapas Dobradas",
+          "carater": "eletiva",
+          "semestre_ideal": null,
+          "carga_horaria_h": 45,
+          "creditos": "3",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/curriculo.html"
+          ]
+        },
+        {
+          "codigo": "CV913",
+          "nome": "Estruturas Metálicas dos Edifícios Industriais",
+          "carater": "eletiva",
+          "semestre_ideal": null,
+          "carga_horaria_h": 45,
+          "creditos": "3",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/curriculo.html"
+          ]
+        },
+        {
+          "codigo": "CV910",
+          "nome": "Estruturas de Concreto Armado III",
+          "carater": "eletiva",
+          "semestre_ideal": null,
+          "carga_horaria_h": 30,
+          "creditos": "2",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/curriculo.html"
+          ]
+        },
+        {
+          "codigo": "CV921",
+          "nome": "Superestrutura Ferroviária",
+          "carater": "eletiva",
+          "semestre_ideal": null,
+          "carga_horaria_h": 45,
+          "creditos": "3",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/curriculo.html"
+          ]
+        }
+      ],
+      "professores_referencia": [
+        {
+          "nome": "Cilmar Donizeti Basaglia",
+          "situacao": "chefe do DES (mandato 20/12/2024-19/12/2026)",
+          "fontes": [
+            "https://www.fecfau.unicamp.br/departamentos/des/"
+          ]
+        },
+        {
+          "nome": "Thomaz Eduardo Teixeira Buttignol",
+          "situacao": "vice-chefe do DES",
+          "fontes": [
+            "https://www.fecfau.unicamp.br/departamentos/des/"
+          ]
+        },
+        {
+          "nome": "Leandro Mouta Trautwein",
+          "situacao": "membro eleito do conselho do DES",
+          "fontes": [
+            "https://www.fecfau.unicamp.br/departamentos/des/"
+          ]
+        },
+        {
+          "nome": "Gustavo Henrique Siqueira",
+          "situacao": "membro suplente do conselho do DES",
+          "fontes": [
+            "https://www.fecfau.unicamp.br/departamentos/des/"
+          ]
+        },
+        {
+          "nome": "Nathan Shauer",
+          "situacao": "membro eleito do conselho do DES",
+          "fontes": [
+            "https://www.fecfau.unicamp.br/departamentos/des/"
+          ]
+        },
+        {
+          "nome": "Nilson Tadeu Mascia",
+          "situacao": "área Estruturas na página de docentes (madeira)",
+          "fontes": [
+            "https://www.fecfau.unicamp.br/docentes/"
+          ]
+        },
+        {
+          "nome": "Luiz Carlos de Almeida",
+          "situacao": "área Estruturas na página de docentes",
+          "fontes": [
+            "https://www.fecfau.unicamp.br/docentes/"
+          ]
+        },
+        {
+          "nome": "Isaias Vizotto",
+          "situacao": "área Estruturas na página de docentes",
+          "fontes": [
+            "https://www.fecfau.unicamp.br/docentes/"
+          ]
+        }
+      ],
+      "observacoes": [
+        "Docente de CV817 não confirmado em fonte oficial.",
+        "Bloco principal de docentes da área Estruturas na página da FECFAU: Carla Neves Costa, Cilmar Donizeti Basaglia, Gustavo Henrique Siqueira, Hugo Luiz Oliveira, Isaias Vizotto, Leandro Mouta Trautwein, Leandro Palermo Júnior, Luiz Carlos de Almeida, Nathan Shauer, Nilson Tadeu Mascia, Philippe Remy Bernard Devloo, Rafaella Moreira Lima Gondim, Saulo José de Castro Almeida, Thiago Dias dos Santos, Thomaz Eduardo Teixeira Buttignol. Outros nomes da área (ex.: Armando Lopes Moreno Junior, João Alberto Venegas Requena, Vinicius Fernando Arcaro) aparecem em blocos posteriores sem rótulo legível; status não afirmado.",
+        "Pontes ocupam 30 h (2 créditos) obrigatórias, com foco em ações e esforços em longarina, transversina e laje de pontes de concreto."
+      ],
+      "fontes": [
+        "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/curriculo.html",
+        "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/cursos/12g/sugestao.html",
+        "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+        "https://www.fecfau.unicamp.br/departamentos/des/",
+        "https://www.fecfau.unicamp.br/docentes/"
+      ],
+      "pos_graduacao": null,
+      "laboratorio": null
+    },
+    {
+      "instituicao": "UFSCar (DECiv)",
+      "curso": "Engenharia Civil - PPC 2025",
+      "verificacao": "verificado em fonte oficial (PPC 2025)",
+      "disciplinas_graduacao": [
+        {
+          "codigo": "(sem código no PPC)",
+          "nome": "Estruturas de Pontes",
+          "carater": "optativa",
+          "semestre_ideal": 9,
+          "carga_horaria_h": 60,
+          "creditos": "60 h teóricas",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "Conceitos, tipologias, materiais e sistemas; ações e modelos de análise; projeto e detalhamento de uma ponte mista de aço e concreto e de uma ponte de concreto em viga reta; apoios, pilares e fundações; trabalho em equipe.",
+          "bibliografia_destaque": [
+            "El Debs (2021)",
+            "Marchetti (2. ed., 2018)",
+            "Pfeil (1990)",
+            "Pinho (2007) IBS/CBCA"
+          ],
+          "fontes": [
+            "https://www.deciv.ufscar.br/wp-content/uploads/2026/07/PPC-2025-ECiv-Vers%C3%A3o-Final-Corrigida.pdf"
+          ],
+          "observacoes": "Requisitos: Estruturas de Concreto 2 e Estruturas de Aço 1."
+        }
+      ],
+      "professores_referencia": [
+        {
+          "nome": "Roberto Chust Carvalho",
+          "situacao": "vinculado à UFSCar (CCET) no último projeto FAPESP; ensino de concreto armado e protendido; cargo atual não confirmado",
+          "obras": [
+            "CARVALHO, R. C. Estruturas em concreto protendido: pré-tração, pós-tração, cálculo e detalhamento. 2. ed. São Paulo: Pini, 2017. 448 p."
+          ],
+          "fontes": [
+            "https://bv.fapesp.br/pt/pesquisador/3210/",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ]
+        }
+      ],
+      "observacoes": [
+        "É a única grade do comparativo que pede projeto de ponte mista aço-concreto na mesma disciplina da ponte de concreto."
+      ],
+      "departamento": "DECiv - Departamento de Engenharia Civil",
+      "fontes": [
+        "https://www.deciv.ufscar.br/wp-content/uploads/2026/07/PPC-2025-ECiv-Vers%C3%A3o-Final-Corrigida.pdf",
+        "https://bv.fapesp.br/pt/pesquisador/3210/",
+        "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+      ],
+      "pos_graduacao": null,
+      "laboratorio": null
+    },
+    {
+      "instituicao": "UNESP Bauru (FEB, Departamento de Engenharia Civil)",
+      "curso": "Engenharia Civil",
+      "verificacao": "verificado na página e no programa da disciplina (2º sem. 2019)",
+      "disciplinas_graduacao": [
+        {
+          "codigo": "2134",
+          "nome": "Pontes",
+          "carater": "não confirmado",
+          "semestre_ideal": null,
+          "carga_horaria_h": null,
+          "creditos": null,
+          "docentes": [
+            "Paulo Sérgio dos Santos Bastos"
+          ],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "Concepção; aspectos hidrológicos e hidráulicos; aspectos geométricos (comprimento e vãos); linhas de influência; ações, distribuição transversal e envoltórias; pontes de duas vigas e de várias vigas.",
+          "bibliografia_destaque": [
+            "Leonhardt (1979)",
+            "Marchetti (2008)",
+            "Mason (1977)",
+            "O'Connor (1975)",
+            "Pfeil (3. ed., 1983)",
+            "Vasconcelos (2. ed., 2012) Pontes brasileiras",
+            "Barker & Puckett (2006)",
+            "apostila El Debs & Takeya",
+            "Manuais DNIT/IPR 698 e 709",
+            "manuais FHWA"
+          ],
+          "fontes": [
+            "https://wwwp.feb.unesp.br/pbastos/pag_pontes.htm",
+            "https://wwwp.feb.unesp.br/pbastos/pontes/Programa.pdf"
+          ]
+        }
+      ],
+      "observacoes": [
+        "UNESP Ilha Solteira não verificada nesta rodada."
+      ],
+      "departamento": "Departamento de Engenharia Civil, Faculdade de Engenharia de Bauru",
+      "professores_referencia": [
+        {
+          "nome": "Paulo Sérgio dos Santos Bastos",
+          "situacao": "professor da disciplina 2134 Pontes (página e programa de 2019)",
+          "fontes": [
+            "https://wwwp.feb.unesp.br/pbastos/pag_pontes.htm",
+            "https://wwwp.feb.unesp.br/pbastos/pontes/Programa.pdf"
+          ]
+        }
+      ],
+      "fontes": [
+        "https://wwwp.feb.unesp.br/pbastos/pag_pontes.htm",
+        "https://wwwp.feb.unesp.br/pbastos/pontes/Programa.pdf"
+      ],
+      "pos_graduacao": null,
+      "laboratorio": null
+    },
+    {
+      "instituicao": "UFRGS (DECIV / PPGEC / LEME)",
+      "curso": "Engenharia Civil",
+      "verificacao": "parcial (plano de ensino 2020/1 por busca; laboratório verificado)",
+      "disciplinas_graduacao": [
+        {
+          "codigo": "não confirmado",
+          "nome": "Pontes",
+          "carater": "não confirmado",
+          "semestre_ideal": 10,
+          "carga_horaria_h": null,
+          "creditos": null,
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "Plano de ensino 2020/1 (ensino remoto) indica etapa 10 e conteúdo com tabuleiro, deformações, esforços horizontais em pilares, pontes em aço e em concreto protendido.",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://www.ufrgs.br/comgradcivil/?mdocs-file=1292"
+          ],
+          "observacoes": "Documento não baixado (conexão recusada); código e carga horária não confirmados."
+        }
+      ],
+      "laboratorio": {
+        "nome": "LEME - Laboratório de Ensaios e Modelos Estruturais",
+        "fundacao": 1974,
+        "coordenacao": "Prof.ª Ângela Gaio Graeff",
+        "pontes": "Histórico de vistorias de viadutos e pontes de Porto Alegre e inspeções da Ponte Internacional Mauá e da ponte rodoferroviária sobre o rio Tocantins.",
+        "fontes": [
+          "https://www.ufrgs.br/leme/"
+        ]
+      },
+      "departamento": "DECIV - Departamento de Engenharia Civil",
+      "professores_referencia": [
+        {
+          "nome": "Ângela Gaio Graeff",
+          "situacao": "coordenação do LEME",
+          "fontes": [
+            "https://www.ufrgs.br/leme/"
+          ]
+        }
+      ],
+      "observacoes": [],
+      "fontes": [
+        "https://www.ufrgs.br/comgradcivil/?mdocs-file=1292",
+        "https://www.ufrgs.br/leme/"
+      ],
+      "pos_graduacao": null
+    },
+    {
+      "instituicao": "UFRJ / COPPE",
+      "verificacao": "não verificado nesta rodada",
+      "observacoes": [
+        "Não foi possível confirmar em fonte oficial disciplina, código ou docentes de pontes (busca sobre Michèle Pfeil e Programa de Engenharia Civil sem resultado conclusivo). Pendente."
+      ],
+      "departamento": "não verificado",
+      "curso": "não verificado",
+      "disciplinas_graduacao": [],
+      "professores_referencia": [],
+      "fontes": [],
+      "pos_graduacao": null,
+      "laboratorio": null
+    },
+    {
+      "instituicao": "ETH Zürich (benchmark internacional)",
+      "curso": "MSc Civil Engineering - Major in Structural Engineering",
+      "verificacao": "verificado no catálogo oficial (VVZ)",
+      "disciplinas_graduacao": [
+        {
+          "codigo": "101-0138-00L",
+          "nome": "Bridge Design",
+          "carater": "eletiva (W) do major em estruturas; também em 'Project Based Courses'",
+          "semestre_ideal": null,
+          "carga_horaria_h": null,
+          "creditos": "6 ECTS; 4G",
+          "docentes": [
+            "W. Kaufmann"
+          ],
+          "oferecimento_verificado": "Semestre de primavera 2026 (2026S).",
+          "ementa_resumo": "Do projeto conceitual à construção, para todos os materiais: superestrutura e vigas, apoios e vinculação, mesoestrutura, arcos, pórticos, vigas especiais, pontes estaiadas e pênseis; dimensionamento à mão e com software; métodos construtivos; grandes projetistas; palestras de projetistas da indústria.",
+          "bibliografia_destaque": [
+            "Menn, C. Prestressed Concrete Bridges. Birkhäuser, 1990",
+            "Hirt, M.; Lebet, J.-P. Steel Bridges. EPFL Press, 2013"
+          ],
+          "fontes": [
+            "https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?lerneinheitId=198243&semkez=2026S&ansicht=KATALOGDATEN&lang=en"
+          ],
+          "observacoes": "Pré-requisitos: teoria das estruturas, estruturas de aço (com mistas) e concreto estrutural (com protendido) do BSc."
+        }
+      ],
+      "departamento": "D-BAUG - Department of Civil, Environmental and Geomatic Engineering (não conferido nesta rodada)",
+      "professores_referencia": [
+        {
+          "nome": "W. Kaufmann",
+          "situacao": "professor de 101-0138-00L Bridge Design (2026S)",
+          "fontes": [
+            "https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?lerneinheitId=198243&semkez=2026S&ansicht=KATALOGDATEN&lang=en"
+          ]
+        }
+      ],
+      "observacoes": [],
+      "fontes": [
+        "https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?lerneinheitId=198243&semkez=2026S&ansicht=KATALOGDATEN&lang=en"
+      ],
+      "pos_graduacao": null,
+      "laboratorio": null
+    },
+    {
+      "instituicao": "MIT (benchmark internacional)",
+      "curso": "Course 1 - Civil and Environmental Engineering",
+      "verificacao": "verificado no catálogo oficial",
+      "disciplinas_graduacao": [
+        {
+          "codigo": "1.562",
+          "nome": "Structural Design Project I",
+          "carater": "pós-graduação (G), outono",
+          "semestre_ideal": null,
+          "carga_horaria_h": null,
+          "creditos": "3-0-9 units",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "Projeto em equipe de uma estrutura de grande vão: concepção, análise avançada, métodos construtivos, cálculo simplificado validando simulações.",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://catalog.mit.edu/subjects/1/"
+          ]
+        },
+        {
+          "codigo": "1.582",
+          "nome": "Design of Steel Structures",
+          "carater": "pós-graduação (G); não oferecida regularmente",
+          "semestre_ideal": null,
+          "carga_horaria_h": null,
+          "creditos": "3-0-9 units",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "Inclui pontes entre os sistemas estudados (edifícios, grandes vãos, pontes, mastros e torres), vigas de alma cheia e ligações.",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://catalog.mit.edu/subjects/1/"
+          ]
+        },
+        {
+          "codigo": "1.054/1.541",
+          "nome": "Mechanics and Design of Concrete Structures",
+          "carater": "graduação/pós",
+          "semestre_ideal": null,
+          "carga_horaria_h": null,
+          "creditos": "3-0-9 units",
+          "docentes": [],
+          "oferecimento_verificado": "",
+          "ementa_resumo": "",
+          "bibliografia_destaque": [],
+          "fontes": [
+            "https://catalog.mit.edu/subjects/1/"
+          ]
+        }
+      ],
+      "observacoes": [
+        "O MIT não tem disciplina dedicada a pontes no catálogo do Course 1; o tema aparece em projeto de grandes vãos e em aço."
+      ],
+      "departamento": "Department of Civil and Environmental Engineering",
+      "professores_referencia": [],
+      "fontes": [
+        "https://catalog.mit.edu/subjects/1/"
+      ],
+      "pos_graduacao": null,
+      "laboratorio": null
+    }
+  ],
+  "bibliografia_por_tema": {
+    "concreto_armado_protendido": {
+      "livros_e_apostilas": [
+        {
+          "referencia": "EL DEBS, M. K. Pontes de concreto com ênfase na aplicação de elementos pré-moldados. 1. ed. São Paulo: Oficina de Textos, 2021. 480 p.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0412 (EESC)",
+            "Estruturas de Pontes (UFSCar, PPC 2025)"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+            "https://www.deciv.ufscar.br/wp-content/uploads/2026/07/PPC-2025-ECiv-Vers%C3%A3o-Final-Corrigida.pdf"
+          ],
+          "observacoes": "Página da editora não consultada; confirmado em duas ementas oficiais."
+        },
+        {
+          "referencia": "EL DEBS, M. K.; TAKEYA, T. Introdução às pontes de concreto. Texto provisório de apoio à disciplina SET 412. São Carlos: EESC-USP, 2010 (versão anterior 2007).",
+          "tipo": "apostila",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0412 (slides 2026.2)",
+            "UNESP Bauru 2134 (texto de apoio, versão 2007)"
+          ],
+          "fontes": [
+            "https://wwwp.feb.unesp.br/pbastos/pontes/Apost.%20Pontes%20-%20Mounir-Takeya.pdf",
+            "https://wwwp.feb.unesp.br/pbastos/pag_pontes.htm",
+            "Material de aula SET 412 2026.2 (slides 'Aula 01 - Introdução às pontes-2026', arquivo local do aluno; não publicado)"
+          ]
+        },
+        {
+          "referencia": "EL DEBS, M. K.; TAKEYA, T. Pontes de concreto. São Carlos: EESC-USP, 1995. Notas de aula (fascículos 1 a 7).",
+          "tipo": "apostila",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0412",
+            "SET0622"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622"
+          ]
+        },
+        {
+          "referencia": "LEONHARDT, F. Construções de concreto. v. 6: Princípios básicos da construção de pontes de concreto. Rio de Janeiro: Interciência, 1979. 241 p.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0412",
+            "CV817 (UNICAMP)",
+            "UNESP 2134",
+            "PEF3404/PEF3523 (como Leonhardt & Mönnig, Construções de concreto, 1977)"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+            "https://wwwp.feb.unesp.br/pbastos/pontes/Programa.pdf",
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3404"
+          ]
+        },
+        {
+          "referencia": "PFEIL, W. Pontes em concreto armado: elementos de projeto, solicitações, superestrutura. Rio de Janeiro: LTC, 1979 (3. ed. 1983, 225 p.; edição de 1990 citada pela UFSCar).",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0412",
+            "CV817",
+            "UNESP 2134",
+            "PEF3404",
+            "PEF3523",
+            "UFSCar"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+            "https://wwwp.feb.unesp.br/pbastos/pontes/Programa.pdf",
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3404",
+            "https://www.deciv.ufscar.br/wp-content/uploads/2026/07/PPC-2025-ECiv-Vers%C3%A3o-Final-Corrigida.pdf"
+          ]
+        },
+        {
+          "referencia": "MARCHETTI, O. Pontes de concreto armado. São Paulo: Blucher, 2008. 237 p. (2. ed. 2018).",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "CV817",
+            "UNESP 2134",
+            "UFSCar (2. ed.)"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+            "https://wwwp.feb.unesp.br/pbastos/pontes/Programa.pdf",
+            "https://www.deciv.ufscar.br/wp-content/uploads/2026/07/PPC-2025-ECiv-Vers%C3%A3o-Final-Corrigida.pdf"
+          ]
+        },
+        {
+          "referencia": "MASON, J. Pontes em concreto armado e protendido: princípios do projeto e cálculo. Rio de Janeiro: LTC, 1977. 305 p.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "UNESP 2134",
+            "PEF3404",
+            "PEF3523"
+          ],
+          "fontes": [
+            "https://wwwp.feb.unesp.br/pbastos/pontes/Programa.pdf",
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3404",
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3523"
+          ]
+        },
+        {
+          "referencia": "O'CONNOR, C. Pontes: superestruturas. Rio de Janeiro: LTC/EDUSP, 1975. v. 1, 281 p.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "UNESP 2134"
+          ],
+          "fontes": [
+            "https://wwwp.feb.unesp.br/pbastos/pontes/Programa.pdf"
+          ]
+        },
+        {
+          "referencia": "RÜSCH, H. Berechnungstafeln für rechtwinklige Fahrbahnplatten von Straßenbrücken. Berlin: W. Ernst & Sohn, 1965.",
+          "tipo": "tabelas",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "CV817"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ]
+        },
+        {
+          "referencia": "VASCONCELOS, A. C. Pontes brasileiras. 2. ed. São Paulo: ed. do autor, 2012. 552 p.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "UNESP 2134"
+          ],
+          "fontes": [
+            "https://wwwp.feb.unesp.br/pbastos/pontes/Programa.pdf"
+          ]
+        },
+        {
+          "referencia": "BARKER, R. M.; PUCKETT, J. A. Design of highway bridges: an LRFD approach. Hoboken: Wiley, 2006.",
+          "tipo": "livro",
+          "status_verificacao": "parcial",
+          "onde_aparece": [
+            "UNESP 2134 (grafado 'Barker; A.P. Jay')"
+          ],
+          "fontes": [
+            "https://wwwp.feb.unesp.br/pbastos/pontes/Programa.pdf"
+          ],
+          "observacoes": "Coautor corrigido para J. A. Puckett; conferir edição."
+        },
+        {
+          "referencia": "FUSCO, P. B. Fundamentos do projeto estrutural. São Paulo: EDUSP/McGraw-Hill do Brasil, 1976.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "PEF3404",
+            "PEF3523"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3404"
+          ]
+        },
+        {
+          "referencia": "MATHIVAT, J.; FERROUX (Procédés généraux de construction, v. 2).",
+          "tipo": "livro",
+          "status_verificacao": "parcial",
+          "onde_aparece": [
+            "PEF3404",
+            "PEF3523"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3523"
+          ],
+          "observacoes": "Dados completos não informados na ementa."
+        },
+        {
+          "referencia": "JIMÉNEZ MONTOYA, P.; GARCÍA MESEGUER, A.; MORÁN CABRÉ, F.; ARROYO PORTERO, J. C. Hormigón armado. 15. ed. Barcelona: Gustavo Gili, 2009.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "PEF3404",
+            "PEF3523"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3404"
+          ]
+        },
+        {
+          "referencia": "MENN, C. Prestressed concrete bridges. Basel: Birkhäuser, 1990.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "ETH 101-0138-00L"
+          ],
+          "fontes": [
+            "https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?lerneinheitId=198243&semkez=2026S&ansicht=KATALOGDATEN&lang=en"
+          ]
+        },
+        {
+          "referencia": "STUCCHI, F. R. Apostila de pontes (EPUSP).",
+          "tipo": "apostila",
+          "status_verificacao": "parcial",
+          "onde_aparece": [
+            "Poli (e-Disciplinas)"
+          ],
+          "fontes": [
+            "https://edisciplinas.usp.br/pluginfile.php/4398055/mod_resource/content/1/Apostiala%20Prof.%20Fernando%20R.%20Stucchi.pdf"
+          ],
+          "observacoes": "Existe arquivo 'Apostila Prof. Fernando R. Stucchi' no e-Disciplinas; título e ano não conferidos. Não aparece nas ementas oficiais de PEF3404/PEF3523."
+        },
+        {
+          "referencia": "HANAI, J. B. Fundamentos do concreto protendido. São Carlos: EESC-USP, 2005. 110 p. (e-book).",
+          "tipo": "e-book",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "CV815 (UNICAMP)"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ]
+        },
+        {
+          "referencia": "CARVALHO, R. C. Estruturas em concreto protendido: pré-tração, pós-tração, cálculo e detalhamento. 2. ed. São Paulo: Pini, 2017. 448 p.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "CV815"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ]
+        },
+        {
+          "referencia": "CHOLFE, L.; BONILHA, L. Concreto protendido: teoria e prática. 2. ed. São Paulo: Oficina de Textos, 2018. 360 p.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "CV815"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ]
+        },
+        {
+          "referencia": "EL DEBS, M. K. Concreto pré-moldado: fundamentos e aplicações. 2. ed. São Paulo: Oficina de Textos, 2017. 456 p.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "catálogo de livros do SET"
+          ],
+          "fontes": [
+            "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/"
+          ]
+        }
+      ],
+      "normas": [
+        {
+          "referencia": "ABNT NBR 7187:2021 - Projeto de pontes, viadutos e passarelas de concreto (07/2021, vigente).",
+          "tipo": "norma",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0412 (com o título antigo de 2003)",
+            "CV817 (título antigo)"
+          ],
+          "fontes": [
+            "https://www.normas.com.br/visualizar/abnt-nbr-nm/5212/abnt-nbr7187-projeto-de-pontes-viadutos-e-passarelas-de-concreto",
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ],
+          "observacoes": "As ementas ainda usam o título da edição 2003 ('Projeto de pontes de concreto armado e de concreto protendido')."
+        },
+        {
+          "referencia": "ABNT NBR 7188:2024 - Ações devido ao tráfego de veículos rodoviários e de pedestres em pontes, viadutos e passarelas (17/01/2024; errata 12/2024).",
+          "tipo": "norma",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "slides SET 412 2026.2"
+          ],
+          "fontes": [
+            "https://normas.com.br/visualizar/abnt-nbr-nm/5216/abnt-nbr7188-acoes-devido-ao-trafego-de-veiculos-rodoviarios-e-de-pedestres-em-pontes-viadutos-e-passarelas",
+            "https://shop.standards.ie/en-ie/standards/abnt-nbr-7188-2024-780232_saig_nbr_nbr_3364343/",
+            "Material de aula SET 412 2026.2 (slides 'Aula 01 - Introdução às pontes-2026', arquivo local do aluno; não publicado)"
+          ],
+          "observacoes": "Substitui a NBR 7188:2013 ('Carga móvel rodoviária e de pedestres...'), ainda citada no JupiterWeb de SET0412 e SET0622."
+        },
+        {
+          "referencia": "ABNT NBR 6118:2023 - Projeto de estruturas de concreto.",
+          "tipo": "norma",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0412",
+            "SET5981"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+            "https://web.archive.org/web/20260309121906/https://ppgset.eesc.usp.br/catalogo-completo-de-disciplinas/"
+          ]
+        },
+        {
+          "referencia": "ABNT NBR 8681:2003 - Ações e segurança nas estruturas - Procedimento.",
+          "tipo": "norma",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0412",
+            "CV817",
+            "CV815"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ]
+        },
+        {
+          "referencia": "ABNT NBR 9452:2023 - Inspeção de pontes, viadutos e passarelas - Procedimento (12/2023).",
+          "tipo": "norma",
+          "status_verificacao": "parcial",
+          "onde_aparece": [
+            "nenhuma ementa consultada"
+          ],
+          "fontes": [
+            "https://normas.com.br/visualizar/abnt-nbr-nm/5975/abnt-nbr9452-inspecao-de-pontes-viadutos-e-passarelas-procedimento"
+          ],
+          "observacoes": "Data confirmada em catálogo e literatura; abrange concreto, aço e mistas (fonte secundária)."
+        },
+        {
+          "referencia": "DNIT 010/2024-PRO - Inspeções em pontes e viadutos rodoviários e passarelas.",
+          "tipo": "norma",
+          "status_verificacao": "parcial",
+          "onde_aparece": [],
+          "fontes": [
+            "https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/ipr/coletanea-de-normas/coletanea-de-normas/procedimento-pro/dnit_010_2024_pro.pdf"
+          ]
+        },
+        {
+          "referencia": "ABNT NBR 17245 - Ações devidas ao tráfego de veículos ferroviários e metroferroviários em pontes, viadutos e outras estruturas (edição 06/2026 segundo catálogos; houve versão 09/2025).",
+          "tipo": "norma",
+          "status_verificacao": "parcial",
+          "onde_aparece": [],
+          "fontes": [
+            "https://www.normas.com.br/visualizar/abnt-nbr-nm/14214/abnt-nbr17245-acoes-devidas-ao-trafego-de-veiculos-ferroviarios-e-metroferroviarios-em-pontes-viadutos-e-outras-estruturas"
+          ],
+          "observacoes": "A NBR 7189 (cargas ferroviárias) foi cancelada em 2015 (ANTF, 2021); não confirmado que a NBR 17245 seja a substituta formal."
+        },
+        {
+          "referencia": "DNIT/IPR 698 - Manual de projeto de obras de arte especiais; DNIT/IPR 709 - Manual de inspeção de pontes rodoviárias.",
+          "tipo": "manual",
+          "status_verificacao": "parcial",
+          "onde_aparece": [
+            "UNESP 2134"
+          ],
+          "fontes": [
+            "https://wwwp.feb.unesp.br/pbastos/pag_pontes.htm"
+          ]
+        }
+      ]
+    },
+    "pontes_metalicas_mistas": {
+      "livros_e_manuais": [
+        {
+          "referencia": "MASON, J. Pontes metálicas e mistas em viga reta: projeto e cálculo. Rio de Janeiro: LTC, 1976.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0622"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622"
+          ],
+          "observacoes": "Clássico brasileiro de pontes de aço e mistas."
+        },
+        {
+          "referencia": "PINHO, F. O.; BELLEI, I. H. Pontes e viadutos em vigas mistas. Rio de Janeiro: IBS/CBCA, 2007. (Série Manual de Construção em Aço).",
+          "tipo": "manual",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0622",
+            "UFSCar (como Pinho, 2007)"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622",
+            "https://www.deciv.ufscar.br/wp-content/uploads/2026/07/PPC-2025-ECiv-Vers%C3%A3o-Final-Corrigida.pdf"
+          ]
+        },
+        {
+          "referencia": "PFEIL, W. 'Pontes em aço'.",
+          "tipo": "livro",
+          "status_verificacao": "não localizado",
+          "onde_aparece": [],
+          "fontes": [],
+          "observacoes": "Título do pedido não localizado em catálogo ou ementa. De Pfeil foram confirmados 'Pontes em concreto armado' (LTC) e, com M. Pfeil, 'Estruturas de aço: dimensionamento prático' (LTC, 8. ed. 2009; 9. ed. 2021), que trata de edificações e não de pontes."
+        },
+        {
+          "referencia": "PFEIL, W.; PFEIL, M. Estruturas de aço: dimensionamento prático. 8. ed. Rio de Janeiro: LTC, 2009 (9. ed. 2021).",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "CV717 (UNICAMP)"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ]
+        },
+        {
+          "referencia": "MALITE, M. et al. Ponte rodoferroviária sobre o rio Paraná: prova-de-carga. São Carlos: EESC-USP, 1998. Relatório técnico.",
+          "tipo": "relatório",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0622"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622"
+          ],
+          "observacoes": "Malite não tem livro de pontes; sua contribuição para pontes nas fontes é esta prova de carga e a disciplina SET0622."
+        },
+        {
+          "referencia": "GONÇALVES, R. M. Alguns aspectos relativos à inspeção e recuperação de pontes de aço: ênfase em pontes ferroviárias. Tese (Doutorado). São Carlos: EESC-USP, 1992.",
+          "tipo": "tese",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0622",
+            "SET5816"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622",
+            "https://web.archive.org/web/20260309121906/https://ppgset.eesc.usp.br/catalogo-completo-de-disciplinas/"
+          ]
+        },
+        {
+          "referencia": "SIDERBRÁS. Pontes rodoviárias metálicas: parte II - pontes padronizadas. Brasília, 1989.",
+          "tipo": "manual",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0622"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622"
+          ]
+        },
+        {
+          "referencia": "MEYER, K. F. Estruturas metálicas: passarelas e pontes para dutos. Ed. do autor, 1996.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0622"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622"
+          ]
+        },
+        {
+          "referencia": "HARDING, J. E. et al. Bridge management: inspection, maintenance, assessment and repair. London: Elsevier Applied Science, 1990.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0622",
+            "SET5816"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622"
+          ]
+        },
+        {
+          "referencia": "HIRT, M. A.; LEBET, J.-P. Steel bridges. Lausanne/New York: EPFL Press, 2013.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "ETH 101-0138-00L"
+          ],
+          "fontes": [
+            "https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?lerneinheitId=198243&semkez=2026S&ansicht=KATALOGDATEN&lang=en"
+          ]
+        },
+        {
+          "referencia": "FAKURY, R. H.; SILVA, A. L. R. C.; CALDAS, R. B. Dimensionamento de elementos estruturais de aço e mistos de aço e concreto. São Paulo: Pearson, 2016.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "CV717"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ]
+        },
+        {
+          "referencia": "QUEIROZ, G.; PIMENTA, R. J.; MATA, L. A. C. Elementos das estruturas mistas aço-concreto. Belo Horizonte, 2001.",
+          "tipo": "livro",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "CV717"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ]
+        }
+      ],
+      "normas": [
+        {
+          "referencia": "ABNT NBR 16694:2020 - Projeto de pontes rodoviárias de aço e mistas de aço e concreto (07/2020; errata 08/2023; confirmada 12/2025).",
+          "tipo": "norma",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "nenhuma ementa consultada"
+          ],
+          "fontes": [
+            "https://www.normas.com.br/visualizar/abnt-nbr-nm/12786/abnt-nbr16694-projeto-de-pontes-rodoviarias-de-aco-e-mistas-de-aco-e-concreto"
+          ],
+          "observacoes": "Norma específica de pontes de aço e mistas. Limites de flecha L/800 (sem pedestres) e L/1000 (com pedestres) segundo literatura (fonte secundária)."
+        },
+        {
+          "referencia": "ABNT NBR 8800:2024 - Projeto de estruturas de aço e de estruturas mistas de aço e concreto de edificações (02/10/2024; substitui a edição 2008; errata 02/2025).",
+          "tipo": "norma",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "CV717 (ainda na edição 2008)"
+          ],
+          "fontes": [
+            "https://cbic.org.br/inovacao/2024/11/19/cbic-divulga-boletim-de-normas-tecnicas-de-outubro-e-novembro/",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ],
+          "observacoes": "Escopo de edificações; para pontes vale a NBR 16694."
+        },
+        {
+          "referencia": "AASHTO LRFD Bridge Design Specifications, 10th ed. Washington: AASHTO, 2024.",
+          "tipo": "norma",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0622 (cita a edição 2012)"
+          ],
+          "fontes": [
+            "https://aashtojournal.transportation.org/?p=35206",
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622"
+          ]
+        },
+        {
+          "referencia": "AREMA Manual for Railway Engineering (2009).",
+          "tipo": "norma",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0622"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622"
+          ]
+        },
+        {
+          "referencia": "EN 1993-2 (Eurocode 3, pontes de aço) e EN 1994-2 (Eurocode 4, pontes mistas).",
+          "tipo": "norma",
+          "status_verificacao": "parcial",
+          "onde_aparece": [],
+          "fontes": [],
+          "observacoes": "Citados no pedido; edição vigente (transição para a 2ª geração dos Eurocódigos) não verificada nesta rodada."
+        }
+      ]
+    },
+    "pontes_madeira": {
+      "livros_e_manuais": [
+        {
+          "referencia": "CALIL JUNIOR, C.; DIAS, A. A.; GÓES, J. L. N.; CHEUNG, A. B.; STAMATO, G. C.; PIGOZZO, J. C.; OKIMOTO, F. S.; LOGSDON, N. B.; BRAZOLIN, S.; LANA, E. L. Manual de projeto e construção de pontes de madeira. São Carlos: Suprema, 2006. 252 p. ISBN 85-98156-19-1.",
+          "tipo": "manual",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "catálogo de livros do SET (é o 'Calil Jr. & Dias' do pedido)"
+          ],
+          "fontes": [
+            "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/"
+          ]
+        },
+        {
+          "referencia": "CALIL JUNIOR, C.; OKIMOTO, F. S. Pontes de madeira. Notas de aula. São Carlos: EESC-USP, 1997. 72 p.",
+          "tipo": "apostila",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0617"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0617"
+          ]
+        },
+        {
+          "referencia": "RITTER, M. A. Timber bridges: design, construction, inspection, and maintenance. Washington, DC: USDA Forest Service, Engineering Staff, 1990. EM 7700-8. 944 p.",
+          "tipo": "manual",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "SET0617 cita 'TBIRC, Timber bridges: design, construction and maintenance, 1991'"
+          ],
+          "fontes": [
+            "https://libcat.library.tamu.edu/Record/in00000925615",
+            "https://webarchive.library.unt.edu/eot2008/20090304231706/http://www.fpl.fs.fed.us/wit/documents/em7700_8/em7700_8.html"
+          ],
+          "observacoes": "Não confirmado que a entrada TBIRC 1991 de SET0617 seja o mesmo documento."
+        },
+        {
+          "referencia": "OKIMOTO, F. S. Análise da perda de protensão em pontes protendidas de madeira. Tese (Doutorado). São Carlos: EESC-USP, 2001. Orientador: C. Calil Junior.",
+          "tipo": "tese",
+          "status_verificacao": "verificado",
+          "onde_aparece": [],
+          "fontes": [
+            "https://producaocientifica.eesc.usp.br/producao/2002DO_FernandoSergioOkimoto.pdf"
+          ]
+        },
+        {
+          "referencia": "FONTE, T. F. Pontes protendidas de eucalipto citriodora. Dissertação (Mestrado). São Carlos: EESC-USP, 2004. Orientador: C. Calil Junior.",
+          "tipo": "dissertação",
+          "status_verificacao": "verificado",
+          "onde_aparece": [],
+          "fontes": [
+            "https://producaocientifica.eesc.usp.br/producao/2004ME_ThalitaFernandesdaFonte.pdf"
+          ],
+          "observacoes": "Projeto e construção da primeira ponte protendida de madeira da América do Sul, com provas de carga."
+        },
+        {
+          "referencia": "ALVES, N. M. P. Dissertação (Mestrado) sobre pontes de madeira protendidas transversalmente com vigas T. São Carlos: EESC-USP, 2002.",
+          "tipo": "dissertação",
+          "status_verificacao": "parcial",
+          "onde_aparece": [],
+          "fontes": [
+            "https://producaocientifica.eesc.usp.br/producao/2002ME_NiveaMaraPereiraAlves.pdf"
+          ],
+          "observacoes": "Título exato não conferido."
+        },
+        {
+          "referencia": "ACOSTA, C. C. V. Dissertação (Mestrado) sobre tabuleiros laminados protendidos com cordoalhas engraxadas. São Carlos: EESC-USP, 2015.",
+          "tipo": "dissertação",
+          "status_verificacao": "parcial",
+          "onde_aparece": [],
+          "fontes": [
+            "https://producaocientifica.eesc.usp.br/producao/2015ME_CaioCesarVelosoAcosta.pdf"
+          ],
+          "observacoes": "Título exato não conferido."
+        },
+        {
+          "referencia": "CALIL JUNIOR, C.; BRITO, L. D. Manual de projeto e construção de estruturas com peças roliças de madeira de reflorestamento. São Carlos: EESC-USP, 2010.",
+          "tipo": "manual",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "catálogo de livros do SET"
+          ],
+          "fontes": [
+            "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/"
+          ]
+        },
+        {
+          "referencia": "BAKHT, B.; JAEGER, L. G. Bridge analysis simplified. New York: McGraw-Hill, 1985.",
+          "tipo": "livro",
+          "status_verificacao": "parcial",
+          "onde_aparece": [
+            "SET0617 (grafado 'BAKNT, B., JARGER, L.')"
+          ],
+          "fontes": [
+            "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0617"
+          ],
+          "observacoes": "Editora não informada na ementa."
+        },
+        {
+          "referencia": "FOREST PRODUCTS LABORATORY. Wood handbook: wood as an engineering material. FPL-GTR-190. Madison: USDA Forest Service, 2010. 508 p.",
+          "tipo": "manual",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "CV614"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ]
+        },
+        {
+          "referencia": "CALIL JUNIOR, C. et al. Estruturas de madeira. Rio de Janeiro: Elsevier, 2019.",
+          "tipo": "livro",
+          "status_verificacao": "parcial",
+          "onde_aparece": [
+            "CV614 (grafado 'Estruturais de Madeira')"
+          ],
+          "fontes": [
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ],
+          "observacoes": "Título e autoria completos não conferidos."
+        }
+      ],
+      "normas": [
+        {
+          "referencia": "ABNT NBR 7190:2022 - Projeto de estruturas de madeira, partes 1 a 7 (Parte 1: critérios de dimensionamento, 06/2022; partes 2 a 7: ensaios, incluindo MLC (parte 6) e CLT (parte 7)).",
+          "tipo": "norma",
+          "status_verificacao": "verificado",
+          "onde_aparece": [
+            "CV614"
+          ],
+          "fontes": [
+            "https://cbic.org.br/inovacao/2022/07/21/normas-de-madeira-e-destaque-no-boletim-de-normas-tecnicas-da-cbic/",
+            "https://www.target.com.br/produtos/normas-tecnicas/46004/nbr7190-1-projeto-de-estruturas-de-madeira-parte-1-criterios-de-dimensionamento",
+            "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html"
+          ],
+          "observacoes": "SET0617 ainda cita 'NBR 7190/1996' (a edição anterior é de 1997)."
+        },
+        {
+          "referencia": "EN 1995-2 (Eurocode 5, pontes de madeira).",
+          "tipo": "norma",
+          "status_verificacao": "parcial",
+          "onde_aparece": [],
+          "fontes": [],
+          "observacoes": "Não verificada nesta rodada; CV614 cita apenas EN 1995-1-1:2004."
+        }
+      ]
+    }
+  },
+  "comparativo_materiais": {
+    "nota_metodologica": "As faixas de vão marcadas como julgamento de engenharia são indicativas e dependem de carga, geometria, logística e preço do aço e da madeira na época. O que vem de fonte está marcado em 'evidencias'.",
+    "sistemas": [
+      {
+        "sistema": "Concreto armado moldado no local (laje ou vigas T com transversinas)",
+        "material": "concreto",
+        "faixa_vao_indicativa_m": "laje até ~15; viga T até ~25-30",
+        "base_da_faixa": "julgamento de engenharia (faixa indicativa, não extraída das fontes)",
+        "onde_vence": "Obras rodoviárias correntes de pequeno e médio vão, com material e mão de obra disponíveis em qualquer região; é o sistema de referência do ensino (trabalho de SET0412: anteprojeto de ponte rodoviária de concreto armado).",
+        "limitacoes": "Cimbramento e prazo; peso próprio elevado; fadiga da armadura em longarinas.",
+        "durabilidade_manutencao": "Boa com cobrimento e drenagem adequados; inspeção pela NBR 9452:2023 e DNIT 010/2024-PRO.",
+        "evidencias": [
+          "Roteiro do trabalho de SET0412 (2026.2)",
+          "Ementas SET0412, CV817, UNESP 2134"
+        ],
+        "fontes": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+          "https://wwwp.feb.unesp.br/pbastos/pontes/Programa.pdf"
+        ]
+      },
+      {
+        "sistema": "Concreto protendido com vigas pré-moldadas",
+        "material": "concreto",
+        "faixa_vao_indicativa_m": "~20-45",
+        "base_da_faixa": "julgamento de engenharia (faixa indicativa, não extraída das fontes)",
+        "onde_vence": "Rodovias e viadutos com vãos repetidos: industrialização, lançamento de vigas e pouco cimbramento.",
+        "limitacoes": "Transporte e içamento das vigas; continuidade e juntas.",
+        "durabilidade_manutencao": "Atenção a juntas, aparelhos de apoio e bainhas/cordoalhas.",
+        "evidencias": [
+          "El Debs (2021) dedica o livro de pontes ao uso de pré-moldados",
+          "SET0608; UFSCar"
+        ],
+        "fontes": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0412",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0608"
+        ]
+      },
+      {
+        "sistema": "Concreto protendido em seção celular (balanços sucessivos, lançamento incremental, cimbramento móvel) e estaiadas",
+        "material": "concreto",
+        "faixa_vao_indicativa_m": "~60-250 em caixão; estaiadas acima de ~200",
+        "base_da_faixa": "julgamento de engenharia (faixa indicativa, não extraída das fontes)",
+        "onde_vence": "Grandes vãos sobre rios e vales sem cimbramento no solo.",
+        "limitacoes": "Controle de flechas e efeitos diferidos (fluência); projeto por fases.",
+        "durabilidade_manutencao": "Inspeção de estais e cabos; monitoramento.",
+        "evidencias": [
+          "PEF3523 (Poli): seções celulares, obras por fases, balanços sucessivos, estaiadas, incrementos sucessivos e cimbramentos móveis",
+          "Apostila El Debs & Takeya (2007): a primeira ponte de concreto em balanços sucessivos foi a do rio do Peixe, entre Herval d'Oeste e Joaçaba (SC), em 1930, destruída pela enchente de 1983"
+        ],
+        "fontes": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3523",
+          "https://wwwp.feb.unesp.br/pbastos/pontes/Apost.%20Pontes%20-%20Mounir-Takeya.pdf"
+        ]
+      },
+      {
+        "sistema": "Mista aço-concreto em vigas de alma cheia (I soldadas ou laminadas + laje de concreto)",
+        "material": "aço + concreto",
+        "faixa_vao_indicativa_m": "~20-80 (contínuas podem ir além)",
+        "base_da_faixa": "julgamento de engenharia (faixa indicativa, não extraída das fontes)",
+        "onde_vence": "Viadutos urbanos e obras com prazo curto ou sem espaço para cimbramento: peças leves, montagem rápida com guindaste ou lançamento, menor interferência no tráfego; tabuleiros de ponte em viga mista são o foco do projeto em SET0622 e na disciplina da UFSCar.",
+        "limitacoes": "Fadiga e redundância estrutural; custo do aço; mão de obra e fabricação especializadas.",
+        "durabilidade_manutencao": "Proteção contra corrosão (pintura ou aço patinável) e inspeção de ligações e conectores.",
+        "normas": [
+          "NBR 16694:2020 (flecha L/800 sem pedestres e L/1000 com pedestres, segundo literatura)",
+          "NBR 7188:2024",
+          "AASHTO LRFD 10ª ed. (2024)"
+        ],
+        "evidencias": [
+          "Ementa SET0622 (vigas mistas no tabuleiro; fadiga e redundância; inspeção, manutenção e reforço)",
+          "UFSCar: projeto de ponte mista aço-concreto",
+          "Pinho & Bellei (2007)"
+        ],
+        "fontes": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622",
+          "https://www.deciv.ufscar.br/wp-content/uploads/2026/07/PPC-2025-ECiv-Vers%C3%A3o-Final-Corrigida.pdf",
+          "https://www.normas.com.br/visualizar/abnt-nbr-nm/12786/abnt-nbr16694-projeto-de-pontes-rodoviarias-de-aco-e-mistas-de-aco-e-concreto",
+          "https://periodicos.ifpb.edu.br/index.php/principia/article/download/4860/1862"
+        ]
+      },
+      {
+        "sistema": "Treliça metálica (rodoviária e, sobretudo, ferroviária)",
+        "material": "aço",
+        "faixa_vao_indicativa_m": "50-120 biapoiada; até 250 contínua; altura de 1/8 a 1/15 do vão",
+        "base_da_faixa": "Pinho & Bellei (2007, p. 22), citado em trabalho acadêmico (fonte secundária)",
+        "onde_vence": "Grandes cargas e vãos médios a grandes com peças transportáveis; ferrovias.",
+        "limitacoes": "Muitos nós e ligações; fadiga; manutenção da pintura.",
+        "durabilidade_manutencao": "Inspeção de ligações e corrosão; tese de Gonçalves (1992) trata da inspeção e recuperação de pontes de aço ferroviárias.",
+        "evidencias": [
+          "Pinho & Bellei (2007) via citação",
+          "Gonçalves (1992)",
+          "Malite et al. (1998): prova de carga da ponte rodoferroviária sobre o rio Paraná"
+        ],
+        "fontes": [
+          "https://repositorio.uniceub.br/jspui/bitstream/235/9549/1/21214411.pdf",
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0622"
+        ]
+      },
+      {
+        "sistema": "Estaiada com tabuleiro misto aço-concreto",
+        "material": "aço + concreto + estais",
+        "faixa_vao_indicativa_m": "~200-600 de vão principal",
+        "base_da_faixa": "julgamento de engenharia (faixa indicativa, não extraída das fontes)",
+        "onde_vence": "Vãos grandes em que o tabuleiro misto, mais leve que o de concreto, reduz carga nos estais e nas torres e permite montagem em balanço com aduelas metálicas e lajes pré-moldadas.",
+        "limitacoes": "Montagem especializada; fadiga em ligações e ancoragens; custo do aço e dos estais.",
+        "durabilidade_manutencao": "Inspeção e eventual troca de estais; proteção contra corrosão do aço e das ancoragens.",
+        "evidencias": [
+          "PEF3523 (Poli) trata de pontes estaiadas, com foco em concreto (forças de implantação nos estais)",
+          "ETH 101-0138-00L cobre pontes estaiadas e pênseis para todos os materiais",
+          "Nenhuma fonte brasileira sobre estaiadas mistas foi localizada nesta rodada"
+        ],
+        "fontes": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=PEF3523",
+          "https://www.vvz.ethz.ch/Vorlesungsverzeichnis/lerneinheit.view?lerneinheitId=198243&semkez=2026S&ansicht=KATALOGDATEN&lang=en"
+        ]
+      },
+      {
+        "sistema": "Madeira: vigas de peças roliças ou serradas (eucalipto e pinus de reflorestamento)",
+        "material": "madeira",
+        "faixa_vao_indicativa_m": "até ~10-12",
+        "base_da_faixa": "julgamento de engenharia (faixa indicativa, não extraída das fontes)",
+        "onde_vence": "Estradas rurais e vicinais com madeira de reflorestamento local e mão de obra simples; responde à 'deficiência da infraestrutura viária nacional' (ementa SET0617).",
+        "limitacoes": "Vãos curtos; carga móvel pesada; necessidade de madeira tratada e classificada.",
+        "durabilidade_manutencao": "Depende de tratamento preservativo, classe de uso e detalhes que afastem a água; inspeção e manutenção periódicas (temas de SET0617 e do Manual de 2006).",
+        "evidencias": [
+          "Ementa SET0617",
+          "Manual de projeto e construção de pontes de madeira (2006)"
+        ],
+        "fontes": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0617",
+          "https://web.archive.org/web/20261016090545/https://set.eesc.usp.br/livros-e-ebooks/"
+        ]
+      },
+      {
+        "sistema": "Madeira: tabuleiro laminado protendido transversalmente (placa, seção T ou caixão)",
+        "material": "madeira",
+        "faixa_vao_indicativa_m": "placa ~5-10; seções T/caixão maiores",
+        "base_da_faixa": "julgamento de engenharia (faixa indicativa, não extraída das fontes)",
+        "onde_vence": "Pontes rurais curtas com peças de pequena seção solidarizadas por protensão; pesquisa no LaMEM/EESC desde 1995 (Urrea Ceferino, 2013, citado por Acosta, 2015), com a primeira ponte protendida de madeira da América do Sul (eucalipto citriodora, Fonte 2004).",
+        "limitacoes": "Perda de protensão ao longo do tempo (exige reprotensão); proteção das barras e cordoalhas.",
+        "durabilidade_manutencao": "Okimoto (2001) estudou a perda de protensão; Acosta (2015) estudou cordoalhas engraxadas.",
+        "evidencias": [
+          "Okimoto (1997): alternativa técnica e economicamente viável para estradas vicinais",
+          "Okimoto (2001)",
+          "Fonte (2004)",
+          "Alves (2002)",
+          "Acosta (2015)",
+          "Engenharia Agrícola (2007)"
+        ],
+        "fontes": [
+          "https://bdtd.ufcg.edu.br/bitstream/riufcg/39093/1/PONTES%20PROTENDIDAS%20DE%20MADEIRA%20-%20EVENTO%20CONBEA%20UFCG%201997.pdf",
+          "https://producaocientifica.eesc.usp.br/producao/2002DO_FernandoSergioOkimoto.pdf",
+          "https://producaocientifica.eesc.usp.br/producao/2004ME_ThalitaFernandesdaFonte.pdf",
+          "https://producaocientifica.eesc.usp.br/producao/2002ME_NiveaMaraPereiraAlves.pdf",
+          "https://producaocientifica.eesc.usp.br/producao/2015ME_CaioCesarVelosoAcosta.pdf",
+          "https://doaj.org/article/7bef1309765f4970933d72f0c5ce3e84"
+        ]
+      },
+      {
+        "sistema": "Madeira laminada colada (MLC) em vigas ou treliças",
+        "material": "madeira",
+        "faixa_vao_indicativa_m": "~15-40",
+        "base_da_faixa": "julgamento de engenharia (faixa indicativa, não extraída das fontes)",
+        "onde_vence": "Passarelas e pontes leves de vão médio, com pré-fabricação e baixo peso.",
+        "limitacoes": "Exige indústria de MLC e controle de colagem; proteção contra umidade.",
+        "durabilidade_manutencao": "Cobertura/proteção do tabuleiro e das vigas; caracterização pela NBR 7190-6 (MLC).",
+        "evidencias": [
+          "SET0617 inclui pontes em vigas de MLC",
+          "CV614 (UNICAMP) trata de MLC e CLT",
+          "NBR 7190:2022 partes 6 e 7"
+        ],
+        "fontes": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0617",
+          "https://www.dac.unicamp.br/sistemas/catalogos/grad/catalogo2026/disciplinas/cv.html",
+          "https://cbic.org.br/inovacao/2022/07/21/normas-de-madeira-e-destaque-no-boletim-de-normas-tecnicas-da-cbic/"
+        ]
+      },
+      {
+        "sistema": "Mista madeira-concreto (peças roliças com tabuleiro de concreto)",
+        "material": "madeira + concreto",
+        "faixa_vao_indicativa_m": "~6-15",
+        "base_da_faixa": "julgamento de engenharia (faixa indicativa, não extraída das fontes)",
+        "onde_vence": "Pontes vicinais em que o tabuleiro de concreto protege a madeira e distribui a carga de roda.",
+        "limitacoes": "Conectores e fluência; interface madeira-concreto.",
+        "durabilidade_manutencao": "Tabuleiro de concreto reduz a exposição da madeira.",
+        "evidencias": [
+          "SET0617: pontes em placas mistas de peças roliças e tabuleiro de concreto",
+          "Julio Soriano (FEAGRI-UNICAMP) pesquisa estruturas mistas concreto-madeira"
+        ],
+        "fontes": [
+          "https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=SET0617",
+          "https://www.escavador.com/sobre/1033923/julio-soriano"
+        ]
+      }
+    ],
+    "sintese": [
+      "Concreto domina o ensino e o estoque de obras: é a única tipologia obrigatória com projeto nas grades (SET0412, CV817).",
+      "Aço e mista vencem quando prazo, peso e interferência no tráfego pesam mais que o custo do material; desde 2020 há norma brasileira própria (NBR 16694), ainda ausente das ementas consultadas.",
+      "Madeira vence em vãos curtos rurais e vicinais com material de reflorestamento; o LaMEM/EESC fez a primeira ponte protendida de madeira da América do Sul e mantém a única disciplina de pontes de madeira entre as escolas comparadas (SET0617).",
+      "Durabilidade e manutenção ganharam norma atualizada (NBR 9452:2023; DNIT 010/2024-PRO), mas só aparecem nas ementas como tópico de SET0622 e SET0617."
+    ]
+  }
+}

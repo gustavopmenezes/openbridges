@@ -1,0 +1,533 @@
+[
+  {
+    "nome": "OEC",
+    "categoria": "construtora",
+    "sede_uf": "BA",
+    "especialidades": ["infraestrutura pesada", "construção civil de grande porte", "obras públicas e concessões"],
+    "obras_notaveis": ["Líder do ranking O Empreiteiro 2025 entre construtoras pelo faturamento bruto de 2024 (Revista O Empreiteiro, dez/2025). Obra de OAE isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Porte grande, canteiro e contrato público/concessão. Entrada por trainee e engenheiro de obra; pouca vaga de cálculo puro.",
+    "site": "https://www.oec.eng.br"
+  },
+  {
+    "nome": "Andrade Gutierrez",
+    "categoria": "construtora",
+    "sede_uf": "MG",
+    "especialidades": ["infraestrutura pesada", "rodovias", "metrô", "energia"],
+    "obras_notaveis": ["Grupo histórico da construção pesada brasileira, sede em Belo Horizonte. Obra de ponte específica não revalidada nesta rodada."],
+    "perfil_vagas": "Engenheiro de produção de obra e planejamento. Ciclo segue o pipeline de licitação.",
+    "site": "https://www.andradegutierrez.com.br"
+  },
+  {
+    "nome": "Camargo Corrêa Infra",
+    "categoria": "construtora",
+    "sede_uf": "SP",
+    "especialidades": ["infraestrutura histórica", "holding e concessões"],
+    "obras_notaveis": ["Participação histórica atribuída ao consórcio da Ponte Rio-Niterói em fontes secundárias; fonte primária não reaberta nesta rodada. Após a Lava Jato o braço de obra encolheu em relação à holding."],
+    "perfil_vagas": "Menos canteiro próprio do que no auge. Olhar também a Motiva, herdeira do eixo de concessões do grupo.",
+    "site": "https://www.mover.com.br"
+  },
+  {
+    "nome": "Queiroz Galvão",
+    "categoria": "construtora",
+    "sede_uf": "PE",
+    "especialidades": ["construção pesada", "rodovias", "saneamento", "energia"],
+    "obras_notaveis": ["Construtora de origem pernambucana com operação nacional. Obra de OAE isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Obra pesada no Nordeste e contratos nacionais. Vaga de campo, não de escritório de cálculo.",
+    "site": "https://www.queirozgalvao.com"
+  },
+  {
+    "nome": "Álya",
+    "categoria": "construtora",
+    "sede_uf": "BA",
+    "especialidades": ["construção pesada", "sucessora da OAS"],
+    "obras_notaveis": ["Reorganização da antiga OAS. Portfólio de OAE da marca antiga não deve ser citado como obra vigente da Álya sem checagem contratual."],
+    "perfil_vagas": "Porte em reconstrução. Confirmar razão social e contratos ativos antes de abordar.",
+    "site": "https://www.alya.com.br"
+  },
+  {
+    "nome": "Barbosa Mello",
+    "categoria": "construtora",
+    "sede_uf": "MG",
+    "especialidades": ["rodovias", "obras de arte", "infraestrutura"],
+    "obras_notaveis": ["Construtora mineira de rodovias e OAEs. Obra emblemática específica não revalidada nesta rodada."],
+    "perfil_vagas": "Obra rodoviária em Minas e contratos federais. Bom alvo de engenheiro de campo em OAE.",
+    "site": "https://www.barbosamello.com.br"
+  },
+  {
+    "nome": "Teixeira Duarte",
+    "categoria": "construtora",
+    "sede_uf": "SP",
+    "especialidades": ["construção", "infraestrutura", "grupo português com operação no Brasil"],
+    "obras_notaveis": ["Operação brasileira do grupo português. Obra de ponte específica não revalidada nesta rodada."],
+    "perfil_vagas": "Obra e edificação. Confirmar se a filial local ainda executa OAE ou só edificação.",
+    "site": "https://www.teixeiraduarte.com.br"
+  },
+  {
+    "nome": "Marquise",
+    "categoria": "construtora",
+    "sede_uf": "CE",
+    "especialidades": ["infraestrutura", "saneamento", "edificações", "Nordeste"],
+    "obras_notaveis": ["Grupo cearense de infraestrutura. Obra de ponte específica não revalidada nesta rodada."],
+    "perfil_vagas": "Forte no Nordeste. Útil para quem aceita canteiro fora de São Paulo.",
+    "site": "https://www.marquise.com.br"
+  },
+  {
+    "nome": "Egesa",
+    "categoria": "construtora",
+    "sede_uf": "GO",
+    "especialidades": ["rodovias", "obras de arte no Centro-Oeste"],
+    "obras_notaveis": ["Construtora associada a obras rodoviárias no Centro-Oeste. Sede em Goiás é atribuição de mercado; contrato-âncora não revalidado nesta rodada."],
+    "perfil_vagas": "Porte médio, obra regional. Confirmar razão social antes do contato: há homônimos.",
+    "site": null
+  },
+  {
+    "nome": "Aterpa",
+    "categoria": "construtora",
+    "sede_uf": "SP",
+    "especialidades": ["rodovias", "terraplenagem", "obras de arte"],
+    "obras_notaveis": ["Aterpa M. Martins, construtora paulista de rodovias. Obra de ponte isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Canteiro de duplicação e restauração. Vaga de produção, não de projeto.",
+    "site": "https://www.aterpa.com.br"
+  },
+  {
+    "nome": "Arteleste",
+    "categoria": "construtora",
+    "sede_uf": "NI",
+    "especialidades": ["obras de arte especiais"],
+    "obras_notaveis": ["Citada no briefing como executora de OAE. Sede, porte e obra-âncora não confirmados nas fontes desta rodada."],
+    "perfil_vagas": "Não abordar com base só no nome. Cruzar CNPJ e contratos no PNCP antes.",
+    "site": null
+  },
+  {
+    "nome": "Paulitec",
+    "categoria": "construtora",
+    "sede_uf": "NI",
+    "especialidades": ["obras de arte", "estruturas especiais"],
+    "obras_notaveis": ["Nome pedido no briefing. Há homônimos. Nenhuma obra foi fechada com fonte nesta rodada."],
+    "perfil_vagas": "Confirmar qual Paulitec executa ponte, e não só edificação ou fundação.",
+    "site": null
+  },
+  {
+    "nome": "DP Barros",
+    "categoria": "construtora",
+    "sede_uf": "SP",
+    "especialidades": ["obras de arte especiais", "alargamento e recuperação de pontes", "viadutos urbanos"],
+    "obras_notaveis": ["Executora paulista recorrente em OAE urbana e rodoviária. Obra única emblemática não isolada nesta rodada."],
+    "perfil_vagas": "Alvo melhor que a grande empreiteira para quem quer canteiro de ponte de fato. Porte médio.",
+    "site": "https://www.dpbarros.com.br"
+  },
+  {
+    "nome": "Heleno & Fonseca",
+    "categoria": "construtora",
+    "sede_uf": "SP",
+    "especialidades": ["construção pesada", "viadutos", "infraestrutura urbana"],
+    "obras_notaveis": ["Construtora paulista tradicional de viadutos e infraestrutura. Obra isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Obra urbana em São Paulo. Engenheiro de produção e qualidade.",
+    "site": "https://www.helenoefonseca.com.br"
+  },
+  {
+    "nome": "Trail Infraestrutura",
+    "categoria": "construtora",
+    "sede_uf": "NI",
+    "especialidades": ["infraestrutura rodoviária"],
+    "obras_notaveis": ["Citada no briefing. Sede e obra-âncora não confirmadas nesta rodada."],
+    "perfil_vagas": "Checar contratos DNIT/DER recentes no PNCP antes de tratar como player de OAE.",
+    "site": null
+  },
+  {
+    "nome": "Construtora Cidade",
+    "categoria": "construtora",
+    "sede_uf": "NI",
+    "especialidades": ["construção pesada regional"],
+    "obras_notaveis": ["Há várias razões sociais com esse nome. Nenhuma foi cravada como player nacional de OAE nesta rodada."],
+    "perfil_vagas": "Não usar o nome sem UF e CNPJ.",
+    "site": null
+  },
+  {
+    "nome": "Acciona",
+    "categoria": "construtora",
+    "sede_uf": "SP",
+    "especialidades": ["construção pesada", "concessões", "grupo espanhol com operação no Brasil"],
+    "obras_notaveis": ["2ª colocada no ranking de construtoras da Revista O Empreiteiro pelo faturamento de 2024, atrás da OEC."],
+    "perfil_vagas": "Folha e processo de multinacional. Concorre com as empreiteiras brasileiras nos lotes grandes.",
+    "site": "https://www.acciona.com.br"
+  },
+  {
+    "nome": "OHLA",
+    "categoria": "construtora",
+    "sede_uf": "SP",
+    "especialidades": ["construção pesada", "rodovias", "grupo espanhol"],
+    "obras_notaveis": ["3ª colocada no ranking de construtoras da Revista O Empreiteiro pelo faturamento de 2024 (citada como OHL)."],
+    "perfil_vagas": "Mesmo padrão da Acciona: contrato grande, engenheiro de obra e planejamento.",
+    "site": "https://ohla-group.com"
+  },
+  {
+    "nome": "Figueiredo Ferraz",
+    "categoria": "projetista",
+    "sede_uf": "SP",
+    "especialidades": ["pontes", "rodovias", "metrô", "estruturas protendidas", "consultoria"],
+    "obras_notaveis": ["Rodovia dos Imigrantes", "MASP, estrutura protendida com 74 m de vão livre", "Ponte Internacional Tancredo Neves", "II Ponte Rodoferroviária sobre o Orinoco, vãos estaiados de 300 m", "projeto executivo do Aeroporto Santos Dumont citado no site institucional"],
+    "perfil_vagas": "Escritório de elite de projeto. Vaga curta, entrada por estágio com cálculo de ponte na mão. Marca desde 1941; conferir situação cadastral atual antes de tratar como empregador único.",
+    "site": "http://www.ffcep.com.br/"
+  },
+  {
+    "nome": "Engecorps / TYPSA",
+    "categoria": "projetista",
+    "sede_uf": "SP",
+    "especialidades": ["saneamento", "rodovias", "estruturas", "recursos hídricos", "grupo TYPSA"],
+    "obras_notaveis": ["Escritório paulista de projetos multidisciplinares associado ao grupo espanhol TYPSA. Obra de ponte isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Bom para quem quer projeto de infraestrutura além da ponte pura, inclusive drenagem e saneamento.",
+    "site": "https://www.engecorps.com.br"
+  },
+  {
+    "nome": "Concremat",
+    "categoria": "projetista",
+    "sede_uf": "RJ",
+    "especialidades": ["supervisão e gerenciamento", "projetos de infraestrutura", "rodovias", "OAEs"],
+    "obras_notaveis": ["Uma das maiores consultoras brasileiras de supervisão de infraestrutura. Também aparece na cadeia da Ciclovia Tim Maia, caso que deve ser lido como alerta de responsabilidade de projeto, não como obra-vitrine."],
+    "perfil_vagas": "Volume de vaga maior que o escritório-boutique. Fiscalização de obra do DNIT e de concessão é porta de entrada real.",
+    "site": "https://www.concremat.com.br"
+  },
+  {
+    "nome": "Enecon",
+    "categoria": "projetista",
+    "sede_uf": "NI",
+    "especialidades": ["projetos de estruturas"],
+    "obras_notaveis": ["Nome pedido no briefing. Há homônimos. Nenhuma obra de ponte foi fechada com fonte nesta rodada."],
+    "perfil_vagas": "Cruzar CNPJ e sócios no quadro da ABECE antes de abordar.",
+    "site": null
+  },
+  {
+    "nome": "Prosul",
+    "categoria": "projetista",
+    "sede_uf": "RS",
+    "especialidades": ["projetos rodoviários", "obras de arte", "supervisão no Sul"],
+    "obras_notaveis": ["Consultora associada a projetos rodoviários no Sul. Obra-âncora não revalidada nesta rodada."],
+    "perfil_vagas": "Porta natural para quem quer ficar no Sul e trabalhar a reconstrução gaúcha.",
+    "site": null
+  },
+  {
+    "nome": "Outec",
+    "categoria": "projetista",
+    "sede_uf": "NI",
+    "especialidades": ["projetos de engenharia"],
+    "obras_notaveis": ["Nome genérico, vários CNPJs. Não foi possível cravar o escritório de pontes nesta rodada."],
+    "perfil_vagas": "Não abordar sem razão social completa.",
+    "site": null
+  },
+  {
+    "nome": "JKMF — Júlio Kassoy e Mário Franco",
+    "categoria": "projetista",
+    "sede_uf": "SP",
+    "especialidades": ["grandes estruturas de edifícios", "estruturas especiais", "concreto armado e protendido"],
+    "obras_notaveis": ["Escritório de elite de estruturas especiais em São Paulo. O centro de gravidade histórico é edifício e estrutura singular, não a ponte rodoviária de concessão."],
+    "perfil_vagas": "Teto técnico altíssimo em edifícios. Para ponte, tratar como escola de estruturas, não como empregador óbvio de OAE.",
+    "site": null
+  },
+  {
+    "nome": "França & Associados",
+    "categoria": "projetista",
+    "sede_uf": "SP",
+    "especialidades": ["estruturas de edifícios", "concreto armado"],
+    "obras_notaveis": ["Escritório paulista de referência em estruturas de edificação, ligado à cena da ABECE. Não é um escritório de pontes rodoviárias."],
+    "perfil_vagas": "Carreira de edifício de alto padrão. Comparar com pontes, não misturar o portfólio.",
+    "site": null
+  },
+  {
+    "nome": "Kurkdjian & Fruchtengarten",
+    "categoria": "projetista",
+    "sede_uf": "SP",
+    "especialidades": ["pontes", "grandes estruturas", "concreto protendido"],
+    "obras_notaveis": ["Escritório paulista de pontes e grandes estruturas. Obra isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Alvo direto de quem quer cálculo de ponte em São Paulo. Entrada por indicação e por paper no CBPE.",
+    "site": null
+  },
+  {
+    "nome": "EGT Engenharia",
+    "categoria": "projetista",
+    "sede_uf": "SP",
+    "especialidades": ["pontes estaiadas", "grandes OAEs", "recuperação de estruturas"],
+    "obras_notaveis": ["Escritório de Fernando Stucchi, professor da Escola Politécnica da USP, não do SET/EESC. Referência nacional em ponte estaiada. Obra isolada não reaberta nesta rodada."],
+    "perfil_vagas": "Topo da carreira de projeto de pontes. A porta acadêmica é a POLI, não São Carlos. Mesmo assim é alvo obrigatório de portfólio.",
+    "site": null
+  },
+  {
+    "nome": "Systra",
+    "categoria": "projetista",
+    "sede_uf": "SP",
+    "especialidades": ["metroferroviário", "pontes ferroviárias", "sistemas de transporte"],
+    "obras_notaveis": ["Grupo francês com operação no Brasil, forte em projeto metroferroviário e OAEs associadas."],
+    "perfil_vagas": "Melhor porta para ponte ferroviária e metrô. Processo seletivo de multinacional, francês ajuda e não é obrigatório.",
+    "site": "https://www.systra.com"
+  },
+  {
+    "nome": "Vetec",
+    "categoria": "projetista",
+    "sede_uf": "RJ",
+    "especialidades": ["supervisão de obras", "gerenciamento rodoviário", "consultoria"],
+    "obras_notaveis": ["Consultora carioca de supervisão de infraestrutura. Há homônimos; confirmar a Vetec de supervisão rodoviária."],
+    "perfil_vagas": "Fiscalização e gerenciamento, no mesmo eixo da Concremat. Volume de vaga superior ao do escritório de cálculo.",
+    "site": null
+  },
+  {
+    "nome": "Ecoplan",
+    "categoria": "projetista",
+    "sede_uf": "RS",
+    "especialidades": ["projetos rodoviários", "estudos ambientais", "infraestrutura no Sul"],
+    "obras_notaveis": ["Consultora associada ao mercado rodoviário do Sul. Obra de ponte isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Útil na reconstrução gaúcha e em projetos do DAER. Confirmar a razão social: há várias Ecoplan.",
+    "site": null
+  },
+  {
+    "nome": "Iguatemi",
+    "categoria": "projetista",
+    "sede_uf": "NI",
+    "especialidades": ["nome ambíguo"],
+    "obras_notaveis": ["O nome se confunde com o grupo de shoppings. Nenhum escritório de pontes com essa marca foi confirmado nesta rodada."],
+    "perfil_vagas": "Não abordar a Iguatemi de shoppings como se fosse projetista de OAE.",
+    "site": null
+  },
+  {
+    "nome": "Maia Melo",
+    "categoria": "projetista",
+    "sede_uf": "PE",
+    "especialidades": ["projetos rodoviários", "estruturas", "Nordeste"],
+    "obras_notaveis": ["Escritório recifense tradicional de projetos de infraestrutura. Obra de ponte isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Porta de projeto no Nordeste. Bom par com Queiroz Galvão e Marquise no eixo de obra.",
+    "site": null
+  },
+  {
+    "nome": "Alta Engenharia",
+    "categoria": "projetista",
+    "sede_uf": "NI",
+    "especialidades": ["nome genérico"],
+    "obras_notaveis": ["Dezenas de homônimos no país. Nenhuma Alta foi isolada como escritório nacional de pontes nesta rodada."],
+    "perfil_vagas": "Exigir cidade e nomes dos sócios antes de qualquer contato.",
+    "site": null
+  },
+  {
+    "nome": "Engepontes",
+    "categoria": "projetista",
+    "sede_uf": "NI",
+    "especialidades": ["pontes"],
+    "obras_notaveis": ["O nome indica especialização em pontes. Sede e portfólio não confirmados nesta rodada."],
+    "perfil_vagas": "Buscar no CBPE e no quadro da ABPE antes de tratar como alvo.",
+    "site": null
+  },
+  {
+    "nome": "Ecopontes",
+    "categoria": "especialista",
+    "sede_uf": "NI",
+    "especialidades": ["pontes", "patrocínio técnico do CBPE"],
+    "obras_notaveis": ["Patrocinadora platina do XVII CBPE, 14 e 15 de maio de 2026, ao lado da Gerdau. Fernando Cesar Húngaro, diretor técnico e comercial, estava na abertura (ABECE, jun/2026)."],
+    "perfil_vagas": "Empresa que pagou a mesa principal do congresso de pontes. Alvo prático de abordagem no próprio CBPE.",
+    "site": null
+  },
+  {
+    "nome": "Freyssinet",
+    "categoria": "especialista",
+    "sede_uf": "SP",
+    "especialidades": ["protensão", "estais", "aparelhos de apoio", "juntas", "reparo e reforço"],
+    "obras_notaveis": ["Filial brasileira do grupo francês de protensão e métodos especiais. Presença típica em estaiadas, reforço e troca de aparelhos."],
+    "perfil_vagas": "Melhor escola paga de protensão do país. Engenheiro júnior aprende obra especial, não só planilha.",
+    "site": "https://www.freyssinet.com.br"
+  },
+  {
+    "nome": "VSL",
+    "categoria": "especialista",
+    "sede_uf": "SP",
+    "especialidades": ["protensão", "estais", "pós-tração", "métodos construtivos"],
+    "obras_notaveis": ["Concorrente direta da Freyssinet em pós-tração e estais. Obra brasileira isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Mesmo perfil da Freyssinet. Vale candidatura paralela.",
+    "site": "https://www.vsl.com"
+  },
+  {
+    "nome": "DYWIDAG / DSI",
+    "categoria": "especialista",
+    "sede_uf": "SP",
+    "especialidades": ["protensão", "barras", "ancoragens", "geotecnia de estruturas"],
+    "obras_notaveis": ["Patrocinadora prata do XVII CBPE 2026 (ABECE, jun/2026)."],
+    "perfil_vagas": "Produto e obra especial. Bom para quem quer protensão com pé em fundação.",
+    "site": "https://www.dywidag.com"
+  },
+  {
+    "nome": "Protende",
+    "categoria": "especialista",
+    "sede_uf": "SP",
+    "especialidades": ["protensão", "pós-tração", "equipamentos e execução"],
+    "obras_notaveis": ["Protende ABS foi patrocinadora prata do XVII CBPE 2026 (ABECE, jun/2026). Principal casa brasileira do ramo, ao lado das multinacionais."],
+    "perfil_vagas": "Porta nacional de protensão. Menos marca global, mais obra brasileira.",
+    "site": null
+  },
+  {
+    "nome": "Maurer",
+    "categoria": "especialista",
+    "sede_uf": "NI",
+    "especialidades": ["juntas de dilatação", "aparelhos de apoio"],
+    "obras_notaveis": ["Fabricante alemã de juntas e aparelhos. A operação brasileira e o eventual representante local não foram separados nesta rodada."],
+    "perfil_vagas": "Vaga de produto e assistência técnica, não de cálculo de ponte. Útil para quem quer o detalhe de junta e apoio.",
+    "site": "https://www.maurer.eu"
+  },
+  {
+    "nome": "Bauer",
+    "categoria": "especialista",
+    "sede_uf": "SP",
+    "especialidades": ["fundações especiais", "contenções", "geotecnia de obra de arte"],
+    "obras_notaveis": ["Grupo alemão de fundações. Entra na ponte pela estaca, parede-diafragma e contenção, não pelo tabuleiro."],
+    "perfil_vagas": "Carreira de geotecnia aplicada a OAE. Não é vaga de projetista de superestrutura.",
+    "site": "https://www.bauer.de"
+  },
+  {
+    "nome": "Neorex",
+    "categoria": "especialista",
+    "sede_uf": "NI",
+    "especialidades": ["nome não confirmado no mercado de aparelhos"],
+    "obras_notaveis": ["Pedida no briefing junto de Bauer e Maurer. Nenhuma empresa de aparelhos de apoio com esse nome exato foi confirmada nesta rodada. No CBPE 2026 quem apareceu em neoprene foi a ROMA Neoprene Fretado, patrocinadora prata."],
+    "perfil_vagas": "Não procurar vaga numa Neorex não identificada. Olhar ROMA e Maurer.",
+    "site": null
+  },
+  {
+    "nome": "Gerdau",
+    "categoria": "especialista",
+    "sede_uf": "SP",
+    "especialidades": ["aço para construção", "vergalhão", "perfis", "pontes mistas e metálicas via fornecimento"],
+    "obras_notaveis": ["Patrocinadora platina do XVII CBPE 2026, com a gerente de marketing de construção civil Rosane Bevilaqua na abertura (ABECE, jun/2026). Origem histórica no Rio Grande do Sul; sede corporativa em São Paulo."],
+    "perfil_vagas": "Não é escritório de cálculo. É o fornecedor que senta na mesa do congresso. Vaga em especificação, assistência técnica e desenvolvimento de produto.",
+    "site": "https://www.gerdau.com"
+  },
+  {
+    "nome": "Usiminas",
+    "categoria": "especialista",
+    "sede_uf": "MG",
+    "especialidades": ["aço plano", "estruturas metálicas", "pontes de aço via Usiminas Mecânica"],
+    "obras_notaveis": ["Siderúrgica de Ipatinga. A fabricação de pontes metálicas fica na mecânica do grupo, não na usina. Obra isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Aço e fabricação. Para ponte metálica, separar usina, mecânica e o projetista.",
+    "site": "https://www.usiminas.com"
+  },
+  {
+    "nome": "Brafer",
+    "categoria": "especialista",
+    "sede_uf": "PR",
+    "especialidades": ["estruturas metálicas", "pontes e viadutos de aço", "fabricação e montagem"],
+    "obras_notaveis": ["Fabricante paranaense de estruturas de aço, incluindo OAEs metálicas. Obra isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Chão de fábrica e montagem em Araucária e obra. Porta real de ponte metálica no Sul.",
+    "site": "https://www.brafer.com.br"
+  },
+  {
+    "nome": "Codeme",
+    "categoria": "especialista",
+    "sede_uf": "MG",
+    "especialidades": ["estruturas metálicas", "coberturas", "pontes e passarelas de aço"],
+    "obras_notaveis": ["Fabricante mineira de estruturas de aço. Obra de ponte isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Projeto de fabricação e montagem. Diferente do calculista da OAE de concreto.",
+    "site": "https://www.codeme.com.br"
+  },
+  {
+    "nome": "Medabil",
+    "categoria": "especialista",
+    "sede_uf": "RS",
+    "especialidades": ["estruturas metálicas", "galpões", "edifícios de aço"],
+    "obras_notaveis": ["Fabricante gaúcha de estruturas de aço, com centro de gravidade em edificação industrial. Ponte não é o miolo do portfólio."],
+    "perfil_vagas": "Aço no Rio Grande do Sul. Útil como comparação de carreira metálica, não como casa de pontes rodoviárias.",
+    "site": "https://www.medabil.com.br"
+  },
+  {
+    "nome": "Cassol Pré-fabricados",
+    "categoria": "especialista",
+    "sede_uf": "SC",
+    "especialidades": ["concreto pré-fabricado", "vigas de ponte", "estruturas industriais"],
+    "obras_notaveis": ["Pré-fabricados de Santa Catarina. Não confundir com a rede varejista Cassol Centerlar, que é outro negócio."],
+    "perfil_vagas": "Indústria de pré-moldado. A vaga ensina produção e montagem, que é o tema do livro de El Debs.",
+    "site": null
+  },
+  {
+    "nome": "Leonardi",
+    "categoria": "especialista",
+    "sede_uf": "SP",
+    "especialidades": ["pré-fabricados de concreto", "vigas protendidas para pontes", "edifícios"],
+    "obras_notaveis": ["Pré-fabricadora paulista usada em superestrutura de OAEs de vão pequeno e médio e em edifícios. Obra isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Porta industrial da ponte pré-moldada em São Paulo. Combina com a linha de pesquisa do SET.",
+    "site": "https://www.leonardi.com.br"
+  },
+  {
+    "nome": "Protendit",
+    "categoria": "especialista",
+    "sede_uf": "SP",
+    "especialidades": ["pré-fabricados protendidos", "vigas"],
+    "obras_notaveis": ["Pré-fabricadora de elementos protendidos. Obra-âncora não revalidada nesta rodada; há homônimos."],
+    "perfil_vagas": "Confirmar a planta e se ainda fornece longarina de ponte.",
+    "site": null
+  },
+  {
+    "nome": "Motiva (ex-CCR)",
+    "categoria": "concessionaria",
+    "sede_uf": "SP",
+    "especialidades": ["concessões rodoviárias", "mobilidade", "aeroportos", "inspeção e reforço recorrente de OAEs"],
+    "obras_notaveis": ["Rebatismo do Grupo CCR anunciado em 21/03/2025 (Estadão e CNN). A CCR ViaSul, da Freeway, passou a Motiva Gaúcha em nov/2026 (Jornal do Comércio). ANTT cita Motiva Pantanal (BR-163/MS) e Motiva Minas SP (BR-381) em otimizações de contrato."],
+    "perfil_vagas": "Maior contratante recorrente de inspeção, projeto e obra de OAE em malha concedida. Vaga em engenharia de obras, não em pedágio.",
+    "site": "https://www.motiva.com.br"
+  },
+  {
+    "nome": "EcoRodovias",
+    "categoria": "concessionaria",
+    "sede_uf": "SP",
+    "especialidades": ["concessões rodoviárias", "Imigrantes e Anchieta", "corredores com muita OAE"],
+    "obras_notaveis": ["Controladora de concessões como Ecovias, no sistema Anchieta-Imigrantes, cujo projeto de serra é da Figueiredo Ferraz. ANTT cita Ecovias Capixaba na BR-101/ES/BA após otimização de contrato."],
+    "perfil_vagas": "Estoque denso de viadutos, túneis e pontes. Inspeção e capex de OAE são rotina, não exceção.",
+    "site": "https://www.ecorodovias.com.br"
+  },
+  {
+    "nome": "Arteris",
+    "categoria": "concessionaria",
+    "sede_uf": "SP",
+    "especialidades": ["concessões rodoviárias federais"],
+    "obras_notaveis": ["Grupo histórico de concessões federais. Parte da malha mudou de mão em 2025-2026: a Fernão Dias (BR-381) aparece na ANTT como Motiva Minas SP, e a Régis Bittencourt foi a leilão de otimização em jul/2026 com proposta do Grupo EPR (ANTT, 29/07/2026)."],
+    "perfil_vagas": "Ainda é contratante grande, mas o mapa de lotes está em movimento. Confirmar qual SPE ainda é Arteris antes de mandar currículo para a malha errada.",
+    "site": "https://www.arteris.com.br"
+  },
+  {
+    "nome": "Eixo SP",
+    "categoria": "concessionaria",
+    "sede_uf": "SP",
+    "especialidades": ["concessão rodoviária paulista", "Rodoanel e malha com alto número de OAEs", "Pátria"],
+    "obras_notaveis": ["Concessionária paulista de malha com muitos viadutos e passarelas. Composição acionária não reaberta nesta rodada."],
+    "perfil_vagas": "Capex novo e alargamento de OAE em São Paulo. Bom alvo de inspeção e projeto funcional.",
+    "site": "https://www.eixosp.com.br"
+  },
+  {
+    "nome": "Way",
+    "categoria": "concessionaria",
+    "sede_uf": "NI",
+    "especialidades": ["nome não confirmado"],
+    "obras_notaveis": ["Pedida no briefing como concessionária. Nenhum grupo relevante de rodovias com esse nome exato foi confirmado nas fontes de ANTT e de imprensa desta rodada."],
+    "perfil_vagas": "Não gastar abordagem até achar a SPE e o contrato.",
+    "site": null
+  },
+  {
+    "nome": "Grupo EPR",
+    "categoria": "concessionaria",
+    "sede_uf": "SP",
+    "especialidades": ["concessões rodoviárias novas", "capex de recuperação e duplicação", "Equipav e Perfin"],
+    "obras_notaveis": ["Plataforma criada em 2022 pela Equipav e pela Perfin, sede em São Paulo (site e LinkedIn). Controla EPR Triângulo, Sul de Minas, Vias do Café, Via Mineira, Litoral Pioneiro, Iguaçu e Paraná. Formulário de referência 2026 em grupoepr.com.br. Em jul/2026 apresentou a proposta vencedora da otimização da Régis Bittencourt, contrato estimado em R$ 7,2 bilhões (ANTT)."],
+    "perfil_vagas": "A folha que mais cresce entre as concessionárias novas. Capex contratual obriga obra de OAE nos primeiros anos. Procurar engenharia de obras, não operação de praça.",
+    "site": "https://grupoepr.com.br/"
+  },
+  {
+    "nome": "Entrevias",
+    "categoria": "concessionaria",
+    "sede_uf": "SP",
+    "especialidades": ["concessão de rodovias do interior paulista", "Pátria"],
+    "obras_notaveis": ["Concessionária do interior de São Paulo, malha com muitas OAEs de vão curto e médio sobre rios. Obra isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Bom lugar para ver ponte comum de concessão, que é a maior parte do mercado, não a estaiada.",
+    "site": "https://www.entrevias.com.br"
+  },
+  {
+    "nome": "CART",
+    "categoria": "concessionaria",
+    "sede_uf": "SP",
+    "especialidades": ["Raposo Tavares", "concessão paulista", "OAEs de pista duplicada"],
+    "obras_notaveis": ["Concessionária Auto Raposo Tavares. Corredor com viadutos, passarelas e pontes de duplicação. Obra isolada não revalidada nesta rodada."],
+    "perfil_vagas": "Mesmo perfil da Entrevias: inspeção rotineira e obra de adequação.",
+    "site": "https://www.cart.com.br"
+  }
+]

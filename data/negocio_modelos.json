@@ -1,0 +1,194 @@
+{
+  "nota_calibracao": "Modelo financeiro e matriz de riscos calibrados na Wave 2 (research/05-negocio-arquitetura-consolidado.md), descartando integralmente as alucinações numéricas (CAC de R$ 500k–1,5M e receitas de R$ 50M–500M em 24 meses), erros terminológicos ('Atestado de Regularidade Técnica', 'seguro DPVAT') e DDL SQL com INHERITS da rodada local deepseek-r1:8b (05-deepseek-raw.md). Todos os valores abaixo são premissas bootstrap auditáveis ancoradas no mercado brasileiro de OAE verificado na Frente 2 (banda estimada de R$ 3–8 bi/ano, 59 players mapeados, 2.011 registros reais no PNCP e 6.833 OAEs no SGE/DNIT).",
+  "premissas_gerais": "Mercado endereçável em ano normal estimado entre R$ 3 bi e R$ 8 bi/ano em OAE rodoviária (nova, alargamento, reforço e manutenção relevante), com pico extraordinário em 2024–2026 pela reconstrução do RS. Comprador B2B mais recorrente: concessionárias (31 contratos federais ANTT + malha estadual paulista ARTESP) e construtoras/projetistas de contratos PROARTE e DERs. No comparativo de carreiras, as faixas CLT são ancoradas em RAIS CBO 2142-05 (59.426 vínculos; mediana R$ 11.234/mês; SP R$ 12.204; RJ R$ 13.664; júnior R$ 3.879–6.762; pleno R$ 6.762–15.249; sênior R$ 15.249–22.531) e Robert Half 2026 (Brasília: infra grande porte R$ 8.650–14.000; projetos grande porte R$ 11.000–17.900; IA R$ 19.500–27.100). Os valores de sócio/consultor e recortes por especialidade são estimativas calibradas de mercado, pois não existe pesquisa salarial aberta exclusiva de engenheiros de pontes.",
+  "modelos_negocio": [
+    {
+      "id": "modelo-a-saas",
+      "nome": "Modelo A · SaaS Inteligência OAE (PNCP + VGeo/SGE + CRM)",
+      "icp": "Projetistas de OAE, construtoras médias atuantes em PROARTE/DERs, fornecedores especializados (protensão, aparelhos de apoio, juntas, pré-moldados) e áreas de novos negócios/CAPEX de concessionárias.",
+      "dor_resolvida": "Monitoramento manual fragmentado de editais no PNCP, DERs, DNIT e ObrasGov; falta de vínculo geográfico entre licitações e o cadastro físico VGeo/SGE; baixa visibilidade de concorrentes, descontos homologados e aditivos contratuais.",
+      "preco_mensal_brl": 1800,
+      "preco_descricao": "R$ 900 a R$ 3.500/mês (planos Starter, Pro e Enterprise; ticket médio R$ 1.800/mês)",
+      "ciclo_venda_meses": "1–3 meses",
+      "margem_bruta_pct": 82,
+      "cac_brl": 4500,
+      "ltv_brl": 43200,
+      "payback_meses": 3,
+      "capital_inicial_brl": 35000,
+      "receita_ano1_conservador_brl": 180000,
+      "receita_ano2_conservador_brl": 480000,
+      "receita_ano2_agressivo_brl": 1200000,
+      "barreiras_entrada": "Pipeline confiável de reconciliação entre códigos VGeo/SNV, objetos textuais do PNCP e ObrasGov; base histórica de aditivos e vencedores; credibilidade técnica junto aos decisores do ecossistema ABPE/ABECE/CBPE.",
+      "premissas": "Retenção média de 24 meses (LTV = R$ 1.800 × 24 = R$ 43.200; LTV/CAC = 9,6x; payback em margem bruta = 3,05 meses). Ano 1 conservador: média ~8,3 contas pagantes (fechando mês 12 com 15 contas / MRR R$ 27k). Ano 2 conservador: média ~22 contas (30 no mês 24). Ano 2 agressivo: ~55 contas médias com lançamento do módulo Drenagem/OAC (75 contas no mês 24)."
+    },
+    {
+      "id": "modelo-b-inspecao",
+      "nome": "Modelo B · Inspeção & Reconstituição As-Built Tech-Enabled (Drone + NBR 9452)",
+      "icp": "Concessionárias rodoviárias (EPR, Motiva, EcoRodovias, Arteris, Eixo SP, Entrevias, CART), consórcios intermunicipais, prefeituras com recursos vinculados (MIDR/Defesa Civil) e grandes projetistas/supervisoras (subcontratação de campo).",
+      "dor_resolvida": "Cumprimento recorrente de inspeções rotineiras (bienais) e especiais (quinquenais) sob NBR 9452:2023 e DNIT 010/2024-PRO com menos interdição de tráfego; ausência de cadastro geométrico as-built em pontes antigas e municipais para pleitear verbas de recuperação.",
+      "preco_mensal_brl": 32000,
+      "preco_descricao": "R$ 18.000 a R$ 65.000 por OAE complexa ou lote de 5–10 OAEs municipais/concessões (ticket médio R$ 32.000/lote)",
+      "ciclo_venda_meses": "2–5 meses (B2B) / 4–8 meses (B2G)",
+      "margem_bruta_pct": 62,
+      "cac_brl": 8500,
+      "ltv_brl": 128000,
+      "payback_meses": 4,
+      "capital_inicial_brl": 65000,
+      "receita_ano1_conservador_brl": 256000,
+      "receita_ano2_conservador_brl": 576000,
+      "receita_ano2_agressivo_brl": 1280000,
+      "barreiras_entrada": "Domínio simultâneo de patologia estrutural NBR 9452, operação certificada de drone RTK/fotogrametria, emissão de ART (Lei 6.496/1977), seguro E&O e formação progressiva de acervo técnico (CAT/CAO) no CREA.",
+      "premissas": "Ticket médio de R$ 32.000 por lote/contrato; 4 ciclos/lotes por cliente em 36–48 meses (LTV = R$ 128.000; LTV/CAC = 15,1x). Margem bruta de um único lote (R$ 19.840) já quita o CAC; considerando ciclo comercial e recebimento, payback de 3–4 meses. Capital inicial cobre drone RTK, estação GPU de fotogrametria, licenças e seguro E&O. Ano 1 conservador: 8 lotes; Ano 2 conservador: 18 lotes; Ano 2 agressivo: 40 lotes (2 equipes de campo)."
+    },
+    {
+      "id": "modelo-c-boutique",
+      "nome": "Modelo C · Escritório Boutique Paramétrico (Pontes Rurais/Municipais + Drenagem/OAC)",
+      "icp": "Prefeituras e consórcios intermunicipais em reconstrução pós-cheias (MIDR/Novo PAC), construtoras médias em contratações integradas (Lei 14.133), pré-fabricadoras de concreto e loteadores/produtores rurais.",
+      "dor_resolvida": "Falta de projetos executivos padronizados, rápidos e orçados em SICRO/SINAPI para travessias de vão curto/médio (10–40 m em concreto pré-moldado, mista ou madeira protendida) e Obras de Arte Correntes (galerias celulares BSCC, bueiros e drenagem), faixa rejeitada pelos grandes escritórios tradicionais.",
+      "preco_mensal_brl": 75000,
+      "preco_descricao": "R$ 45.000 a R$ 140.000 por projeto executivo paramétrico com memorial, BIM e planilha SICRO/SINAPI (ticket médio R$ 75.000/projeto)",
+      "ciclo_venda_meses": "3–6 meses",
+      "margem_bruta_pct": 58,
+      "cac_brl": 12000,
+      "ltv_brl": 190000,
+      "payback_meses": 5,
+      "capital_inicial_brl": 50000,
+      "receita_ano1_conservador_brl": 300000,
+      "receita_ano2_conservador_brl": 675000,
+      "receita_ano2_agressivo_brl": 1500000,
+      "barreiras_entrada": "Alta barreira técnica de cálculo estrutural (NBR 7187, NBR 7188:2024, NBR 16694:2020, NBR 7190:2022) + hidráulica/scour, acervo CAT/CAO no CREA, revisão independente e seguro E&O.",
+      "premissas": "Ticket médio de R$ 75.000/projeto com bibliotecas paramétricas reduzindo em 40%–60% o esforço de detalhamento repetitivo. Média de ~2,5 projetos por cliente/construtora recorrente (LTV = R$ 190.000; LTV/CAC = 15,8x). Payback de 4–6 meses (marco inicial de 30% do 1º projeto já supera o CAC). Ano 1 conservador: 4 projetos; Ano 2 conservador: 9 projetos (mix pontes + OAC/drenagem); Ano 2 agressivo: 20 projetos/ano."
+    },
+    {
+      "id": "modelo-d-opencore",
+      "nome": "Modelo D · Plataforma Open-Core OpenBridges (Motor de Autoridade + API/Dados + Leads B2B)",
+      "icp": "Seguradoras e resseguradoras, fundos de infraestrutura, construtechs, analistas de logística, imprensa/universidades (camada aberta) e decisores B2B de concessionárias/projetistas convertidos em leads para os Modelos A, B e C.",
+      "dor_resolvida": "Dados públicos de infraestrutura brasileira são dispersos, mal codificados e sem API limpa com vínculo entre ativos físicos, licitações e risco climático; ao mesmo tempo, novos entrantes em engenharia enfrentam CAC elevado para construir reputação.",
+      "preco_mensal_brl": 1000,
+      "preco_descricao": "Núcleo gratuito (CC-BY 4.0 / MIT) + API, exportações enriquecidas e alertas corporativos de R$ 600 a R$ 2.500/mês (médio R$ 1.000/mês) + geração de leads inbound para B/C",
+      "ciclo_venda_meses": "0,5–2 meses",
+      "margem_bruta_pct": 88,
+      "cac_brl": 1200,
+      "ltv_brl": 24000,
+      "payback_meses": 2,
+      "capital_inicial_brl": 15000,
+      "receita_ano1_conservador_brl": 72000,
+      "receita_ano2_conservador_brl": 216000,
+      "receita_ano2_agressivo_brl": 600000,
+      "barreiras_entrada": "Curadoria técnico-jurídica contínua, reputação aberta junto à comunidade de engenharia/LAI, padronização geoespacial SIRGAS 2000 e histórico versionado de respostas LAI e contratos.",
+      "premissas": "CAC orgânico baixo via SEO, GitHub, comunidade acadêmica (SET/EESC, POLI, Unicamp), relatórios públicos e templates LAI. LTV de R$ 24.000 (24 meses × R$ 1.000/mês) contabiliza apenas a camada paga da API/dados, sem somar o valor incremental dos leads B2B convertidos nos Modelos A, B e C. Payback em margem bruta ~1,4 mês (arredondado para 2 meses). Ano 1 conservador: média 6 assinantes; Ano 2 conservador: 18 assinantes; Ano 2 agressivo: 50 assinantes + contratos corporativos de dados."
+    }
+  ],
+  "riscos_mitigacoes": [
+    {
+      "id": "risco-1",
+      "titulo": "Burocracia e atrasos em licitações B2G (Lei 14.133/2021)",
+      "severidade": "Alta",
+      "descricao": "Contratações públicas diretas sofrem com editais lentos (6–12 meses), impugnações, exigência de acervos CAT/CAO elevados e barreiras de habilitação para empresas recém-criadas.",
+      "mitigacao": "Iniciar geração de receita por clientes B2B privados (concessionárias rodoviárias, projetistas e construtoras médias com decisão em 30–90 dias). No setor público, atuar via subcontratação técnica autorizada, dispensas por valor/emergência (art. 75 da Lei 14.133), consórcios intermunicipais e Atas de Registro de Preço (ARP) à medida que o acervo CAT/CAO for consolidado."
+    },
+    {
+      "id": "risco-2",
+      "titulo": "Inadimplência e risco político em prefeituras municipais",
+      "severidade": "Alta",
+      "descricao": "Municípios apresentam alto risco de atraso de pagamentos (90–180 dias), contingenciamento de caixa e descontinuidade administrativa em trocas de gestão eleitoral.",
+      "mitigacao": "Condicionar início de campo à emissão prévia de nota de empenho, faturar por marcos entregáveis (ex.: 30%/40%/30%), priorizar contratos municipais lastreados em transferências vinculadas (MIDR, Defesa Civil Nacional, emendas, BNDES/BID) e manter no mínimo 60% do faturamento ancorado em concessionárias privadas e fundos de infraestrutura."
+    },
+    {
+      "id": "risco-3",
+      "titulo": "Oligopólio de grandes projetistas e fornecedores de OAE",
+      "severidade": "Alta",
+      "descricao": "O topo de pontes complexas é um oligopólio de reputação dominado por casas históricas (Figueiredo Ferraz, EGT, Kurkdjian & Fruchtengarten, Engecorps/TYPSA, Concremat, Freyssinet, VSL), inviabilizando disputa frontal por pontes estaiadas de R$ 200M no início.",
+      "mitigacao": "Adotar estratégia de nicho na cauda longa negligenciada (pontes rurais/municipais de 10–40 m, lotes regionais de manutenção e drenagem/OAC) e posicionar-se como fornecedor de inteligência comercial (Modelo A) e braço ágil subcontratado de campo/fotogrametria (Modelo B) para as grandes projetistas e supervisoras."
+    },
+    {
+      "id": "risco-4",
+      "titulo": "Responsabilidade Civil, ART (Lei 6.496/1977) e CREA em estudos reconstituídos",
+      "severidade": "Alta",
+      "descricao": "Falhas técnicas ou ambiguidade entre estudo preliminar reconstituído e projeto executivo expõem engenheiros e sócios a ações civis, sanções éticas no CREA e responsabilidade penal (precedentes Ciclovia Tim Maia e Ponte JK).",
+      "mitigacao": "Delimitar hermeticamente em contrato e na ART (Anotação de Responsabilidade Técnica — Lei 6.496/1977 / Res. Confea 1.137/2023) o escopo exato de levantamento geométrico/inspeção preliminar NBR 9452 versus projeto executivo de reforço, condicionando qualquer laudo de capacidade portante ou reforço a ensaios destrutivos e não destrutivos (pacometria, esclerometria, extração de testemunhos, sondagem e batimetria), com revisão técnica independente e Seguro de Responsabilidade Civil Profissional (E&O — Erros e Omissões)."
+    },
+    {
+      "id": "risco-5",
+      "titulo": "Instabilidade de APIs e portais públicos (VGeo, PNCP, Fala.BR)",
+      "severidade": "Média",
+      "descricao": "Fontes públicas brasileiras apresentam mudanças silenciosas de esquema, bloqueios HTTP 403/401, dupla codificação UTF-8 (como verificado em vgeo:vw_oae) e links SEI fechados por login.",
+      "mitigacao": "Implementar pipeline ETL idempotente com retry/backoff, armazenamento imutável de snapshots versionados com checksum SHA-256, cache local, monitoramento automatizado de quebra de schema e redundância entre GeoServer DNIT, PNCP, ObrasGov, CKANs e acervo indexado de respostas LAI."
+    },
+    {
+      "id": "risco-6",
+      "titulo": "Comoditização por IA genérica",
+      "severidade": "Média",
+      "descricao": "Ferramentas de IA generativa barateiam rapidamente scrapers simples de licitações e rascunhos genéricos de memoriais, ameaçando soluções superficiais sem ativos próprios.",
+      "mitigacao": "Construir fosso defensável em ativos cumulativos não replicáveis por prompt: base histórica reconciliada (OAE ↔ SNV ↔ PNCP ↔ ObrasGov ↔ aditivos), repositório próprio de projetos e respostas LAI protocoladas, dados proprietários de campo (nuvens de pontos RTK e inspeções NBR 9452), acervo técnico CAT/CAO no CREA e rede de relacionamento qualificado no ecossistema SET/POLI/ABPE/ABECE."
+    }
+  ],
+  "comparativo_carreiras": [
+    {
+      "area": "Pontes / OAE",
+      "junior_clt_brl": 6800,
+      "pleno_brl": 11800,
+      "senior_brl": 18500,
+      "socio_consultor_brl": 38000,
+      "demanda": "Alta em nicho (concessões EPR/Motiva, PROARTE e reconstrução pós-cheias RS)",
+      "ciclicidade": "Alta (atrelada a leilões, orçamento DNIT e eventos climáticos; 2024–2026 é pico)",
+      "barreira_tecnica": "Muito alta (protensão, hidráulica/scour, fadiga, aparelhos de apoio, responsabilidade penal/civil)",
+      "observacao": "Pouco volume de vagas CLT, mas assimetria elevada para quem assina OAE em concessionária ou vira sócio de escritório especializado. Referências CLT ancoradas na faixa superior da RAIS (mediana geral R$ 11.234; sênior R$ 15,2k–22,5k) e Robert Half projetos grande porte (R$ 11k–17,9k)."
+    },
+    {
+      "area": "Estruturas de Edifícios",
+      "junior_clt_brl": 6200,
+      "pleno_brl": 10800,
+      "senior_brl": 16500,
+      "socio_consultor_brl": 32000,
+      "demanda": "Alta em volume de vagas (mercado amplo da ABECE em SP e capitais)",
+      "ciclicidade": "Alta (sensível a taxa Selic, crédito imobiliário e lançamentos)",
+      "barreira_tecnica": "Média na entrada, alta para assinar torres esbeltas e estruturas especiais",
+      "observacao": "Maior porta de entrada em número de vagas estruturais. Teto técnico de sócio em SP (ex.: casas como JKMF e França) compete com ponte, porém sob concorrência muito mais pulverizada."
+    },
+    {
+      "area": "Geotecnia e Barragens",
+      "junior_clt_brl": 6900,
+      "pleno_brl": 12500,
+      "senior_brl": 19200,
+      "socio_consultor_brl": 40000,
+      "demanda": "Seletiva e contínua (impulsionada por exigências regulatórias pós-Brumadinho e fundações pesadas)",
+      "ciclicidade": "Média (ligada a mineração, licenciamento, auditoria independente e fundações de OAE)",
+      "barreira_tecnica": "Muito alta (mecânica dos solos/rochas, modelagem numérica, instrumentação e responsabilidade penal)",
+      "observacao": "Nicho mais parecido com pontes em barreira técnica e teto de remuneração por laudo/perícia, com ponte natural de atuação em fundações profundas de OAE (estacas/tubulões e erosão/scour)."
+    },
+    {
+      "area": "Drenagem e Saneamento",
+      "junior_clt_brl": 6100,
+      "pleno_brl": 10500,
+      "senior_brl": 15200,
+      "socio_consultor_brl": 26000,
+      "demanda": "Crescente e estável (Marco do Saneamento, Novo PAC Água/Esgoto e resiliência climática urbana)",
+      "ciclicidade": "Baixa a média (contratos longos de concessão de saneamento e obras municipais recorrentes)",
+      "barreira_tecnica": "Média (hidrologia, hidráulica computacional, galerias/OAC e licenciamento ambiental)",
+      "observacao": "Menor volatilidade do que rodovias puras e segunda perna estratégica natural do OpenBridges (transição oae_bridge → oac_drainage). Estabilidade alta em concessionárias, com upside de sócio mais moderado."
+    },
+    {
+      "area": "Infraestrutura e Concessões",
+      "junior_clt_brl": 6700,
+      "pleno_brl": 11500,
+      "senior_brl": 17900,
+      "socio_consultor_brl": 35000,
+      "demanda": "Muito alta (maior folha corporativa da década: ANTT ~R$ 100 bi contratados em 4 anos + malhas estaduais)",
+      "ciclicidade": "Baixa a média (contratos de 30 anos, sujeitos pontualmente a relicitações como Régis/Fernão Dias)",
+      "barreira_tecnica": "Média em cálculo puro, alta em gestão de CAPEX, contratos, seguros, regulação ANTT/ARTESP e NBR 9452",
+      "observacao": "Faixa CLT alinhada diretamente ao guia Robert Half 2026 (eng. civil/infra grande porte R$ 8,65k–14k; eng. projetos grande porte R$ 11k–17,9k em Brasília). Patamar de R$ 35k representa gerência executiva/diretoria de CAPEX ou consultoria independente."
+    },
+    {
+      "area": "Construtech e Dados de Engenharia",
+      "junior_clt_brl": 7800,
+      "pleno_brl": 14500,
+      "senior_brl": 22500,
+      "socio_consultor_brl": 36000,
+      "demanda": "Crescente em nicho (drones, fotogrametria, BIM/GIS, InSAR/PSInSAR e automação de dados públicos)",
+      "ciclicidade": "Baixa ligação ao orçamento fiscal; sensível a ciclos de software B2B e venture capital",
+      "barreira_tecnica": "Alta na interseção (engenheiro que calcula estrutura e programa/modela dados geoespaciais é raro)",
+      "observacao": "CLT acelera mais cedo que a engenharia civil tradicional (referência Robert Half 2026: eng. de IA entre R$ 19,5k e R$ 27,1k supera o teto CLT de projeto). O teto patrimonial depende de equity/SaaS, não de assinatura de ART."
+    }
+  ]
+}

@@ -1,0 +1,826 @@
+{
+  "camada": "vgeo:vw_oae",
+  "servico": "https://servicos.dnit.gov.br/dnitgeo/geoserver/vgeo/ows",
+  "describe_url": "https://servicos.dnit.gov.br/dnitgeo/geoserver/vgeo/ows?service=WFS&version=2.0.0&request=DescribeFeatureType&typeNames=vgeo:vw_oae",
+  "describe_http_status": 200,
+  "schema": [
+    [
+      "id_oae",
+      "xsd:int"
+    ],
+    [
+      "geom",
+      "gml:MultiPointPropertyType"
+    ],
+    [
+      "Codigo_OAE",
+      "xsd:string"
+    ],
+    [
+      "Codigo_SGO",
+      "xsd:string"
+    ],
+    [
+      "Tipo_OAE",
+      "xsd:string"
+    ],
+    [
+      "Latitude",
+      "xsd:double"
+    ],
+    [
+      "Longitude",
+      "xsd:double"
+    ],
+    [
+      "Angulo",
+      "xsd:double"
+    ],
+    [
+      "dt_ini",
+      "xsd:date"
+    ],
+    [
+      "dt_fim",
+      "xsd:date"
+    ],
+    [
+      "vw_oae",
+      "vgeo:vw_oaeType"
+    ]
+  ],
+  "getfeature_url": "https://servicos.dnit.gov.br/dnitgeo/geoserver/vgeo/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=vgeo:vw_oae&outputFormat=application/json&srsName=EPSG:4674",
+  "getfeature_http_status": 200,
+  "arquivo_geojson": "data/dnit_vgeo_vw_oae.geojson",
+  "total_features": 8373,
+  "numberMatched": 8373,
+  "crs": "urn:ogc:def:crs:EPSG::4674",
+  "por_tipo_oae": [
+    [
+      "Ponte",
+      5795
+    ],
+    [
+      "Viaduto",
+      1870
+    ],
+    [
+      "Pontilhão",
+      363
+    ],
+    [
+      "Ponte de Madeira",
+      227
+    ],
+    [
+      "Passagem Inferior",
+      50
+    ],
+    [
+      "Passagem de Animais",
+      39
+    ],
+    [
+      "Passagem de Pedestre",
+      17
+    ],
+    [
+      "Túnel",
+      8
+    ],
+    [
+      "Passagem Superior",
+      4
+    ]
+  ],
+  "observacao_codificacao": "O servidor do DNIT entrega Tipo_OAE com dupla codificação UTF-8 em alguns valores (ex.: 'PontilhÃ£o'). O GeoJSON foi gravado como servido; este resumo mostra o texto corrigido.",
+  "com_codigo_sgo": 5022,
+  "validacao_codigo_oae": {
+    "hipotese": "Codigo_OAE = 'OAE' + BR(3 dígitos) + UF(2) + N/S + lat(2 int + 4 dec) + W/E + lon(2 int + 4 dec)",
+    "coordenada_confere_com_Latitude_Longitude": 8164,
+    "nao_confere": 192,
+    "fora_do_padrao": 17,
+    "exemplos_divergentes": [
+      {
+        "Codigo_OAE": "OAE156APN019841W509250",
+        "Latitude": 1.398414,
+        "Longitude": -50.925051
+      },
+      {
+        "Codigo_OAE": "OAE156APN010150W509262",
+        "Latitude": 1.4015,
+        "Longitude": -50.926213
+      },
+      {
+        "Codigo_OAE": "OAE156APN018831W509245",
+        "Latitude": 1.688319,
+        "Longitude": -50.924563
+      },
+      {
+        "Codigo_OAE": "OAE156APN018473W509015",
+        "Latitude": 1.584735,
+        "Longitude": -50.901597
+      },
+      {
+        "Codigo_OAE": "OAE156APN016443W509042",
+        "Latitude": 1.564432,
+        "Longitude": -50.904276
+      }
+    ],
+    "observacao": "Inferência empírica: o DNIT não documenta publicamente esse formato."
+  },
+  "por_uf_derivada_do_codigo": [
+    [
+      "AC",
+      61
+    ],
+    [
+      "AL",
+      148
+    ],
+    [
+      "AM",
+      216
+    ],
+    [
+      "AP",
+      75
+    ],
+    [
+      "BA",
+      546
+    ],
+    [
+      "CE",
+      321
+    ],
+    [
+      "DF",
+      69
+    ],
+    [
+      "ES",
+      143
+    ],
+    [
+      "GO",
+      347
+    ],
+    [
+      "MA",
+      251
+    ],
+    [
+      "MG",
+      1378
+    ],
+    [
+      "MS",
+      275
+    ],
+    [
+      "MT",
+      221
+    ],
+    [
+      "PA",
+      404
+    ],
+    [
+      "PB",
+      299
+    ],
+    [
+      "PE",
+      669
+    ],
+    [
+      "PI",
+      179
+    ],
+    [
+      "PR",
+      226
+    ],
+    [
+      "RJ",
+      571
+    ],
+    [
+      "RN",
+      199
+    ],
+    [
+      "RO",
+      89
+    ],
+    [
+      "RR",
+      148
+    ],
+    [
+      "RS",
+      692
+    ],
+    [
+      "SC",
+      398
+    ],
+    [
+      "SE",
+      85
+    ],
+    [
+      "SP",
+      220
+    ],
+    [
+      "TO",
+      126
+    ]
+  ],
+  "top20_br_derivada_do_codigo": [
+    [
+      "101",
+      951
+    ],
+    [
+      "116",
+      601
+    ],
+    [
+      "230",
+      339
+    ],
+    [
+      "381",
+      308
+    ],
+    [
+      "153",
+      297
+    ],
+    [
+      "163",
+      229
+    ],
+    [
+      "316",
+      207
+    ],
+    [
+      "262",
+      199
+    ],
+    [
+      "135",
+      194
+    ],
+    [
+      "040",
+      173
+    ],
+    [
+      "158",
+      162
+    ],
+    [
+      "222",
+      159
+    ],
+    [
+      "364",
+      142
+    ],
+    [
+      "174",
+      135
+    ],
+    [
+      "493",
+      128
+    ],
+    [
+      "060",
+      118
+    ],
+    [
+      "020",
+      117
+    ],
+    [
+      "232",
+      113
+    ],
+    [
+      "010",
+      112
+    ],
+    [
+      "290",
+      112
+    ]
+  ],
+  "amostra_localizacao_km_snv": [
+    {
+      "Codigo_OAE": "OAE317ACS099433W674902",
+      "Codigo_SGO": "270058",
+      "Tipo_OAE": "Ponte",
+      "Latitude": -9.943317,
+      "Longitude": -67.49025,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-9.943317&lng=-67.49025&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "317",
+          "uf": "AC",
+          "tipo_trecho": "B",
+          "km": 48.498,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE319AMS054236W620849",
+      "Codigo_SGO": null,
+      "Tipo_OAE": "Ponte",
+      "Latitude": -5.423613,
+      "Longitude": -62.084961,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-5.423613&lng=-62.084961&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "319",
+          "uf": "AM",
+          "tipo_trecho": "B",
+          "km": 382.067,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE116BAS115558W389898",
+      "Codigo_SGO": "050026",
+      "Tipo_OAE": "Ponte",
+      "Latitude": -11.5558,
+      "Longitude": -38.989817,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-11.5558&lng=-38.989817&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "116",
+          "uf": "BA",
+          "tipo_trecho": "B",
+          "km": 346.615,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE415BAS147824W392419",
+      "Codigo_SGO": "050284",
+      "Tipo_OAE": "Ponte",
+      "Latitude": -14.782417,
+      "Longitude": -39.241933,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-14.782417&lng=-39.241933&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "415",
+          "uf": "BA",
+          "tipo_trecho": "B",
+          "km": 34.0,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE404CES050482W407097",
+      "Codigo_SGO": "030182",
+      "Tipo_OAE": "Ponte",
+      "Latitude": -5.048216,
+      "Longitude": -40.709719,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-5.048216&lng=-40.709719&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "404",
+          "uf": "CE",
+          "tipo_trecho": "B",
+          "km": 92.274,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE070GOS157839W482322",
+      "Codigo_SGO": "120263",
+      "Tipo_OAE": "Ponte",
+      "Latitude": -15.783983,
+      "Longitude": -48.2322,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-15.783983&lng=-48.2322&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "070",
+          "uf": "DF",
+          "tipo_trecho": "B",
+          "km": 20.548,
+          "versao_snv": "202610A"
+        },
+        {
+          "br": "070",
+          "uf": "GO",
+          "tipo_trecho": "B",
+          "km": 0.0,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE222MAS036974W454077",
+      "Codigo_SGO": "150023",
+      "Tipo_OAE": "Viaduto",
+      "Latitude": -3.697483,
+      "Longitude": -45.407717,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-3.697483&lng=-45.407717&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "222",
+          "uf": "MA",
+          "tipo_trecho": "B",
+          "km": 365.993,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE116MGS196126W421130",
+      "Codigo_SGO": "060355",
+      "Tipo_OAE": "Ponte",
+      "Latitude": -19.61265,
+      "Longitude": -42.113033,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-19.61265&lng=-42.113033&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "116",
+          "uf": "MG",
+          "tipo_trecho": "B",
+          "km": 505.935,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE262MGS199180W444835",
+      "Codigo_SGO": null,
+      "Tipo_OAE": "Ponte",
+      "Latitude": -19.918073,
+      "Longitude": -44.483517,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-19.918073&lng=-44.483517&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "262",
+          "uf": "MG",
+          "tipo_trecho": "B",
+          "km": 382.098,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE367MGS166621W418337",
+      "Codigo_SGO": null,
+      "Tipo_OAE": "Passagem de Animais",
+      "Latitude": -16.662103,
+      "Longitude": -41.833784,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-16.662103&lng=-41.833784&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "367",
+          "uf": "MG",
+          "tipo_trecho": "B",
+          "km": 258.464,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE452MGS188901W482568",
+      "Codigo_SGO": "060538",
+      "Tipo_OAE": "Viaduto",
+      "Latitude": -18.890133,
+      "Longitude": -48.25685,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-18.890133&lng=-48.25685&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "050",
+          "uf": "MG",
+          "tipo_trecho": "B",
+          "km": 70.008,
+          "versao_snv": "202610A"
+        },
+        {
+          "br": "497",
+          "uf": "MG",
+          "tipo_trecho": "B",
+          "km": 3.992,
+          "versao_snv": "202610A"
+        },
+        {
+          "br": "365",
+          "uf": "MG",
+          "tipo_trecho": "B",
+          "km": 618.692,
+          "versao_snv": "202610A"
+        },
+        {
+          "br": "452",
+          "uf": "MG",
+          "tipo_trecho": "B",
+          "km": 133.008,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE376MSS222863W541727",
+      "Codigo_SGO": "190049",
+      "Tipo_OAE": "Ponte",
+      "Latitude": -22.286383,
+      "Longitude": -54.1727,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-22.286383&lng=-54.1727&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "376",
+          "uf": "MS",
+          "tipo_trecho": "B",
+          "km": 79.471,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE155PAS069281W496804",
+      "Codigo_SGO": "020236",
+      "Tipo_OAE": "Ponte",
+      "Latitude": -6.928178,
+      "Longitude": -49.68041,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-6.928178&lng=-49.68041&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "155",
+          "uf": "PA",
+          "tipo_trecho": "B",
+          "km": 145.602,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE422PAS022602W495986",
+      "Codigo_SGO": null,
+      "Tipo_OAE": "Ponte de Madeira",
+      "Latitude": -2.260278,
+      "Longitude": -49.598611,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-2.260278&lng=-49.598611&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "422",
+          "uf": "PA",
+          "tipo_trecho": "B",
+          "km": 265.56,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE101PES079435W349041",
+      "Codigo_SGO": "040256",
+      "Tipo_OAE": "Ponte",
+      "Latitude": -7.943533,
+      "Longitude": -34.904167,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-7.943533&lng=-34.904167&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "101",
+          "uf": "PE",
+          "tipo_trecho": "B",
+          "km": 54.508,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE232PES080070W389187",
+      "Codigo_SGO": "040085",
+      "Tipo_OAE": "Ponte",
+      "Latitude": -8.007,
+      "Longitude": -38.918717,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-8.007&lng=-38.918717&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "232",
+          "uf": "PE",
+          "tipo_trecho": "B",
+          "km": 482.26,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE226PIS051298W428104",
+      "Codigo_SGO": "180068",
+      "Tipo_OAE": "Ponte",
+      "Latitude": -5.12985,
+      "Longitude": -42.8104,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-5.12985&lng=-42.8104&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "316",
+          "uf": "PI",
+          "tipo_trecho": "B",
+          "km": 0.62,
+          "versao_snv": "202610A"
+        },
+        {
+          "br": "226",
+          "uf": "PI",
+          "tipo_trecho": "B",
+          "km": 277.78,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE040RJS221189W431576",
+      "Codigo_SGO": null,
+      "Tipo_OAE": "Viaduto",
+      "Latitude": -22.118952,
+      "Longitude": -43.15766,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-22.118952&lng=-43.15766&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "040",
+          "uf": "RJ",
+          "tipo_trecho": "B",
+          "km": 21.541,
+          "versao_snv": "202610A"
+        },
+        {
+          "br": "393",
+          "uf": "RJ",
+          "tipo_trecho": "B",
+          "km": 169.797,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE356RJS211678W420829",
+      "Codigo_SGO": null,
+      "Tipo_OAE": "Ponte",
+      "Latitude": -21.167802,
+      "Longitude": -42.082977,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-21.167802&lng=-42.082977&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "356",
+          "uf": "RJ",
+          "tipo_trecho": "B",
+          "km": 11.814,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE421ROS102140W632472",
+      "Codigo_SGO": null,
+      "Tipo_OAE": "Ponte",
+      "Latitude": -10.214088,
+      "Longitude": -63.247236,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-10.214088&lng=-63.247236&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "421",
+          "uf": "RO",
+          "tipo_trecho": "B",
+          "km": 42.019,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE153RSS276622W522862",
+      "Codigo_SGO": "100035",
+      "Tipo_OAE": "Viaduto",
+      "Latitude": -27.66225,
+      "Longitude": -52.286233,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-27.66225&lng=-52.286233&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "153",
+          "uf": "RS",
+          "tipo_trecho": "B",
+          "km": 51.296,
+          "versao_snv": "202610A"
+        },
+        {
+          "br": "480",
+          "uf": "RS",
+          "tipo_trecho": "B",
+          "km": 76.197,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE386RSS288898W524159",
+      "Codigo_SGO": "100189",
+      "Tipo_OAE": "Ponte",
+      "Latitude": -28.889883,
+      "Longitude": -52.415967,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-28.889883&lng=-52.415967&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "386",
+          "uf": "RS",
+          "tipo_trecho": "B",
+          "km": 259.379,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE101SCS290087W495702",
+      "Codigo_SGO": "160235",
+      "Tipo_OAE": "Viaduto",
+      "Latitude": -29.008733,
+      "Longitude": -49.57025,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-29.008733&lng=-49.57025&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "101",
+          "uf": "SC",
+          "tipo_trecho": "B",
+          "km": 420.232,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE116SPS225820W448775",
+      "Codigo_SGO": null,
+      "Tipo_OAE": "Ponte",
+      "Latitude": -22.582029,
+      "Longitude": -44.877569,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-22.582029&lng=-44.877569&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "116",
+          "uf": "SP",
+          "tipo_trecho": "B",
+          "km": 21.835,
+          "versao_snv": "202610A"
+        }
+      ]
+    },
+    {
+      "Codigo_OAE": "OAE242TOS117893W497746",
+      "Codigo_SGO": "230114",
+      "Tipo_OAE": "Ponte",
+      "Latitude": -11.78936,
+      "Longitude": -49.774681,
+      "api_url": "https://servicos.dnit.gov.br/sgplan/apigeo/rotas/localizarkm?lat=-11.78936&lng=-49.774681&r=250&data=2026-12-01",
+      "http_status": 200,
+      "snv": [
+        {
+          "br": "242",
+          "uf": "TO",
+          "tipo_trecho": "B",
+          "km": 478.353,
+          "versao_snv": "202610A"
+        }
+      ]
+    }
+  ],
+  "coletado_em_utc": "2026-12-01T05:54:30+00:00"
+}

@@ -1,0 +1,1235 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenBridges — Atlas aberto de pontes e OAEs do Brasil</title>
+<meta name="description" content="OpenBridges: mapa de pontes na rota, reconstituição da Ponte Prefeito Michel Neme (SP-225), inventário DNIT/PNCP, kit LAI, mercado, academia, colapsos e a lenda do Tietê.">
+<meta name="theme-color" content="#f6f5f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0d10'/%3E%3Cpath d='M4 20h24M7 20v6M25 20v6M16 20v6M7 20c3-7 6-9 9-9s6 2 9 9' stroke='%23f6f5f1' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>
+  try { if (localStorage.getItem('openbridges-theme') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+<link rel="stylesheet" href="./styles.css">
+<script defer src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+<script type="module" src="./js/main.js"></script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="1.5"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V7z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-street" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.2"/><path d="M12 8.5v5.5M8.5 21l3.5-7 3.5 7M8 11h8"/></symbol>
+  <symbol id="i-sat" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17h.01"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M7 7h12l-3-3M17 17H5l3 3"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M6 21h12M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></symbol>
+  <symbol id="i-bridge" viewBox="0 0 24 24"><path d="M2 15h20M5 15v5M19 15v5M12 15v5M5 15c2-5 4.5-7 7-7s5 2 7 7"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+<header class="app-header" id="app-header">
+  <div class="header-row">
+    <a class="brand" id="brand" href="#mapa" aria-label="OpenBridges — página inicial">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="7" class="brand-bg"/>
+        <path class="brand-line" d="M5 24h30M9 24v8M31 24v8M20 24v8M9 24c3.5-8.5 7-11 11-11s7.5 2.5 11 11"/>
+        <path class="brand-line brand-line--thin" d="M5 33.5h30"/>
+      </svg>
+      <span class="brand-text"><strong>OpenBridges</strong><span class="brand-sub">Atlas aberto de Obras de Arte Especiais</span></span>
+    </a>
+    <div class="search" role="search">
+      <label for="global-search" class="sr-only">Buscar no portal</label>
+      <svg class="icon search-icon" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="global-search" type="search" placeholder="Buscar ponte, órgão, empresa, docente, contrato…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="global-search-results">
+      <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      <div id="global-search-results" class="search-results" role="listbox" aria-label="Resultados da busca" hidden></div>
+    </div>
+    <div class="status-pill" id="status-pill" role="status" aria-live="polite">
+      <span class="status-dot" aria-hidden="true"></span><span id="status-text">Carregando dados…</span>
+    </div>
+    <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" aria-label="Ativar modo escuro" title="Alternar modo escuro">
+      <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+    </button>
+  </div>
+  <nav class="tab-nav" id="tab-nav" role="tablist" aria-label="Módulos do portal">
+    <button type="button" role="tab" id="tab-mapa" data-tab="mapa" aria-controls="panel-mapa" aria-selected="true"><span class="tab-num">01</span>Mapa &amp; Rota</button>
+    <button type="button" role="tab" id="tab-reconstituicao" data-tab="reconstituicao" aria-controls="panel-reconstituicao" aria-selected="false" tabindex="-1"><span class="tab-num">02</span>Reconstituição</button>
+    <button type="button" role="tab" id="tab-inventario" data-tab="inventario" aria-controls="panel-inventario" aria-selected="false" tabindex="-1"><span class="tab-num">03</span>Inventário &amp; LAI</button>
+    <button type="button" role="tab" id="tab-mercado" data-tab="mercado" aria-controls="panel-mercado" aria-selected="false" tabindex="-1"><span class="tab-num">04</span>Mercado &amp; Money</button>
+    <button type="button" role="tab" id="tab-academia" data-tab="academia" aria-controls="panel-academia" aria-selected="false" tabindex="-1"><span class="tab-num">05</span>Academia</button>
+    <button type="button" role="tab" id="tab-colapsos" data-tab="colapsos" aria-controls="panel-colapsos" aria-selected="false" tabindex="-1"><span class="tab-num">06</span>Colapsos</button>
+    <button type="button" role="tab" id="tab-tiete" data-tab="tiete" aria-controls="panel-tiete" aria-selected="false" tabindex="-1"><span class="tab-num">07</span>Tietê &amp; Fobia</button>
+  </nav>
+</header>
+
+<noscript><p class="noscript">O OpenBridges precisa de JavaScript para o mapa, os filtros e os gráficos. Os dados abertos continuam disponíveis em <a href="./data/SCHEMA.md">data/SCHEMA.md</a>.</p></noscript>
+
+<main id="main">
+
+<!-- =====================================================================
+     ABA 1 — MAPA & ROTA
+     ===================================================================== -->
+<section class="panel panel--wide" id="panel-mapa" role="tabpanel" aria-labelledby="tab-mapa" tabindex="-1">
+  <div class="panel-head">
+    <p class="eyebrow"><span class="mono">01</span> Mapa &amp; Rota · Widget universal</p>
+    <h1 class="panel-title">Pontes na Minha Rota</h1>
+    <p class="lead">Rota curada <strong>São Carlos (EESC-USP) → Bauru</strong>: 173,27 km pela SP-310 → SP-225, com 38 OAEs deduplicadas e 1 marco histórico adjacente no Rio Tietê. Trace qualquer percurso no Brasil: geocodificação Nominatim, rota OSRM, pontes do OpenStreetMap (Overpass) e cruzamento com a base curada e com as 8.373 OAEs do DNIT VGeo.</p>
+  </div>
+
+  <div class="seg seg--domain" id="domain-toggle" role="radiogroup" aria-label="Domínio de ativos">
+    <button type="button" role="radio" aria-checked="true" data-domain="oae"><svg class="icon" aria-hidden="true"><use href="#i-bridge"/></svg>Pontes / OAEs <span class="tag tag--ok">Ativo</span></button>
+    <button type="button" role="radio" aria-checked="false" data-domain="oac"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>Drenagem / OACs <span class="tag">Roadmap</span></button>
+  </div>
+
+  <div class="route-card card" id="route-card">
+    <form id="route-form" class="route-form" novalidate>
+      <div class="field">
+        <label for="route-origin">Origem</label>
+        <input id="route-origin" name="origin" type="text" autocomplete="off" placeholder="Ex.: São Carlos, SP ou -22.0074, -47.8965" required>
+      </div>
+      <button type="button" id="route-swap" class="icon-btn icon-btn--ghost" aria-label="Inverter origem e destino" title="Inverter origem e destino"><svg class="icon" aria-hidden="true"><use href="#i-swap"/></svg></button>
+      <div class="field">
+        <label for="route-dest">Destino</label>
+        <input id="route-dest" name="dest" type="text" autocomplete="off" placeholder="Ex.: Bauru, SP" required>
+      </div>
+      <button type="submit" id="route-submit" class="btn btn--primary"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg>Mapear Pontes na Rota</button>
+    </form>
+    <div class="route-presets" id="route-presets" role="group" aria-label="Percursos prontos">
+      <span class="muted small">Percursos prontos:</span>
+      <button type="button" class="chip" data-origin="São Carlos, SP" data-dest="Bauru, SP">São Carlos, SP → Bauru, SP</button>
+      <button type="button" class="chip" data-origin="São Carlos, SP" data-dest="São Paulo, SP">São Carlos, SP → São Paulo, SP</button>
+      <button type="button" class="chip" data-origin="Bauru, SP" data-dest="Marília, SP">Bauru, SP → Marília, SP</button>
+      <button type="button" class="chip" data-origin="Porto Alegre, RS" data-dest="Lajeado, RS">Porto Alegre, RS → Lajeado, RS</button>
+    </div>
+    <ol class="steps" id="route-progress" aria-label="Etapas do mapeamento">
+      <li data-step="1"><span class="step-mark" aria-hidden="true"></span><span class="step-label">1. Geocodificando</span></li>
+      <li data-step="2"><span class="step-mark" aria-hidden="true"></span><span class="step-label">2. Rota OSRM</span></li>
+      <li data-step="3"><span class="step-mark" aria-hidden="true"></span><span class="step-label">3. Overpass OAEs</span></li>
+      <li data-step="4"><span class="step-mark" aria-hidden="true"></span><span class="step-label">4. Cruzando base DNIT/OpenBridges</span></li>
+    </ol>
+    <p class="route-message" id="route-message" role="status" aria-live="polite"></p>
+    <div class="route-retry" id="route-retry" hidden></div>
+    <div class="route-summary-row">
+      <p class="route-summary" id="route-summary"></p>
+      <button type="button" class="btn btn--ghost btn--sm" id="route-restore" hidden><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg>Restaurar rota curada</button>
+    </div>
+  </div>
+
+  <div class="map-area" id="map-area">
+    <div class="map-shell">
+      <div id="map" class="map" role="region" aria-label="Mapa interativo das pontes e viadutos"></div>
+      <div class="map-toolbar map-toolbar--left">
+        <div class="seg seg--sm" id="basemap-toggle" role="radiogroup" aria-label="Mapa base">
+          <button type="button" role="radio" aria-checked="true" data-base="carto">Cartográfico</button>
+          <button type="button" role="radio" aria-checked="false" data-base="sat">Satélite</button>
+        </div>
+        <label class="check check--pill" id="labels-wrap" hidden><input type="checkbox" id="labels-toggle" checked> Rótulos</label>
+      </div>
+      <button type="button" class="map-layers-btn icon-btn" id="layers-btn" aria-expanded="false" aria-controls="layers-panel" title="Camadas"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg><span class="sr-only">Camadas</span></button>
+      <div class="map-toolbar map-toolbar--right" id="layers-panel">
+        <p class="layers-title">Camadas</p>
+        <label class="check"><input type="checkbox" id="alt-route-toggle"> Rota alternativa OSRM <span class="mono">159,35 km</span> (tracejada)</label>
+        <label class="check"><input type="checkbox" id="vgeo-toggle"> Camada Nacional DNIT VGeo <span class="mono">(8.373 OAEs)</span></label>
+        <div class="vgeo-filters" id="vgeo-filters" hidden>
+          <label class="sr-only" for="vgeo-uf">UF</label>
+          <select id="vgeo-uf"><option value="">Todas as UFs</option></select>
+          <label class="sr-only" for="vgeo-tipo">Tipo de OAE</label>
+          <select id="vgeo-tipo"><option value="">Todos os tipos</option></select>
+          <p class="vgeo-count mono" id="vgeo-count" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="map-legend" id="map-legend" aria-label="Legenda do mapa">
+        <p class="legend-title">Legenda</p>
+        <ul>
+          <li><span class="mk mk--reconstituido" aria-hidden="true"></span>Reconstituída (estudo)</li>
+          <li><span class="mk mk--falta-projeto" aria-hidden="true"></span>Falta projeto público</li>
+          <li><span class="mk mk--projeto-oficial" aria-hidden="true"></span>Projeto oficial aberto</li>
+          <li><span class="mk mk--adjacente" aria-hidden="true"></span>Marco histórico adjacente (Tietê)</li>
+          <li><span class="mk mk--dnit" aria-hidden="true"></span>OSM × DNIT VGeo (federal)</li>
+          <li><span class="mk mk--osm" aria-hidden="true"></span>Só OSM (não catalogada)</li>
+          <li><span class="mk mk--vgeo" aria-hidden="true"></span>DNIT VGeo (camada nacional)</li>
+          <li><span class="ln ln--main" aria-hidden="true"></span>Rota</li>
+          <li><span class="ln ln--alt" aria-hidden="true"></span>Rota alternativa</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="drawer" id="drawer" aria-label="Pontes da rota selecionada">
+      <div id="drawer-list-view" class="drawer-view">
+        <div class="drawer-head">
+          <p class="eyebrow">OAEs da rota atual</p>
+          <h2 class="drawer-title" id="route-title">São Carlos (EESC-USP) → Bauru · rota curada</h2>
+          <p class="muted small" id="bridge-count"></p>
+          <label class="sr-only" for="bridge-search">Filtrar pontes</label>
+          <input id="bridge-search" class="input" type="search" placeholder="Filtrar por nome, rodovia, município, km…" autocomplete="off">
+          <div class="chips chips--wrap" id="bridge-filter" role="group" aria-label="Filtrar por situação"></div>
+        </div>
+        <ol class="bridge-list" id="bridge-list"></ol>
+      </div>
+      <div id="drawer-detail-view" class="drawer-view" hidden>
+        <button type="button" class="link-btn" id="detail-back"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg>Voltar à lista</button>
+        <article id="bridge-detail" class="bridge-detail" tabindex="-1"></article>
+      </div>
+    </aside>
+
+    <section class="oac-roadmap" id="oac-roadmap" aria-labelledby="oac-title" hidden>
+      <div class="oac-inner">
+        <p class="eyebrow">Roadmap · <span class="mono">asset_type = 'oac_drainage'</span></p>
+        <h2 id="oac-title">Drenagem / Obras de Arte Correntes (OACs)</h2>
+        <p>O mesmo núcleo geoespacial que hoje guarda pontes (<span class="mono">oae_bridge</span>) foi desenhado para receber bueiros, galerias celulares, bacias de detenção, canais e sarjetas sem duplicar tabelas: um discriminador <span class="mono">asset_type</span> na tabela raiz <span class="mono">infrastructure_assets</span> (PostGIS, SIRGAS 2000, <span class="mono">SRID 4674</span>) e fichas técnicas 1:1 por tipo.</p>
+        <div class="oac-grid">
+          <div class="card card--flat">
+            <h3>Esquema extensível</h3>
+<pre class="code"><code>infrastructure_assets
+  asset_type   'oae_bridge' | 'oac_drainage'
+  codigo_oficial, nome, orgao_gestor, uf, municipio
+  rodovia, km_rodovia, geom (SRID 4674)
+  confianca_dados
+
+oae_bridge_specs   (1:1)  tipo_oae, extensao_m, vao_max_m,
+                          classe_carga, status_projeto …
+oac_drainage_specs (1:1)  subtipo_oac, secao_dimensoes_m,
+                          vazao_projeto_m3s, periodo_retorno_anos,
+                          area_bacia_km2, coef_runoff</code></pre>
+          </div>
+          <div class="card card--flat">
+            <h3>Subtipos previstos (<span class="mono">subtipo_oac</span>)</h3>
+            <ul class="tick-list">
+              <li><strong>bueiro_tubular</strong> — BSTC (ex.: D = 1,20 m)</li>
+              <li><strong>galeria_celular</strong> — BSCC (ex.: 3,00 × 2,50 m, duplo)</li>
+              <li><strong>bacia_detencao</strong> — volume de reservação (m³)</li>
+              <li><strong>canal</strong> e <strong>sarjeta_vala</strong> — drenagem superficial</li>
+            </ul>
+            <p class="small muted">Reaproveita sem mudanças <span class="mono">pncp_contracts</span>, <span class="mono">lai_requests</span>, mapas, alertas e CRM. Sequência proposta na pesquisa 05: meses 16–24 do plano.</p>
+          </div>
+        </div>
+        <button type="button" class="btn btn--primary" id="oac-close"><svg class="icon" aria-hidden="true"><use href="#i-bridge"/></svg>Voltar para Pontes / OAEs</button>
+      </div>
+    </section>
+  </div>
+  <p class="fineprint">Base cartográfica © colaboradores do OpenStreetMap (ODbL) · CARTO · imagens Esri. Rotas: OSRM. Pontes: OpenStreetMap/Overpass. Inventário federal: DNIT GeoServer <span class="mono">vgeo:vw_oae</span>. Nada é enviado a servidor do OpenBridges: as consultas saem do seu navegador direto para os serviços públicos.</p>
+</section>
+
+<!-- =====================================================================
+     ABA 2 — RECONSTITUIÇÃO
+     ===================================================================== -->
+<section class="panel" id="panel-reconstituicao" role="tabpanel" aria-labelledby="tab-reconstituicao" tabindex="-1" hidden>
+  <div class="panel-head">
+    <p class="eyebrow"><span class="mono">02</span> Reconstituição · estudo de caso</p>
+    <h1 class="panel-title">Ponte Prefeito Michel Neme — Rio Tietê (SP-225)</h1>
+    <p class="lead">A maior OAE da rota São Carlos → Bauru cruza a Hidrovia Tietê-Paraná no Reservatório de Bariri, na divisa Jaú–Pederneiras (km 199,8). Sem projeto público, reconstituímos a lógica estrutural a partir de dados verificados e a comparamos com um projeto acadêmico de pontes de concreto.</p>
+  </div>
+
+  <div class="callout callout--warn" role="note">
+    <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
+    <div>
+      <p><strong>Estudo educacional de engenharia reversa.</strong> Os cálculos abaixo são uma reconstituição técnico-estrutural preliminar feita com dados públicos (Marinha do Brasil/CFTP, ALESP, DER-SP/Centrovias/Eixo SP, imprensa técnica e geometria OSM/satélite). Não substituem o projeto executivo oficial, o <em>as-built</em> nem laudos de inspeção NBR 9452 — que não estão abertos ao público.</p>
+      <button type="button" class="btn btn--sm btn--secondary" data-lai-bridge="sc-bauru-31"><svg class="icon" aria-hidden="true"><use href="#i-scale"/></svg>Pedir o projeto oficial via LAI</button>
+    </div>
+  </div>
+
+  <div class="kpi-grid kpi-grid--6">
+    <div class="kpi"><p class="kpi-label">Vão navegável (Marinha)</p><p class="kpi-value">41,0 m</p><p class="kpi-note">entre os pilares 14 e 15</p></div>
+    <div class="kpi"><p class="kpi-label">Altura livre</p><p class="kpi-value">7,4 m</p><p class="kpi-note">acima do NA máx. normal</p></div>
+    <div class="kpi"><p class="kpi-label">Cota de referência</p><p class="kpi-value">427,50</p><p class="kpi-note">m.s.n.m. (Reservatório de Bariri)</p></div>
+    <div class="kpi"><p class="kpi-label">Ponte antiga interditada</p><p class="kpi-value">dez/1997</p><p class="kpi-note">choques de barcaças; balsas</p></div>
+    <div class="kpi"><p class="kpi-label">Duplicação Centrovias</p><p class="kpi-value">set/2001</p><p class="kpi-note">vão central reportado até ~70 m</p></div>
+    <div class="kpi"><p class="kpi-label">Gestão atual</p><p class="kpi-value">Eixo SP</p><p class="kpi-note">Lote PiPa, concessão desde 2020</p></div>
+  </div>
+
+  <section class="block" aria-labelledby="rec-dados">
+    <h2 class="block-title" id="rec-dados">Dados verificados da travessia</h2>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th scope="col">Parâmetro</th><th scope="col">Valor / fato verificado</th><th scope="col">Fonte pública</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Denominação</th><td>Ponte Prefeito Michel Neme (prefeito de Pederneiras em 1956–59, 1964–68 e 1973–76)</td><td>ALESP / Prefeitura de Pederneiras / OSM</td></tr>
+          <tr><th scope="row">Localização rodoviária</th><td>SP-225 / BR-369 (Rod. Com. João Ribeiro de Barros), <span class="mono">km 199,8</span> — logo após a praça de pedágio de Jaú (<span class="mono">km 199+400</span>)</td><td>ALESP / Eixo SP / CETESB</td></tr>
+          <tr><th scope="row">Localização hidroviária</th><td>Rio Tietê — Reservatório de Bariri, km 25,2 da carta de navegação</td><td>Marinha do Brasil (CFTP)</td></tr>
+          <tr><th scope="row">Coordenadas (centroide)</th><td class="mono">-22.321144, -48.729270 · km_rota 137,59</td><td>Overpass OSM / OSRM</td></tr>
+          <tr><th scope="row">Configuração viária</th><td>Pista dupla: 2 tabuleiros paralelos, 4 faixas no total (OSM <span class="mono">154052122</span> e <span class="mono">154052273</span>)</td><td>OSM / Eixo SP</td></tr>
+          <tr><th scope="row">Extensão</th><td><span class="mono">300,8 m</span> (pista leste) e <span class="mono">297,0 m</span> (pista oeste) sobre o espelho d'água no OSM; <span class="mono">~526 m</span> nos registros de obra/desmonte, com encontros e aproximações</td><td>OSM + Sampi / Jornal da Cidade de Bauru</td></tr>
+          <tr><th scope="row">Gabarito de navegação</th><td>Vão navegável <span class="mono">41,0 m</span> entre os pilares 14 e 15; altura livre <span class="mono">7,4 m</span> acima do nível máximo normal de operação (<span class="mono">427,50 m.s.n.m.</span>)</td><td>Marinha do Brasil — Roteiro da Hidrovia Tietê-Paraná</td></tr>
+          <tr><th scope="row">Evolução</th><td>Ponte original do DER-SP (pilares a ~30 m) sofreu colisões de barcaças e foi interditada em dez/1997, com travessia por balsas. A nova ponte duplicada da Centrovias (set/2001) elevou o greide e ampliou o vão principal (reportado em até ~70 m). A antiga foi desmontada mecanicamente a partir de nov/2003 — descartou-se a implosão para não abalar a ponte nova vizinha.</td><td>Folha de S.Paulo/UOL (1997), Folha de Londrina, ALESP (2001), Sampi/JCNet (2003)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><strong>Observação forense sobre “pilares 14 e 15”.</strong> Com vãos de aproximação de ≈ 28,5 m e um vão navegável de 41 m, a geometria <span class="mono">17 × 28,5 m + 41 m = 525,5 m</span> explica ao mesmo tempo a extensão histórica (~526 m) e por que o canal aparece exatamente entre os pilares 14 e 15. O trecho marcado como ponte no OSM (297–301 m) é o espelho d'água central entre os aterros avançados. Por rigor, a reconstituição analisa dois cenários documentados: <strong>A</strong> (<span class="mono">L<sub>nav</sub> = 41 m</span>, gabarito da Marinha) e <strong>B</strong> (<span class="mono">L<sub>nav</sub> = 70 m</span>, vão ampliado da obra de 2001).</p>
+  </section>
+
+  <figure class="figure" id="fig-elevacao">
+    <svg id="svg-elevacao" class="diagram" viewBox="0 0 1000 440" role="img" aria-labelledby="svg-elev-title svg-elev-desc">
+      <title id="svg-elev-title">Elevação longitudinal esquemática sobre o canal de navegação (Cenário A)</title>
+      <desc id="svg-elev-desc">Três vãos de aproximação de 28,5 m de cada lado e o vão navegável de 41,0 m entre os pilares P14 e P15, com o gabarito de navegação de 41,0 por 7,4 metros acima do nível 427,50 m e dolfins de proteção junto aos pilares do canal.</desc>
+      <defs>
+        <pattern id="hatch-gab" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="dg-hatch dg-hatch--accent"/></pattern>
+        <pattern id="hatch-dol" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="5" class="dg-hatch dg-hatch--warn"/></pattern>
+      </defs>
+      <!-- escala -->
+      <g class="dg-scale" transform="translate(50 30)">
+        <line x1="0" y1="0" x2="84.9" y2="0" class="dg-dim-strong"/>
+        <line x1="0" y1="-4" x2="0" y2="4" class="dg-dim-strong"/><line x1="42.45" y1="-3" x2="42.45" y2="3" class="dg-dim"/><line x1="84.9" y1="-4" x2="84.9" y2="4" class="dg-dim-strong"/>
+        <text x="0" y="-8" class="dg-label">0</text><text x="84.9" y="-8" class="dg-label" text-anchor="middle">20 m</text>
+        <text x="100" y="4" class="dg-label">escala horizontal · vertical exagerada 2×</text>
+      </g>
+      <!-- água e leito -->
+      <path class="dg-water" d="M20 262 H980 V340 L830 346 L700 354 L587 366 L500 372 L413 366 L330 356 L200 346 L20 340 Z"/>
+      <line x1="20" y1="262" x2="980" y2="262" class="dg-water-line"/>
+      <path class="dg-bed" d="M20 340 L200 346 L330 356 L413 366 L500 372 L587 366 L700 354 L830 346 L980 340 L980 392 L20 392 Z"/>
+      <!-- fundações (esquemáticas) -->
+      <g class="dg-found">
+        <line x1="50" y1="343" x2="50" y2="402"/><line x1="171" y1="346" x2="171" y2="402"/><line x1="292" y1="355" x2="292" y2="404"/>
+        <line x1="413" y1="366" x2="413" y2="410"/><line x1="587" y1="366" x2="587" y2="410"/>
+        <line x1="708" y1="354" x2="708" y2="404"/><line x1="829" y1="346" x2="829" y2="402"/><line x1="950" y1="341" x2="950" y2="402"/>
+      </g>
+      <!-- pilares de aproximação -->
+      <g class="dg-concrete">
+        <rect x="46" y="201" width="8" height="142"/><rect x="167" y="201" width="8" height="145"/><rect x="288" y="201" width="8" height="154"/>
+        <rect x="704" y="201" width="8" height="153"/><rect x="825" y="201" width="8" height="145"/><rect x="946" y="201" width="8" height="140"/>
+        <rect x="39" y="194.1" width="22" height="7"/><rect x="160" y="194.1" width="22" height="7"/><rect x="281" y="194.1" width="22" height="7"/>
+        <rect x="697" y="194.1" width="22" height="7"/><rect x="818" y="194.1" width="22" height="7"/><rect x="939" y="194.1" width="22" height="7"/>
+        <!-- pilares do canal P14 e P15 -->
+        <rect x="407" y="207" width="12" height="159"/><rect x="581" y="207" width="12" height="159"/>
+        <rect x="400" y="199.2" width="26" height="8"/><rect x="574" y="199.2" width="26" height="8"/>
+      </g>
+      <!-- gabarito -->
+      <rect x="419" y="199.2" width="162" height="62.8" class="dg-gabarito"/>
+      <text x="500" y="219" class="dg-label dg-label--strong dg-halo" text-anchor="middle">GABARITO DE NAVEGAÇÃO</text>
+      <text x="500" y="233" class="dg-label dg-halo" text-anchor="middle">41,0 m × 7,4 m (Marinha/CFTP)</text>
+      <!-- comboio -->
+      <g class="dg-barge">
+        <path d="M444 252 H556 L560 262 L556 268 H444 L440 262 Z"/>
+        <rect x="536" y="241" width="16" height="11"/>
+      </g>
+      <!-- dolfins -->
+      <rect x="397" y="229" width="32" height="138" class="dg-dolfin"/>
+      <rect x="571" y="229" width="32" height="138" class="dg-dolfin"/>
+      <line x1="603" y1="236" x2="660" y2="214" class="dg-leader"/>
+      <text x="664" y="212" class="dg-label dg-halo">dolfins / defensas anticolisão</text>
+      <text x="664" y="225" class="dg-label dg-halo">(montante e jusante de P14–P15)</text>
+      <!-- tabuleiro -->
+      <rect x="50" y="179.7" width="363" height="14.4" class="dg-deck"/>
+      <rect x="587" y="179.7" width="363" height="14.4" class="dg-deck"/>
+      <rect x="413" y="179.7" width="174" height="19.5" class="dg-deck dg-deck--box"/>
+      <line x1="50" y1="172.5" x2="950" y2="172.5" class="dg-rail"/>
+      <!-- cota altura livre -->
+      <g class="dg-dimgroup">
+        <line x1="593" y1="199.2" x2="652" y2="199.2" class="dg-ext"/>
+        <line x1="646" y1="199.2" x2="646" y2="262" class="dg-dim-strong"/>
+        <line x1="641" y1="199.2" x2="651" y2="199.2" class="dg-dim-strong"/><line x1="641" y1="262" x2="651" y2="262" class="dg-dim-strong"/>
+        <text x="652" y="248" class="dg-label dg-label--strong dg-halo">7,4 m</text>
+      </g>
+      <!-- cotas de vão -->
+      <g class="dg-dimgroup">
+        <line x1="50" y1="142" x2="950" y2="142" class="dg-dim"/>
+        <line x1="50" y1="136" x2="50" y2="148" class="dg-dim"/><line x1="171" y1="136" x2="171" y2="148" class="dg-dim"/><line x1="292" y1="136" x2="292" y2="148" class="dg-dim"/>
+        <line x1="413" y1="134" x2="413" y2="150" class="dg-dim-strong"/><line x1="587" y1="134" x2="587" y2="150" class="dg-dim-strong"/>
+        <line x1="708" y1="136" x2="708" y2="148" class="dg-dim"/><line x1="829" y1="136" x2="829" y2="148" class="dg-dim"/><line x1="950" y1="136" x2="950" y2="148" class="dg-dim"/>
+        <text x="110.5" y="136" class="dg-label" text-anchor="middle">28,5</text><text x="231.5" y="136" class="dg-label" text-anchor="middle">28,5</text><text x="352.5" y="136" class="dg-label" text-anchor="middle">28,5</text>
+        <text x="500" y="135" class="dg-label dg-label--strong" text-anchor="middle">41,0 m · vão navegável</text>
+        <text x="647.5" y="136" class="dg-label" text-anchor="middle">28,5</text><text x="768.5" y="136" class="dg-label" text-anchor="middle">28,5</text><text x="889.5" y="136" class="dg-label" text-anchor="middle">28,5</text>
+      </g>
+      <text x="500" y="108" class="dg-label" text-anchor="middle">… 17 × 28,5 m + 41,0 m = 525,5 m ≈ 526 m (extensão histórica da travessia) …</text>
+      <text x="232" y="164" class="dg-label dg-halo" text-anchor="middle">vigas pré-moldadas protendidas · h ≈ 1,6–1,8 m</text>
+      <text x="500" y="164" class="dg-label dg-halo" text-anchor="middle">caixão protendido · h = 2,30 m</text>
+      <!-- rótulos de água -->
+      <text x="958" y="256" class="dg-label dg-halo" text-anchor="end">NA máx. normal 427,50 m.s.n.m.</text>
+      <text x="500" y="320" class="dg-label dg-halo" text-anchor="middle">Reservatório de Bariri — Rio Tietê · Hidrovia Tietê-Paraná (km 25,2 da carta)</text>
+      <text x="500" y="286" class="dg-label dg-halo" text-anchor="middle">comboio 3.000–6.000 t</text>
+      <text x="232" y="386" class="dg-label dg-halo" text-anchor="middle">leito e fundações esquemáticos (profundidade não levantada)</text>
+      <!-- pilares -->
+      <g class="dg-label" text-anchor="middle">
+        <text x="50" y="424">P11</text><text x="171" y="424">P12</text><text x="292" y="424">P13</text>
+        <text x="413" y="424" class="dg-label--strong">P14</text><text x="587" y="424" class="dg-label--strong">P15</text>
+        <text x="708" y="424">P16</text><text x="829" y="424">P17</text><text x="950" y="424">P18</text>
+      </g>
+    </svg>
+    <figcaption><strong>Figura 1 — Elevação longitudinal sobre o canal (Cenário A).</strong> Vão navegável de 41,0 m entre P14 e P15, gabarito de 41,0 × 7,4 m acima de 427,50 m.s.n.m. e dolfins independentes protegendo os pilares do canal. Numeração dos demais pilares inferida da geometria 17 × 28,5 + 41 m. O Cenário B (obra de 2001) troca o vão central por <span class="mono">42 + 70 + 42 m</span> em balanços sucessivos.</figcaption>
+  </figure>
+
+  <section class="block" aria-labelledby="rec-comp">
+    <h2 class="block-title" id="rec-comp">Michel Neme × projeto acadêmico SET 412</h2>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th scope="col">Parâmetro</th><th scope="col">Projeto acadêmico SET 412 (EESC-USP, 2026/2)</th><th scope="col">Ponte Pref. Michel Neme (reconstituição)</th><th scope="col">Fator</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Extensão</th><td class="mono">92,0 m (4 × 23,0 m)</td><td class="mono">300,8 m (OSM) a ~526 m (histórico)</td><td class="mono">3,3× a 5,7×</td></tr>
+          <tr><th scope="row">Vão máximo</th><td class="mono">23,0 m</td><td class="mono">41,0 m (A) a 70,0 m (B)</td><td class="mono">1,8× a 3,0×</td></tr>
+          <tr><th scope="row">Fator de momentos (L²)</th><td class="mono">23² = 529 m² (1,0×)</td><td class="mono">41² = 1.681 m² (3,18×) · 70² = 4.900 m² (9,26×)</td><td class="mono">3,2× a 9,3×</td></tr>
+          <tr><th scope="row">Seção transversal</th><td>Seção E0: 2 tabuleiros gêmeos de 15,15 m (3 faixas de 3,75 m + acostamentos de 2,50 e 0,60 m), 30,40 m no total</td><td>2 tabuleiros paralelos de ~11,80 m (2 faixas + acostamento + refúgio), 23,6 m no total</td><td>—</td></tr>
+          <tr><th scope="row">Sistema estrutural</th><td>Concreto armado pré-moldado: 6 longarinas por tabuleiro (h = 1,95 m) + laje de 25 cm</td><td>Concreto protendido: vigas pré-moldadas nas aproximações + viga-caixão em balanços sucessivos no vão navegável</td><td>CA → CP</td></tr>
+          <tr><th scope="row">Obstáculo e método</th><td>Vale com cheia de 82 m; pilares no seco; içamento convencional</td><td>Reservatório profundo e hidrovia ativa: sem cimbramento no canal (balanços sucessivos ou treliça lançadeira)</td><td>—</td></tr>
+          <tr><th scope="row">Ação excepcional dominante</th><td>Impacto de veículos em pilares / vento</td><td>Choque de comboio fluvial (3.000–6.000 t)</td><td class="mono">5–12 MN</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Seção E0 conforme o memorial do projeto acadêmico (Entrega 4, rev. 3). A pesquisa 03 havia simplificado a seção para ~10,8 m e 2 faixas; aqui vale o memorial. <strong>Lição central:</strong> em 23 m o concreto armado pré-moldado atende com folga; em 41–70 m o momento de peso próprio cresce quase uma ordem de grandeza (9,3× em 70 m) e, sem protensão, a altura de concreto armado (<span class="mono">h ≈ L/10 = 7 m</span>) inviabilizaria o peso próprio, o gabarito de 7,4 m e os acessos.</p>
+  </section>
+
+  <section class="block" aria-labelledby="rec-porque">
+    <h2 class="block-title" id="rec-porque">Concepção reconstituída: por que essa solução?</h2>
+    <div class="grid-2">
+      <article class="card">
+        <p class="eyebrow">Vãos de aproximação · L ≈ 28,5–32,0 m</p>
+        <h3>4 ou 5 vigas pré-moldadas protendidas por tabuleiro</h3>
+        <p>Seção I/AASHTO modificada (<span class="mono">h ≈ 1,60–1,80 m</span>), pré-lajes e capa moldada no local, sobre travessas de concreto armado e pares de pilares/tubulões assentes no substrato basáltico sob o reservatório.</p>
+        <p class="muted"><strong>Por quê?</strong> Industrialização no canteiro da margem e lançamento por treliça sem cimbramento dentro da represa.</p>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Vão navegável · A: 41 m contínuo · B: 42 + 70 + 42 m</p>
+        <h3>Viga-caixão unicelular protendida</h3>
+        <ul class="tick-list">
+          <li><strong>Hidrovia ativa:</strong> balanços sucessivos com aduelas moldadas em treliças de avanço dispensam escoramento e não param as barcaças.</li>
+          <li><strong>Torção:</strong> o caixão fechado resiste ao TB-45 excêntrico e ao vento transversal sobre o espelho d'água.</li>
+          <li><strong>Gabarito:</strong> altura variável (mais alta nos pilares, <span class="mono">h<sub>chave</sub> ≈ 2,10 m</span> no centro) libera os 7,4 m sem elevar demais os aterros.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <figure class="figure" id="fig-secao">
+    <svg id="svg-secao" class="diagram" viewBox="0 0 1000 312" role="img" aria-labelledby="svg-sec-title svg-sec-desc">
+      <title id="svg-sec-title">Seções transversais na mesma escala: caixão protendido da Michel Neme e seção E0 do projeto SET 412</title>
+      <desc id="svg-sec-desc">À esquerda, um tabuleiro de 11,80 m em viga-caixão unicelular com 4,20 m de altura no apoio e contorno tracejado de 2,10 m na chave, com 27 cabos de protensão na laje superior. À direita, um tabuleiro de 15,15 m com seis longarinas pré-moldadas de 1,95 m e laje de 25 cm, altura total de 2,20 m.</desc>
+      <text x="195" y="22" class="dg-label dg-label--strong" text-anchor="middle">Michel Neme · caixão protendido (1 tabuleiro, reconstituição)</text>
+      <text x="732" y="22" class="dg-label dg-label--strong" text-anchor="middle">SET 412 · Seção E0 (1 tabuleiro, memorial)</text>
+      <!-- ===== Michel Neme ===== -->
+      <g class="dg-dimgroup">
+        <line x1="30" y1="54" x2="360.4" y2="54" class="dg-dim"/>
+        <line x1="30" y1="48" x2="30" y2="60" class="dg-dim"/><line x1="360.4" y1="48" x2="360.4" y2="60" class="dg-dim"/>
+        <text x="195.2" y="47" class="dg-label dg-label--strong" text-anchor="middle">11,80 m</text>
+      </g>
+      <g class="dg-label dg-label--xs" text-anchor="middle">
+        <text x="59.4" y="94">1,10</text><text x="125.2" y="94">3,60</text><text x="226" y="94">3,60</text><text x="311.4" y="94">2,50</text>
+      </g>
+      <path class="dg-concrete" fill-rule="evenodd" d="M30 100 H360.4 V106.2 L282 108.4 V217.6 H108.4 V108.4 L30 106.2 Z M122.4 116.8 L130.8 108.4 H259.6 L268 116.8 V192.4 L259.6 200.8 H130.8 L122.4 192.4 Z"/>
+      <path class="dg-barrier" d="M30 100 H44 L42 93 L37.5 82 V76.2 H30 Z"/>
+      <path class="dg-barrier" d="M360.4 100 H346.4 L348.4 93 L352.9 82 V76.2 H360.4 Z"/>
+      <line x1="44" y1="98.8" x2="346.4" y2="98.8" class="dg-pave"/>
+      <g class="dg-lane"><line x1="74.8" y1="95" x2="74.8" y2="99"/><line x1="175.6" y1="95" x2="175.6" y2="99"/><line x1="276.4" y1="95" x2="276.4" y2="99"/></g>
+      <g class="dg-chave">
+        <polyline points="108.4,158.8 282,158.8"/>
+        <polyline points="122.4,151.8 268,151.8"/>
+      </g>
+      <text x="195.2" y="176" class="dg-label dg-label--xs" text-anchor="middle">contorno na chave (h = 2,10 m)</text>
+      <g class="dg-tendon">
+        <circle cx="103.4" cy="102.8" r="1.25"/><circle cx="107.4" cy="102.8" r="1.25"/><circle cx="111.4" cy="102.8" r="1.25"/><circle cx="115.4" cy="102.8" r="1.25"/><circle cx="119.4" cy="102.8" r="1.25"/><circle cx="123.4" cy="102.8" r="1.25"/><circle cx="127.4" cy="102.8" r="1.25"/>
+        <circle cx="103.4" cy="105.8" r="1.25"/><circle cx="107.4" cy="105.8" r="1.25"/><circle cx="111.4" cy="105.8" r="1.25"/><circle cx="115.4" cy="105.8" r="1.25"/><circle cx="119.4" cy="105.8" r="1.25"/><circle cx="123.4" cy="105.8" r="1.25"/><circle cx="127.4" cy="105.8" r="1.25"/>
+        <circle cx="263.2" cy="102.8" r="1.25"/><circle cx="267.2" cy="102.8" r="1.25"/><circle cx="271.2" cy="102.8" r="1.25"/><circle cx="275.2" cy="102.8" r="1.25"/><circle cx="279.2" cy="102.8" r="1.25"/><circle cx="283.2" cy="102.8" r="1.25"/><circle cx="287.2" cy="102.8" r="1.25"/>
+        <circle cx="265.2" cy="105.8" r="1.25"/><circle cx="269.2" cy="105.8" r="1.25"/><circle cx="273.2" cy="105.8" r="1.25"/><circle cx="277.2" cy="105.8" r="1.25"/><circle cx="281.2" cy="105.8" r="1.25"/><circle cx="285.2" cy="105.8" r="1.25"/>
+      </g>
+      <g class="dg-dimgroup">
+        <line x1="108.4" y1="236" x2="282" y2="236" class="dg-dim"/>
+        <line x1="108.4" y1="230" x2="108.4" y2="242" class="dg-dim"/><line x1="282" y1="230" x2="282" y2="242" class="dg-dim"/>
+        <text x="195.2" y="252" class="dg-label" text-anchor="middle">b inf = 6,20 m</text>
+        <line x1="362" y1="217.6" x2="384" y2="217.6" class="dg-ext"/><line x1="362" y1="158.8" x2="406" y2="158.8" class="dg-ext"/>
+        <line x1="378" y1="100" x2="378" y2="217.6" class="dg-dim-strong"/><line x1="373" y1="217.6" x2="383" y2="217.6" class="dg-dim-strong"/><line x1="373" y1="100" x2="383" y2="100" class="dg-dim-strong"/>
+        <line x1="400" y1="100" x2="400" y2="158.8" class="dg-dim"/><line x1="395" y1="158.8" x2="405" y2="158.8" class="dg-dim"/><line x1="395" y1="100" x2="405" y2="100" class="dg-dim"/>
+        <text transform="translate(391 196) rotate(-90)" class="dg-label dg-label--strong">h apoio 4,20 m</text>
+        <text transform="translate(413 153) rotate(-90)" class="dg-label">h chave 2,10</text>
+      </g>
+      <!-- ===== SET 412 ===== -->
+      <g class="dg-dimgroup">
+        <line x1="520" y1="54" x2="944.2" y2="54" class="dg-dim"/>
+        <line x1="520" y1="48" x2="520" y2="60" class="dg-dim"/><line x1="944.2" y1="48" x2="944.2" y2="60" class="dg-dim"/>
+        <text x="732.1" y="47" class="dg-label dg-label--strong" text-anchor="middle">15,15 m</text>
+      </g>
+      <g class="dg-label dg-label--xs" text-anchor="middle">
+        <text x="600.5" y="94">3,75</text><text x="705.5" y="94">3,75</text><text x="810.5" y="94">3,75</text><text x="898" y="94">2,50</text>
+      </g>
+      <rect x="534.2" y="107" width="396.2" height="47.6" class="dg-transv"/>
+      <rect x="520" y="100" width="424.2" height="7" class="dg-concrete"/>
+      <path class="dg-barrier" d="M520 100 H531.2 L529.6 93 L526 82 V76.2 H520 Z"/>
+      <path class="dg-barrier" d="M944.2 100 H933 L934.6 93 L938.2 82 V76.2 H944.2 Z"/>
+      <line x1="531.2" y1="98.8" x2="933" y2="98.8" class="dg-pave"/>
+      <g class="dg-lane"><line x1="548" y1="95" x2="548" y2="99"/><line x1="653" y1="95" x2="653" y2="99"/><line x1="758" y1="95" x2="758" y2="99"/><line x1="863" y1="95" x2="863" y2="99"/></g>
+      <g class="dg-concrete">
+        <path d="M520.2 107 H548.2 V111.2 L537 114 V151.8 L542.6 156 V161.6 H525.8 V156 L531.4 151.8 V114 L520.2 111.2 Z"/>
+        <path d="M599.44 107 H627.44 V111.2 L616.24 114 V151.8 L621.84 156 V161.6 H605.04 V156 L610.64 151.8 V114 L599.44 111.2 Z"/>
+        <path d="M678.68 107 H706.68 V111.2 L695.48 114 V151.8 L701.08 156 V161.6 H684.28 V156 L689.88 151.8 V114 L678.68 111.2 Z"/>
+        <path d="M757.92 107 H785.92 V111.2 L774.72 114 V151.8 L780.32 156 V161.6 H763.52 V156 L769.12 151.8 V114 L757.92 111.2 Z"/>
+        <path d="M837.16 107 H865.16 V111.2 L853.96 114 V151.8 L859.56 156 V161.6 H842.76 V156 L848.36 151.8 V114 L837.16 111.2 Z"/>
+        <path d="M916.4 107 H944.2 V111.2 L933.2 114 V151.8 L938.8 156 V161.6 H922 V156 L927.6 151.8 V114 L916.4 111.2 Z"/>
+      </g>
+      <g class="dg-dimgroup">
+        <line x1="534.2" y1="178" x2="613.44" y2="178" class="dg-dim"/>
+        <line x1="534.2" y1="172" x2="534.2" y2="184" class="dg-dim"/><line x1="613.44" y1="172" x2="613.44" y2="184" class="dg-dim"/>
+        <text x="573.8" y="194" class="dg-label" text-anchor="middle">2,83</text>
+        <text x="782" y="194" class="dg-label" text-anchor="middle">6 longarinas pré-moldadas (mesa 100 · alma 20 · talão 60 cm)</text>
+        <line x1="946" y1="161.6" x2="966" y2="161.6" class="dg-ext"/>
+        <line x1="960" y1="100" x2="960" y2="161.6" class="dg-dim-strong"/><line x1="955" y1="161.6" x2="965" y2="161.6" class="dg-dim-strong"/><line x1="955" y1="100" x2="965" y2="100" class="dg-dim-strong"/>
+        <text transform="translate(976 168) rotate(-90)" class="dg-label dg-label--strong">2,20 m (1,95 + 0,25)</text>
+      </g>
+      <!-- legenda -->
+      <g transform="translate(30 276)" class="dg-legend">
+        <circle cx="4" cy="-4" r="2.4" class="dg-tendon-mark"/><text x="12" y="0" class="dg-label">cabo 12 Ø 15,2 mm (~27 no apoio, Cenário B)</text>
+        <line x1="340" y1="-4" x2="364" y2="-4" class="dg-chave-line"/><text x="370" y="0" class="dg-label">contorno da seção na chave</text>
+        <rect x="590" y="-10" width="18" height="10" class="dg-transv"/><text x="614" y="0" class="dg-label">transversina de apoio (40 × 170 cm)</text>
+      </g>
+      <text x="970" y="300" class="dg-label" text-anchor="end">mesma escala · 1 m = 28 px</text>
+    </svg>
+    <figcaption><strong>Figura 2 — Seções transversais na mesma escala.</strong> À esquerda, a seção típica reconstituída do vão navegável (Cenário B): <span class="mono">b = 11,80 m</span>, <span class="mono">b<sub>inf</sub> = 6,20 m</span>, almas ≈ 0,50 m, laje inferior de 0,60 m no apoio e 0,25 m na chave, <span class="mono">h<sub>apoio</sub> = 4,20 m</span> e <span class="mono">h<sub>chave</sub> = 2,10 m</span>. À direita, a seção E0 do projeto acadêmico: 6 longarinas de concreto armado pré-moldado a 2,83 m, laje de 25 cm (pré-laje 6 + capa 19), barreiras de 0,40 m; espessuras de mesa e talão desenhadas de forma esquemática.</figcaption>
+  </figure>
+
+  <section class="block" aria-labelledby="rec-predim">
+    <h2 class="block-title" id="rec-predim">Pré-dimensionamento (1 tabuleiro = 11,80 m)</h2>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th scope="col">Elemento</th><th scope="col">Cenário A — contínuo, L = 41 m</th><th scope="col">Cenário B — balanço sucessivo, L = 70 m</th><th scope="col">Critério</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Altura/vão (h/L)</th><td>L/16 a L/20 = 2,05–2,56 m → <strong class="mono">h = 2,30 m</strong> constante</td><td>Apoio L/16 a L/18 = 3,89–4,38 m → <strong class="mono">h<sub>ap</sub> = 4,20 m</strong> · chave L/33 → <strong class="mono">h<sub>ch</sub> = 2,10 m</strong></td><td>Leonhardt / Pfeil / Mason</td></tr>
+          <tr><th scope="row">Caixão e balanços</th><td>b<sub>inf</sub> = 6,0 m, balanços laterais de 2,9 m</td><td>b<sub>inf</sub> = 6,2 m, almas 0,45–0,55 m, laje sup. 0,28–0,40 m, laje inf. 0,25–0,60 m (apoios)</td><td>Peso próprio × alojamento de cabos</td></tr>
+          <tr><th scope="row">Área média de concreto</th><td class="mono">A<sub>c</sub> ≈ 6,8 m² (g<sub>pp</sub> = 170,0 kN/m)</td><td class="mono">apoio 10,5 m² → chave 6,7 m² (média 8,6 m²; g<sub>pp,méd</sub> = 215,0 kN/m)</td><td class="mono">γ<sub>c</sub> = 25 kN/m³, f<sub>ck</sub> ≥ 40 MPa</td></tr>
+          <tr><th scope="row">Aparelhos de apoio</th><td>Neoprene fretado especial ou <em>pot bearing</em> para ~6.500 kN/pilar</td><td><em>Pot bearings</em> de 9.000–10.000 kN (2 por pilar; reação de serviço ≈ <strong class="mono">17.300 kN</strong>) ou engaste monolítico em pilar de lâmina dupla</td><td>ΔL ≈ ±60–90 mm em 300 m</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="rec-esforcos">
+    <h2 class="block-title" id="rec-esforcos">Ações verticais: TB-45 (NBR 7188:2013) × TB-36 (NBR 7188:1984)</h2>
+    <div class="grid-2">
+      <div class="card card--flat formula-card">
+        <p class="eyebrow">TB-450 · NBR 7188:2013</p>
+        <p>Veículo de 450 kN (3 eixos de 150 kN a 1,5 m; 18 m²) + multidão <span class="mono">q = 5,0 kN/m²</span> em toda a pista (q<sub>45</sub> = 54,0 kN/m; P<sub>exc</sub> = 360 kN).</p>
+        <p class="formula">CIV = 1 + 1,06 · 20 / (L + 50) · CIA = 1,25 nas juntas</p>
+      </div>
+      <div class="card card--flat formula-card">
+        <p class="eyebrow">TB-36 · NBR 7188:1984 (norma da ponte antiga)</p>
+        <p>Veículo de 360 kN (P<sub>exc</sub> = 270 kN), <span class="mono">q = 5,0 kN/m²</span> na faixa do veículo (3 m) e <span class="mono">q′ = 3,0 kN/m²</span> no restante (q<sub>36</sub> = 38,4 kN/m).</p>
+        <p class="formula">φ = máx(1,0; 1,4 − 0,007 L)</p>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table data-table--num">
+        <caption>Um tabuleiro (b = 11,80 m; b<sub>rol</sub> = 10,80 m; 2 faixas, CNF = 1,00), pavimento de 9 cm (23,3 kN/m) e 2 barreiras (13,0 kN/m). Momentos isostáticos em kN·m.</caption>
+        <thead><tr><th scope="col">Estrutura / vão</th><th scope="col">g<sub>tot</sub> (kN/m)</th><th scope="col">CIV<sub>2013</sub> / φ<sub>1984</sub></th><th scope="col">M<sub>g</sub></th><th scope="col">M<sub>q,TB45</sub></th><th scope="col">M<sub>q,TB36</sub></th><th scope="col">TB-45 × TB-36</th><th scope="col">V<sub>d,TB45</sub> apoio (kN)</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">SET 412 (L = 23,0 m; b<sub>rol</sub> = 10,0 m)*</th><td>154,6</td><td>1,290 / 1,239</td><td>10.223</td><td>6.705</td><td>4.706</td><td><span class="bar-cell"><span class="bar-fill" style="--v:42.5"></span><strong>+42,5%</strong></span></td><td>4.165</td></tr>
+          <tr><th scope="row">Michel Neme — aproximação (L = 28,5 m)</th><td>176,3</td><td>1,270 / 1,200</td><td>17.903</td><td>9.992</td><td>6.828</td><td><span class="bar-cell"><span class="bar-fill" style="--v:46.3"></span><strong>+46,3%</strong></span></td><td>5.508</td></tr>
+          <tr><th scope="row">Michel Neme — Cenário A (L = 41,0 m)</th><td>206,3</td><td>1,233 / 1,113</td><td>43.355</td><td>18.318</td><td>11.911</td><td><span class="bar-cell"><span class="bar-fill" style="--v:53.8"></span><strong>+53,8%</strong></span></td><td>8.399</td></tr>
+          <tr><th scope="row">Michel Neme — Cenário B (L = 70,0 m)</th><td>251,3</td><td>1,177 / 1,000</td><td>153.938</td><td>46.119</td><td>28.110</td><td><span class="bar-cell"><span class="bar-fill" style="--v:64.1"></span><strong>+64,1%</strong></span></td><td>15.833</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">O salto de +42,5% a +64,1% nos momentos de carga móvel vem de três efeitos somados: +25% no veículo-tipo, +66,7% na multidão fora da faixa do veículo (3 → 5 kN/m²) e redução mais suave do coeficiente de impacto em vãos longos. Isso explica por que pontes paulistas dos anos 1960–70, como a antiga ponte da SP-225, operavam perto do limite diante dos rodotrens de 74 t. <span class="muted">*Linha SET 412 calculada na pesquisa com largura carregável simplificada de 10,0 m; vale pela razão TB-45/TB-36.</span></p>
+  </section>
+
+  <section class="block" aria-labelledby="rec-elu">
+    <h2 class="block-title" id="rec-elu">Ordem de grandeza no ELU (M<sub>d</sub> = 1,35 M<sub>g</sub> + 1,50 M<sub>q</sub>)</h2>
+    <div class="grid-3">
+      <article class="card">
+        <p class="eyebrow">Cenário A · L = 41 m · h = 2,30 m</p>
+        <dl class="dl">
+          <div><dt>M<sub>d</sub><sup>−</sup> no pilar</dt><dd class="mono">≈ 73.100 kN·m</dd></div>
+          <div><dt>M<sub>d</sub><sup>+</sup> no vão</dt><dd class="mono">≈ 55.900 kN·m</dd></div>
+          <div><dt>Protensão (CP-190 RB Ø15,2 mm)</dt><dd>~16 cabos de 12 cordoalhas no apoio; ~12 no meio do vão</dd></div>
+        </dl>
+      </article>
+      <article class="card card--accent">
+        <p class="eyebrow">Cenário B · L = 70 m · h<sub>ap</sub> 4,20 → h<sub>ch</sub> 2,10 m</p>
+        <dl class="dl">
+          <div><dt>M<sub>d</sub><sup>−</sup> no apoio</dt><dd class="mono dd-big">≈ 236.700 kN·m</dd></div>
+          <div><dt>M<sub>d</sub><sup>+</sup> na chave</dt><dd class="mono">≈ 65.700 kN·m</dd></div>
+          <div><dt>Protensão no apoio</dt><dd>F<sub>u</sub> ≈ 66.300 kN → ~318 cordoalhas = <strong>~27 cabos 12 Ø 15,2 mm</strong> na laje superior (~13–14 por alma)</dd></div>
+          <div><dt>Protensão na chave</dt><dd>F<sub>u</sub> ≈ 36.800 kN → ~15 cabos de 12 cordoalhas na laje inferior</dd></div>
+        </dl>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Ação fluvial excepcional</p>
+        <p class="formula">E<sub>c</sub> = ½ · C<sub>H</sub> · m · v²</p>
+        <dl class="dl">
+          <div><dt>Comboio Tietê-Paraná</dt><dd>m = 3.000–6.000 t · v = 2,0–2,5 m/s · C<sub>H</sub> = 1,05</dd></div>
+          <div><dt>Energia cinética</dt><dd class="mono dd-big">6,3 a 19,7 MJ</dd></div>
+          <div><dt>Força equivalente</dt><dd class="mono">5 a 12 MN (500 a 1.200 tf)</dd></div>
+        </dl>
+        <p class="small muted">Pilar comum não resiste sem colapso localizado — daí os dolfins independentes e as defensas flutuantes no canal.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="rec-manut">
+    <h2 class="block-title" id="rec-manut">Plano de manutenção e inspeção (ABNT NBR 9452)</h2>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th scope="col">Componente / mecanismo</th><th scope="col">Risco na ponte do Tietê</th><th scope="col">Ação preventiva / periodicidade</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Juntas de dilatação e lajes de transição</th><td><span class="sev sev--high">Alto</span> impacto cíclico de rodotrens (CIA = 1,25) rompe perfis e infiltra água nos aparelhos</td><td>Inspeção rotineira anual; troca preventiva a cada 7–10 anos; reparo imediato de degraus na cabeceira</td></tr>
+          <tr><th scope="row">Drenagem do tabuleiro</th><td><span class="sev sev--midhigh">Médio-alto</span> entupimento gera lâmina d'água e escorrimento contaminado</td><td>Limpeza semestral; prolongar buzinotes para afastar o efluente do concreto</td></tr>
+          <tr><th scope="row">Dolfins, defensas e sinalização náutica</th><td><span class="sev sev--crit">Crítico (segurança)</span> abalroamento por comboios em névoa ou falha de leme</td><td>Inspeção conjunta Eixo SP + DH/Marinha; verificação subaquática a cada 5 anos (ou imediata após abalroamento) e batimetria de solapamento</td></tr>
+          <tr><th scope="row">Protensão, carbonatação e corrosão</th><td><span class="sev sev--mid">Médio (longo prazo)</span> umidade alta do reservatório favorece carbonatação em nichos de ancoragem</td><td>Inspeção especial quinquenal com ensaios não destrutivos e inspeção interna das células do caixão</td></tr>
+          <tr><th scope="row">Aparelhos de apoio</th><td><span class="sev sev--mid">Médio</span> esmagamento, distorção ou corrosão de chapas PTFE</td><td>Verificação anual de deslocamentos térmicos; macaqueamento e troca em ciclos de 25–30 anos</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small muted">Fontes: Marinha do Brasil/CFTP (Roteiro da Hidrovia Tietê-Paraná), ALESP, Folha de S.Paulo/UOL, Folha de Londrina, Sampi/JCNet, ARTESP/Eixo SP, ABNT NBR 7188, NBR 9452:2023; literatura clássica (Leonhardt, Pfeil, Mason). Texto-base: <span class="mono">research/03-rota-sc-bauru-reconstituicao-tiete-fobia.md</span>.</p>
+  </section>
+</section>
+
+<!-- =====================================================================
+     ABA 3 — INVENTÁRIO & LAI
+     ===================================================================== -->
+<section class="panel" id="panel-inventario" role="tabpanel" aria-labelledby="tab-inventario" tabindex="-1" hidden>
+  <div class="panel-head">
+    <p class="eyebrow"><span class="mono">03</span> Inventário &amp; LAI</p>
+    <h1 class="panel-title">Bases do Brasil, PNCP &amp; Kit Jurídico</h1>
+    <p class="lead">Onde está cada dado de ponte no Brasil, o que é aberto, o que exige Lei de Acesso à Informação — e um gerador de pedidos prontos para protocolar.</p>
+  </div>
+
+  <div class="kpi-grid">
+    <div class="kpi"><p class="kpi-label">DNIT VGeo · <span class="mono">vgeo:vw_oae</span></p><p class="kpi-value" id="kpi-vgeo-total">8.373</p><p class="kpi-note">OAEs federais georreferenciadas; só código, tipo, coordenadas e ângulo</p></div>
+    <div class="kpi"><p class="kpi-label">SGE · Relatório de Gestão DNIT 2024</p><p class="kpi-value" id="kpi-sge">6.833</p><p class="kpi-note"><strong>178</strong> críticas (2,6%) · <strong>758</strong> ruins (11,1%)</p></div>
+    <div class="kpi"><p class="kpi-label">PNCP · licitações e contratos de OAE</p><p class="kpi-value" id="kpi-pncp-total">2.011</p><p class="kpi-note" id="kpi-pncp-split">1.080 editais + 931 contratos · 1.258 municipais</p></div>
+    <div class="kpi"><p class="kpi-label">Fontes oficiais catalogadas</p><p class="kpi-value" id="kpi-fontes">36</p><p class="kpi-note" id="kpi-fontes-note">federais, estaduais e municipais</p></div>
+  </div>
+
+  <section class="block" aria-labelledby="fontes-title">
+    <div class="block-head">
+      <h2 class="block-title" id="fontes-title">Fontes oficiais: o que está aberto e o que falta</h2>
+      <p class="muted">O PDF do projeto, a nota de inspeção e o custo isolado quase nunca estão nas bases abertas — por isso o caminho passa pelo PNCP ou pela LAI.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filtros das fontes">
+      <label class="field field--grow"><span>Buscar</span><input id="fontes-search" class="input" type="search" placeholder="Órgão, sistema, campo…" autocomplete="off"></label>
+      <label class="field"><span>Esfera</span><select id="fontes-esfera" class="input"><option value="">Todas</option></select></label>
+      <label class="field"><span>LAI</span><select id="fontes-lai" class="input"><option value="">Todas</option><option value="sim">Exige LAI</option><option value="nao">Dados abertos</option></select></label>
+      <p class="filters-count mono" id="fontes-count" aria-live="polite"></p>
+    </div>
+    <div class="fontes-list" id="fontes-list"></div>
+  </section>
+
+  <section class="block" aria-labelledby="pncp-title">
+    <div class="block-head">
+      <h2 class="block-title" id="pncp-title">Explorador PNCP · 250 registros selecionados</h2>
+      <p class="muted">Subconjunto web com os 100 registros enriquecidos (anexos, vencedor, aditivos) e 150 de maior valor/recentes, de um universo de 2.011. Os gráficos usam o universo completo.</p>
+    </div>
+    <div class="grid-2 charts-row">
+      <figure class="chart-card">
+        <figcaption class="chart-title">Top 12 UFs <span class="muted">· 2.011 registros</span></figcaption>
+        <div class="chart-box" style="--h: 330px"><canvas id="chart-pncp-uf" role="img" aria-label="Gráfico de barras: registros PNCP por UF"></canvas></div>
+        <details class="chart-table"><summary>Ver tabela</summary><div id="table-pncp-uf"></div></details>
+      </figure>
+      <figure class="chart-card">
+        <figcaption class="chart-title">Por esfera <span class="muted">· 2.011 registros</span></figcaption>
+        <div class="chart-box" style="--h: 330px"><canvas id="chart-pncp-esfera" role="img" aria-label="Gráfico de barras: registros PNCP por esfera"></canvas></div>
+        <details class="chart-table"><summary>Ver tabela</summary><div id="table-pncp-esfera"></div></details>
+      </figure>
+    </div>
+    <div class="filters" role="group" aria-label="Filtros do PNCP">
+      <label class="field field--grow"><span>Buscar</span><input id="pncp-search" class="input" type="search" placeholder="Objeto, órgão, fornecedor, município, nº de controle…" autocomplete="off"></label>
+      <label class="field"><span>UF</span><select id="pncp-uf" class="input"><option value="">Todas</option></select></label>
+      <label class="field"><span>Tipo</span><select id="pncp-tipo" class="input"><option value="">Todos</option><option value="edital">Edital</option><option value="contrato">Contrato</option></select></label>
+      <label class="field"><span>Esfera</span><select id="pncp-esfera" class="input"><option value="">Todas</option></select></label>
+      <label class="field"><span>Ordenar</span><select id="pncp-sort" class="input"><option value="valor">Maior valor</option><option value="data">Mais recente</option><option value="anexos">Mais anexos</option></select></label>
+      <label class="check check--field"><input type="checkbox" id="pncp-enriquecidos"> Só enriquecidos</label>
+      <p class="filters-count mono" id="pncp-count" aria-live="polite"></p>
+    </div>
+    <div class="pncp-list" id="pncp-list"></div>
+    <div class="center"><button type="button" class="btn btn--secondary" id="pncp-more" hidden>Mostrar mais</button></div>
+  </section>
+
+  <section class="block" aria-labelledby="juridico-title">
+    <div class="block-head">
+      <h2 class="block-title" id="juridico-title">Guia jurídico em 5 cartões</h2>
+      <p class="muted">Textos conferidos no Planalto e na ALESP em 01/12/2026 (pesquisa 01, §5).</p>
+    </div>
+    <div class="grid-3 legal-grid">
+      <article class="card legal">
+        <p class="eyebrow">Lei 12.527/2011 · LAI</p>
+        <h3>Qualquer pessoa pede, sem dizer por quê</h3>
+        <ul class="tick-list">
+          <li>Vedado exigir motivo (art. 10, §3º).</li>
+          <li>Resposta imediata ou em até 20 dias, +10 com justificativa (art. 11; Decreto 7.724/2012, arts. 15–16).</li>
+          <li>Acesso parcial com ocultação só do trecho sigiloso (art. 7º, §2º); documento que fundamentou decisão é público após o ato (art. 7º, §3º).</li>
+          <li>Recursos: autoridade superior → dirigente máximo → CGU → CMRI.</li>
+        </ul>
+      </article>
+      <article class="card legal">
+        <p class="eyebrow">Decreto SP 68.155/2023 · Fala.SP</p>
+        <h3>O antigo SIC.SP agora é o Fala.SP</h3>
+        <ul class="tick-list">
+          <li>Pedido pela plataforma ou presencialmente no SIC (art. 13); motivo não pode ser exigido (§3º).</li>
+          <li>20 + 10 dias (art. 14).</li>
+          <li>Recursos: autoridade superior (art. 19) → CGE-SP (art. 20) → CEAI (art. 21), 10 dias cada.</li>
+          <li>Permite negar pedido genérico ou desproporcional: peça documentos existentes, um por item.</li>
+        </ul>
+      </article>
+      <article class="card legal">
+        <p class="eyebrow">Lei 14.133/2021 · Licitações</p>
+        <h3>Projeto de obra pública deve ser público</h3>
+        <ul class="tick-list">
+          <li><strong>Art. 25, §3º:</strong> edital, anteprojeto, projetos e anexos divulgados no mesmo dia, sem cadastro.</li>
+          <li><strong>Art. 93:</strong> o autor cede todos os direitos patrimoniais à Administração (antes: Lei 8.666/1993, art. 111).</li>
+          <li>Art. 94, §3º: quantitativos e preços contratados e executados em sítio oficial; art. 115, §6º: aviso de obra paralisada.</li>
+        </ul>
+      </article>
+      <article class="card legal">
+        <p class="eyebrow">Lei 9.610/1998 · Direito autoral</p>
+        <h3>“Direito autoral” não fundamenta negativa</h3>
+        <ul class="tick-list">
+          <li>Projeto é obra protegida (art. 7º, X), mas os direitos patrimoniais já são da Administração.</li>
+          <li>Direitos morais (art. 24) ficam preservados citando a autoria.</li>
+          <li>A lei não cria sigilo e admite uso como prova administrativa (art. 46, VII).</li>
+          <li>Sigilo por segurança exige Termo de Classificação de Informação (LAI, arts. 23–28).</li>
+        </ul>
+      </article>
+      <article class="card legal">
+        <p class="eyebrow">Concessionárias · ARTESP / ANTT</p>
+        <h3>Peça ao poder concedente</h3>
+        <ul class="tick-list">
+          <li>Concessionária com fins lucrativos não é sujeita direta da LAI (art. 2º).</li>
+          <li>O poder concedente fiscaliza e acessa os dados técnicos (Lei 8.987/1995, arts. 3º, 29 e 30); relatórios entregues à agência são públicos (LAI, art. 7º, II e III).</li>
+          <li>SP: <strong>ARTESP</strong> via Fala.SP. Federal: <strong>ANTT</strong> via Fala.BR.</li>
+        </ul>
+      </article>
+      <article class="card legal legal--cta">
+        <p class="eyebrow">Na prática</p>
+        <h3>Um pedido por OAE, documentos que já existem</h3>
+        <p>Use o código SGO e as coordenadas da camada <span class="mono">vgeo:vw_oae</span>. Guarde o protocolo (NUP) e conte 20 dias. Negativa? Use o recurso modular (template 04).</p>
+        <a class="btn btn--secondary btn--sm" href="#lai-title">Ir para o gerador ↓</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="lai-title">
+    <div class="block-head">
+      <h2 class="block-title" id="lai-title">Gerador interativo de pedido LAI</h2>
+      <p class="muted">Escolha o modelo, preencha os dados da ponte (ou chegue aqui pelo botão “Pedir Projeto via LAI” do mapa) e copie o texto pronto. O que não for preenchido fica <mark class="ph">[entre colchetes]</mark> para você revisar.</p>
+    </div>
+    <div class="lai-grid">
+      <form class="lai-form card" id="lai-form" novalidate>
+        <label class="field"><span>Modelo</span>
+          <select id="lai-template" class="input">
+            <option value="01">01 · DNIT (Fala.BR) — projeto, inspeções SGE e custos</option>
+            <option value="02">02 · DER-SP (Fala.SP) — inventário e OAE estadual</option>
+            <option value="03">03 · ARTESP (Fala.SP) — rodovias concedidas</option>
+            <option value="04">04 · Recurso contra negativa (direito autoral, sigilo…)</option>
+          </select>
+        </label>
+        <p class="lai-note" id="lai-note" hidden></p>
+        <fieldset class="fieldset" id="lai-escopo" hidden>
+          <legend>Escopo do pedido (modelo 02)</legend>
+          <label class="check"><input type="radio" name="lai-escopo" value="B" checked> Opção B — OAE específica</label>
+          <label class="check"><input type="radio" name="lai-escopo" value="A"> Opção A — malha inteira do DER-SP</label>
+        </fieldset>
+        <fieldset class="fieldset">
+          <legend>Ponte / OAE</legend>
+          <div class="form-grid">
+            <label class="field field--full"><span>Nome da OAE</span><input id="lai-nome" class="input" type="text" autocomplete="off"></label>
+            <label class="field"><span>Rodovia</span><input id="lai-rodovia" class="input" type="text" placeholder="BR-153 · SP-225" autocomplete="off"></label>
+            <label class="field"><span>km</span><input id="lai-km" class="input" type="text" placeholder="199,8 ou 199+800" autocomplete="off"></label>
+            <label class="field"><span>Município</span><input id="lai-municipio" class="input" type="text" autocomplete="off"></label>
+            <label class="field field--xs"><span>UF</span><input id="lai-uf" class="input" type="text" maxlength="2" autocomplete="off"></label>
+            <label class="field field--full"><span>Rio / obstáculo</span><input id="lai-obstaculo" class="input" type="text" autocomplete="off"></label>
+            <label class="field field--full"><span>Órgão / concessionária</span><input id="lai-orgao" class="input" type="text" autocomplete="off"></label>
+            <label class="field"><span>Código OAE (DNIT)</span><input id="lai-codigo-oae" class="input mono" type="text" placeholder="OAE153GOS…" autocomplete="off"></label>
+            <label class="field"><span>Código SGO</span><input id="lai-sgo" class="input mono" type="text" autocomplete="off"></label>
+            <label class="field"><span>Latitude</span><input id="lai-lat" class="input mono" type="text" inputmode="decimal" autocomplete="off"></label>
+            <label class="field"><span>Longitude</span><input id="lai-lon" class="input mono" type="text" inputmode="decimal" autocomplete="off"></label>
+            <label class="field field--full" data-only="03"><span>Contrato de concessão nº</span><input id="lai-contrato" class="input" type="text" placeholder="NNN/AAAA" autocomplete="off"></label>
+          </div>
+        </fieldset>
+        <fieldset class="fieldset" data-only="04" hidden>
+          <legend>Recurso (modelo 04)</legend>
+          <div class="form-grid">
+            <label class="field"><span>NUP / protocolo</span><input id="lai-nup" class="input mono" type="text" autocomplete="off"></label>
+            <label class="field"><span>Data da decisão</span><input id="lai-data-decisao" class="input" type="text" placeholder="dd/mm/aaaa" autocomplete="off"></label>
+            <label class="field field--full"><span>Instância</span>
+              <select id="lai-instancia" class="input">
+                <option value="">— escolha —</option>
+                <option>Autoridade hierarquicamente superior</option>
+                <option>Dirigente máximo do órgão</option>
+                <option>Controladoria-Geral da União (CGU)</option>
+                <option>Controladoria Geral do Estado de São Paulo (CGE-SP)</option>
+              </select>
+            </label>
+            <label class="field field--full"><span>Documentos negados</span><input id="lai-documentos" class="input" type="text" value="projeto executivo, memória de cálculo e relatórios de inspeção" autocomplete="off"></label>
+          </div>
+          <div class="lai-blocos" id="lai-blocos" role="group" aria-label="Blocos do recurso"></div>
+        </fieldset>
+        <fieldset class="fieldset">
+          <legend>Quem pede</legend>
+          <div class="form-grid">
+            <label class="field"><span>Seu nome</span><input id="lai-requerente" class="input" type="text" autocomplete="name"></label>
+            <label class="field"><span>Seu e-mail</span><input id="lai-email" class="input" type="email" autocomplete="email"></label>
+            <label class="field field--full" data-only="04" hidden><span>Sua cidade (assinatura do recurso)</span><input id="lai-local" class="input" type="text" autocomplete="address-level2"></label>
+          </div>
+          <p class="small muted">Nada sai do seu navegador: o texto é montado localmente.</p>
+        </fieldset>
+        <div class="btn-row">
+          <button type="button" class="btn btn--ghost btn--sm" id="lai-clear"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>Limpar dados da ponte</button>
+          <a class="btn btn--ghost btn--sm" id="lai-source-link" href="./templates-lai/01-fala-br-dnit-projeto-sgo.md" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg>Modelo original (.md)</a>
+        </div>
+      </form>
+      <div class="lai-output">
+        <div class="card lai-howto" id="lai-howto"><p class="muted">Carregando modelo…</p></div>
+        <div class="card lai-preview-card">
+          <div class="lai-preview-head">
+            <p class="eyebrow">Texto para protocolar</p>
+            <p class="small" id="lai-unfilled" aria-live="polite"></p>
+          </div>
+          <div class="lai-preview" id="lai-preview" tabindex="0" aria-label="Pré-visualização do pedido"></div>
+          <div class="btn-row">
+            <button type="button" class="btn btn--primary" id="lai-copy"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copiar Texto</button>
+            <button type="button" class="btn btn--secondary" id="lai-download"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Baixar .txt</button>
+          </div>
+        </div>
+        <details class="card lai-extra" id="lai-extra"><summary>Checklist, rito recursal e fontes do modelo</summary><div class="md" id="lai-extra-body"></div></details>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- =====================================================================
+     ABA 4 — MERCADO & MONEY
+     ===================================================================== -->
+<section class="panel" id="panel-mercado" role="tabpanel" aria-labelledby="tab-mercado" tabindex="-1" hidden>
+  <div class="panel-head">
+    <p class="eyebrow"><span class="mono">04</span> Mercado &amp; Money</p>
+    <h1 class="panel-title">Market share, players, TCU/CREA, carreira e modelos de negócio</h1>
+    <p class="lead">Nenhuma série oficial isola o “mercado de pontes”. Os números abaixo são envelopes verificados que <strong>não podem ser somados</strong> e uma banda estimada com método aberto.</p>
+  </div>
+
+  <div class="kpi-grid kpi-grid--5">
+    <div class="kpi kpi--accent"><p class="kpi-label">Banda estimada de OAE rodoviária</p><p class="kpi-value">R$ 3–8 bi<span class="kpi-unit">/ano</span></p><p class="kpi-note">ano sem catástrofe; nova, alargamento, reforço e manutenção relevante (estimativa)</p></div>
+    <div class="kpi"><p class="kpi-label">Novo PAC · eixo Rodovias</p><p class="kpi-value">R$ 184,3 bi</p><p class="kpi-note">R$ 94,2 bi em 2023–2026 + R$ 90,1 bi depois (Casa Civil, corte mar/2026)</p></div>
+    <div class="kpi"><p class="kpi-label">CAPEX em leilões 2023–mar/2026</p><p class="kpi-value">R$ 140 bi</p><p class="kpi-note">21 leilões, &gt;10,3 mil km; R$ 233 bi com OPEX, ao longo de ~30 anos</p></div>
+    <div class="kpi"><p class="kpi-label">Mediana RAIS · Eng. civil (CBO 2142-05)</p><p class="kpi-value">R$ 11.234</p><p class="kpi-note">por mês · 59.426 vínculos · todas as áreas</p></div>
+    <div class="kpi"><p class="kpi-label">Robert Half 2026 · projetos grande porte</p><p class="kpi-value">R$ 11k–17,9k</p><p class="kpi-note">p25–p75, Brasília, salário-base (mediana R$ 14.300)</p></div>
+  </div>
+
+  <section class="block" aria-labelledby="modelos-title">
+    <div class="block-head">
+      <h2 class="block-title" id="modelos-title">Os 4 modelos de negócio OpenBridges</h2>
+      <p class="muted" id="negocio-nota"></p>
+    </div>
+    <div class="callout callout--info" id="negocio-banner" role="note" hidden></div>
+    <div class="grid-3 charts-row">
+      <figure class="chart-card">
+        <figcaption class="chart-title">Margem bruta <span class="muted">· %</span></figcaption>
+        <div class="chart-box" style="--h: 250px"><canvas id="chart-negocio-margem" role="img" aria-label="Margem bruta por modelo de negócio"></canvas></div>
+      </figure>
+      <figure class="chart-card">
+        <figcaption class="chart-title">Payback do CAC <span class="muted">· meses</span></figcaption>
+        <div class="chart-box" style="--h: 250px"><canvas id="chart-negocio-payback" role="img" aria-label="Payback em meses por modelo de negócio"></canvas></div>
+      </figure>
+      <figure class="chart-card">
+        <figcaption class="chart-title">Receita no ano 2 <span class="muted">· conservador × agressivo</span></figcaption>
+        <div class="chart-box" style="--h: 250px"><canvas id="chart-negocio-receita" role="img" aria-label="Receita do ano 2, cenários conservador e agressivo, por modelo"></canvas></div>
+      </figure>
+    </div>
+    <details class="chart-table"><summary>Ver tabela dos gráficos</summary><div id="table-negocio"></div></details>
+    <div class="modelos-list" id="modelos-list"></div>
+  </section>
+
+  <section class="block" aria-labelledby="carreiras-title">
+    <div class="block-head">
+      <h2 class="block-title" id="carreiras-title">Faixas de remuneração por área da Engenharia Civil</h2>
+      <p class="muted" id="carreiras-nota">Âncoras CLT: RAIS CBO 2142-05 e Robert Half 2026. Valores de sócio/consultor e recortes por área são estimativas calibradas — não existe pesquisa salarial aberta só de engenheiros de pontes.</p>
+    </div>
+    <figure class="chart-card">
+      <figcaption class="chart-title">R$/mês por área e senioridade</figcaption>
+      <div class="chart-box" style="--h: 360px"><canvas id="chart-carreiras" role="img" aria-label="Remuneração mensal por área e senioridade"></canvas></div>
+      <details class="chart-table"><summary>Ver tabela</summary><div id="carreiras-table"></div></details>
+    </figure>
+  </section>
+
+  <section class="block" aria-labelledby="players-title">
+    <div class="block-head">
+      <h2 class="block-title" id="players-title">Diretório de players</h2>
+      <p class="muted">Construtoras, projetistas, especialistas e concessionárias. UF “NI” = sede não identificada nesta rodada.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filtros de players">
+      <label class="field field--grow"><span>Buscar</span><input id="players-search" class="input" type="search" placeholder="Nome, especialidade, obra…" autocomplete="off"></label>
+      <label class="field"><span>UF da sede</span><select id="players-uf" class="input"><option value="">Todas</option></select></label>
+      <p class="filters-count mono" id="players-count" aria-live="polite"></p>
+    </div>
+    <div class="chips chips--wrap" id="players-categoria" role="group" aria-label="Categoria"></div>
+    <div class="players-grid" id="players-list"></div>
+  </section>
+
+  <section class="block" aria-labelledby="tcu-title">
+    <div class="block-head">
+      <h2 class="block-title" id="tcu-title">TCU &amp; CREA/CONFEA</h2>
+      <p class="muted">Acórdãos conferidos na API de jurisprudência do TCU e no inteiro teor (pesquisa 01, §6–7).</p>
+    </div>
+    <div class="grid-2">
+      <div>
+        <h3 class="sub-title">A cadeia do TCU sobre pontes do DNIT</h3>
+        <ol class="timeline">
+          <li><p class="tl-date mono">27/10/2010</p><p><strong>Acórdão 2864/2010-Plenário</strong> — desabamento de ponte na BR-116 (Régis Bittencourt): justificativas acatadas, mas com “indícios de insuficiência das ações de conservação e manutenção”; originou a auditoria operacional.</p></li>
+          <li><p class="tl-date mono">28/03/2012</p><p><strong>Acórdão 725/2012-Plenário</strong> — SGO cobria ~25% das OAEs, com dados de 2004; só 41% das unidades locais inspecionavam a cada ≤ 2 anos; supervisores relataram 44 colapsos em 10 anos. Determinou inventário completo e atualizado (item 9.1.1).</p></li>
+          <li><p class="tl-date mono">29/05/2013</p><p><strong>Acórdão 1336/2013-Plenário</strong> — monitoramento: 6.662 OAEs catalogadas; obras críticas de 2004 ainda sem reparo.</p></li>
+          <li><p class="tl-date mono">13/05/2020</p><p><strong>Acórdão 1185/2020-Plenário</strong> — em 2017: 8.157 OAEs estimadas, 4.752 no SGO, 204 problemáticas/críticas e apenas <strong>38 inspeções rotineiras no ano</strong>. Manda publicar os totais no Relatório de Gestão (9.2.1).</p></li>
+          <li><p class="tl-date mono">18/03/2026</p><p><strong>Acórdão 675/2026-Plenário</strong> — cautelar contra contratação em duplicidade da nova ponte da BR-153 (divisa GO/MG), prevista na concessão (Rodovia Sertaneja/ANTT) e licitada também pelo DNIT.</p></li>
+          <li><p class="tl-date mono">08/07/2026</p><p><strong>Acórdão 1791/2026-Plenário</strong> — reconstrução da Ponte JK (BR-226, TO/MA): R$ 174.645.406,42 em contrato + aditivos, obra emergencial de 356 dias; achados de critério de medição, item tipo verba e orçamento paramétrico frágil.</p></li>
+          <li><p class="tl-date mono">07/10/2026</p><p><strong>Acórdão 2776/2026-Plenário</strong> — mérito da BR-153: manda o DNIT revogar a Concorrência 0480/24-12 e recomenda à ANTT avaliar antecipar a Ponte Ciro Gomes de Almeida via Way153.</p></li>
+        </ol>
+        <p class="small muted">Consulta pública do TCU em 2025: 485 contribuições sobre 365 pontes. O acórdão da auditoria anunciada não foi localizado até 01/12/2026.</p>
+      </div>
+      <div>
+        <h3 class="sub-title">CREA / CONFEA</h3>
+        <ul class="stack-list">
+          <li class="card card--flat"><p class="eyebrow">Lei 6.496/1977</p><p>A ART é obrigatória em toda obra de engenharia — mas <strong>não existe base aberta de ARTs por obra</strong>: a consulta é pontual, por número.</p></li>
+          <li class="card card--flat"><p class="eyebrow">Resolução Confea 1.137/2023</p><p>Regras de ART, CAT e CAO; modelos do Anexo I revisados pelo Plenário em 11/12/2025 (Sessão 1132).</p></li>
+          <li class="card card--flat"><p class="eyebrow">Propostas em discussão</p><p>CCEEC 14/2023 (QR Code nas ARTs de execução) e CCEEC 10/2025 (consulta pública georreferenciada de ARTs). São propostas, não sistemas em operação.</p></li>
+          <li class="card card--flat"><p class="eyebrow">04/11/2025 · Câmara dos Deputados</p><p>Audiência na Comissão de Viação e Transportes; anunciado o Comitê de Pontes e Viadutos do CREA-SP.</p></li>
+          <li class="card card--flat card--accent"><p class="eyebrow">07/10/2026 · Observatório Nacional de Infraestrutura</p><p>Confea apresenta ao TCU o observatório com foco inicial em pontes e viadutos; TCU e Confea assinam Termo de Compromisso Cidadão. Citadas “mais de 5,5 mil pontes e viadutos que precisam ser fiscalizadas”.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="carreira-title">
+    <div class="block-head">
+      <h2 class="block-title" id="carreira-title">Carreira, ex-alunos SET/EESC-USP e playbook de vagas</h2>
+      <p class="muted">Ponte paga reputação e responsabilidade, não volume de vaga. Quem quer ponte deve olhar a assimetria — júnior ganha parecido com o resto da civil; pleno que assina OAE de concessão sai da mediana; sócio não aparece na RAIS.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <p class="eyebrow">Âncoras salariais que existem</p>
+        <dl class="dl">
+          <div><dt>RAIS · júnior (0–2 anos)</dt><dd class="mono">R$ 3.879–6.762</dd></div>
+          <div><dt>RAIS · pleno (2–5)</dt><dd class="mono">R$ 6.762–15.249</dd></div>
+          <div><dt>RAIS · sênior (5+)</dt><dd class="mono">R$ 15.249–22.531</dd></div>
+          <div><dt>Medianas estaduais</dt><dd class="mono">RJ R$ 13.664 · SP R$ 12.204</dd></div>
+          <div><dt>Robert Half · civil/infra grande porte</dt><dd class="mono">R$ 8.650 · 11.150 · 14.000</dd></div>
+          <div><dt>Robert Half · eng. de IA (comparação)</dt><dd class="mono">R$ 19.500–27.100</dd></div>
+        </dl>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Ex-alunos SET/EESC-USP</p>
+        <h3>Não há lista verificada de egressos</h3>
+        <p>Nenhum rol confiável de ex-alunos do SET em Figueiredo Ferraz, EGT, Freyssinet ou Motiva foi encontrado — inventar esse rol seria o erro mais caro. A estratégia é de busca (queries abaixo).</p>
+        <p class="small">Raízes públicas: <strong>Mounir Khalil El Debs</strong> (EESC 1972; titular de 2006 a 2014, depois professor sênior; prêmio ACI 2024 com Alex de Sousa e Eva Lantsoght) e <strong>João Bento de Hanai</strong> (pré-moldado, argamassa armada). Stucchi e a EGT são da Poli, não de São Carlos.</p>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Associações &amp; congresso</p>
+        <ul class="tick-list">
+          <li><strong>ABPE</strong> — fundada em 1954, grupo brasileiro da IABSE; anuidade R$ 200.</li>
+          <li><strong>ABECE</strong> — organiza o CBPE com a ABPE.</li>
+          <li><strong>IBRACON</strong> — concreto; apoio institucional do CBPE 2026.</li>
+          <li><strong>CBCA</strong> e <strong>ABCEM</strong> — porta de pontes metálicas e mistas.</li>
+          <li><strong>IBRAMEM</strong> — madeira; atuação em pontes <em>não confirmada</em> nas fontes desta rodada.</li>
+          <li><strong>CBPE 2026</strong> (XVII): 14–15/05/2026, Espaço APAS, São Paulo, ~420 pessoas. XVIII: 12–14/05/2027, Rio de Janeiro. Inscrição R$ 1.170 (associado) · R$ 1.300 · estudante R$ 600. Não confundir com o CBPE da ABRAPE.</li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 class="sub-title">Queries prontas</h3>
+    <div class="query-grid">
+      <div class="query card card--flat"><p class="eyebrow">LinkedIn · egresso do SET em ponte</p><pre class="code" id="q-li-1">("EESC" OR "São Carlos" OR "USP São Carlos" OR "Engenharia de São Carlos") AND (ponte OR pontes OR viaduto OR "obra de arte" OR OAE OR protensão OR "aparelho de apoio") AND (engenheiro OR estrutural OR projetista)</pre><button type="button" class="btn btn--sm btn--secondary" data-copy="#q-li-1"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copiar Query</button></div>
+      <div class="query card card--flat"><p class="eyebrow">LinkedIn · egresso em empregador-alvo (SET e POLI)</p><pre class="code" id="q-li-2">("Figueiredo Ferraz" OR Engecorps OR TYPSA OR EGT OR Kurkdjian OR Fruchtengarten OR Freyssinet OR Protende OR Systra OR Concremat OR "DP Barros" OR Motiva OR EcoRodovias OR "Grupo EPR") AND ("EESC" OR "São Carlos" OR "Politécnica" OR POLI)</pre><button type="button" class="btn btn--sm btn--secondary" data-copy="#q-li-2"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copiar Query</button></div>
+      <div class="query card card--flat"><p class="eyebrow">LinkedIn · quem inspeciona</p><pre class="code" id="q-li-3">("inspeção de ponte" OR "inspeção de OAE" OR "obra de arte especial" OR PROARTE) AND (engenheiro) AND (DNIT OR concessionária OR Motiva OR Arteris OR EcoRodovias OR EPR)</pre><button type="button" class="btn btn--sm btn--secondary" data-copy="#q-li-3"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copiar Query</button></div>
+      <div class="query card card--flat"><p class="eyebrow">Lattes · assunto e instituição</p><pre class="code" id="q-lattes-1">assunto: pontes AND instituição: "Escola de Engenharia de São Carlos"</pre><button type="button" class="btn btn--sm btn--secondary" data-copy="#q-lattes-1"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copiar Query</button></div>
+      <div class="query card card--flat"><p class="eyebrow">Lattes · linha do El Debs</p><pre class="code" id="q-lattes-2">"Mounir Khalil El Debs" AND (ponte OR pontes OR "pré-moldado" OR pre-moldado)</pre><button type="button" class="btn btn--sm btn--secondary" data-copy="#q-lattes-2"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copiar Query</button></div>
+      <div class="query card card--flat"><p class="eyebrow">Lattes · protensão e grandes OAEs</p><pre class="code" id="q-lattes-3">assunto: (protensão OR "obras de arte especiais" OR "ponte estaiada") AND instituição: "Universidade de São Paulo"</pre><button type="button" class="btn btn--sm btn--secondary" data-copy="#q-lattes-3"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copiar Query</button></div>
+      <div class="query card card--flat"><p class="eyebrow">Lattes · orientados (quem já está no mercado)</p><pre class="code" id="q-lattes-4">"Departamento de Engenharia de Estruturas" AND pontes AND (dissertação OR tese) AND São Carlos</pre><button type="button" class="btn btn--sm btn--secondary" data-copy="#q-lattes-4"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copiar Query</button></div>
+    </div>
+
+    <h3 class="sub-title">Playbook de abordagem</h3>
+    <ol class="playbook">
+      <li><strong>Chegue com duas pranchas</strong>, não com “tenho interesse na área”: uma viga pré-moldada de ~30 m (trem-tipo, protensão, aparelho) e uma conta simples de scour ou de sobrelevação de cheia.</li>
+      <li><strong>Vá ao CBPE como ouvinte</strong> antes de pedir emprego. A lista de patrocinadores é a lista de quem tem orçamento: Ecopontes, Gerdau, DYWIDAG, Protende, ROMA e TQS são abordagem de estande.</li>
+      <li><strong>Três conversas, nesta ordem:</strong> um projetista (Figueiredo Ferraz, Kurkdjian, EGT ou Maia Melo), um especialista (Freyssinet ou Protende) e uma concessionária (EPR ou Motiva). Supervisão na Concremat é o plano B com mais vaga.</li>
+      <li><strong>Primeira mensagem curta</strong>, com um caso e um pedido de vinte minutos — sem pedir vaga no primeiro parágrafo.</li>
+      <li><strong>No Lattes, anote orientador e ano;</strong> no LinkedIn, veja quem passou pelo SET e pela POLI. Não invente coleguismo.</li>
+      <li><strong>Para cliente:</strong> o comprador recorrente é a concessionária e o DNIT regional. Contratos PROARTE de R$ 3 a 9 milhões para dezenas de estruturas mostram o tamanho real da primeira venda.</li>
+      <li><strong>Escreva “EESC-USP”</strong> logo na linha do curso — quem lê currículo na Paulista confunde “USP” com a Poli.</li>
+    </ol>
+  </section>
+
+  <section class="block" aria-labelledby="riscos-title">
+    <div class="block-head">
+      <h2 class="block-title" id="riscos-title">Top riscos “advogado do diabo” &amp; mitigações</h2>
+    </div>
+    <div class="riscos-grid" id="riscos-list"></div>
+  </section>
+</section>
+
+<!-- =====================================================================
+     ABA 5 — ACADEMIA
+     ===================================================================== -->
+<section class="panel" id="panel-academia" role="tabpanel" aria-labelledby="tab-academia" tabindex="-1" hidden>
+  <div class="panel-head">
+    <p class="eyebrow"><span class="mono">05</span> Academia</p>
+    <h1 class="panel-title">SET/EESC-USP vs Poli-USP vs UNICAMP — professores &amp; materiais</h1>
+    <p class="lead">Quem ensina pontes hoje, o que cada escola cobre, os livros e normas que aparecem nas ementas e onde cada sistema estrutural vence.</p>
+  </div>
+
+  <div class="callout callout--info" role="note">
+    <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
+    <div>
+      <p><strong>A EESC-USP é a única entre EESC, Poli e Unicamp com três disciplinas de pontes:</strong> SET0412 Pontes de Concreto (obrigatória, 75 h), SET0622 Pontes Metálicas e SET0617 Pontes de Madeira (optativas, 60 h cada).</p>
+      <p><strong>Ementas atrás das normas:</strong> o JupiterWeb de SET0412 ainda lista a NBR 7188:2013 (os slides de 2026.2 já usam a <strong>NBR 7188:2024</strong>); SET0622 cita AASHTO 2012 e a NBR 7189, cancelada em 2015; SET0617 cita a NBR 7190 de 1996/97; e nenhuma ementa lida cita a <strong>NBR 16694:2020</strong> (pontes rodoviárias de aço e mistas).</p>
+    </div>
+  </div>
+
+  <section class="block" aria-labelledby="docentes-title">
+    <div class="block-head">
+      <h2 class="block-title" id="docentes-title">Docentes e históricos do SET/EESC-USP</h2>
+      <p class="muted">Quem dá SET0412 hoje é Marcus Vinícius Filiagi Pastore; El Debs e Takeya (aposentados) são os autores do texto-base da disciplina.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filtros de docentes">
+      <label class="field field--grow"><span>Buscar</span><input id="docentes-search" class="input" type="search" placeholder="Nome, disciplina (SET0412), linha de pesquisa…" autocomplete="off"></label>
+      <label class="field"><span>Ligação com pontes</span><select id="docentes-relevancia" class="input"><option value="">Todas</option></select></label>
+      <p class="filters-count mono" id="docentes-count" aria-live="polite"></p>
+    </div>
+    <div class="chips chips--wrap" id="docentes-status" role="group" aria-label="Situação"></div>
+    <div class="docentes-grid" id="docentes-list"></div>
+  </section>
+
+  <section class="block" aria-labelledby="curriculo-title">
+    <div class="block-head">
+      <h2 class="block-title" id="curriculo-title">Comparativo curricular</h2>
+      <p class="muted" id="curriculo-nota"></p>
+    </div>
+    <figure class="chart-card">
+      <figcaption class="chart-title">Carga horária em disciplinas de pontes <span class="muted">· horas (com carga publicada)</span></figcaption>
+      <div class="chart-box" style="--h: 240px"><canvas id="chart-carga-pontes" role="img" aria-label="Carga horária de disciplinas de pontes por instituição, obrigatória e optativa"></canvas></div>
+      <details class="chart-table"><summary>Ver tabela</summary><div id="table-carga-pontes"></div></details>
+    </figure>
+    <div class="univ-list" id="univ-list"></div>
+  </section>
+
+  <section class="block" aria-labelledby="biblio-title">
+    <div class="block-head">
+      <h2 class="block-title" id="biblio-title">Referências bibliográficas e normas</h2>
+    </div>
+    <div class="filters" role="group" aria-label="Filtros da bibliografia">
+      <label class="field field--grow"><span>Buscar</span><input id="biblio-search" class="input" type="search" placeholder="Autor, título, norma, disciplina…" autocomplete="off"></label>
+      <label class="field"><span>Tema</span><select id="biblio-tema" class="input"><option value="">Todos</option></select></label>
+      <label class="field"><span>Tipo</span><select id="biblio-tipo" class="input"><option value="">Todos</option></select></label>
+      <p class="filters-count mono" id="biblio-count" aria-live="polite"></p>
+    </div>
+    <div class="biblio-list" id="biblio-list"></div>
+  </section>
+
+  <section class="block" aria-labelledby="materiais-title">
+    <div class="block-head">
+      <h2 class="block-title" id="materiais-title">Sistemas de materiais: onde cada um vence</h2>
+      <p class="muted" id="materiais-nota"></p>
+    </div>
+    <div class="table-wrap"><table class="data-table data-table--materials" id="materiais-table"></table></div>
+    <ul class="tick-list sintese" id="materiais-sintese"></ul>
+  </section>
+</section>
+
+<!-- =====================================================================
+     ABA 6 — COLAPSOS
+     ===================================================================== -->
+<section class="panel" id="panel-colapsos" role="tabpanel" aria-labelledby="tab-colapsos" tabindex="-1" hidden>
+  <div class="panel-head">
+    <p class="eyebrow"><span class="mono">06</span> Colapsos</p>
+    <h1 class="panel-title">RS 2023–2024, Sul &amp; Brasil por região</h1>
+    <p class="lead">Ponte não cai de um jeito só: o Taquari levou aterros e tabuleiros baixos; o Curuçá caiu por corrosão de estacas; o Moju, por impacto de balsa; a JK, por sobrecarga, fluência e manutenção. E cada órgão conta uma coisa diferente.</p>
+  </div>
+
+  <div class="grid-2 charts-row">
+    <figure class="chart-card">
+      <figcaption class="chart-title">Causas de falha · % de cada estudo <span class="muted">(taxonomias diferentes; não somam 100%)</span></figcaption>
+      <div class="chart-box" style="--h: 420px"><canvas id="chart-causas" role="img" aria-label="Percentual de causas de falha de pontes por estudo"></canvas></div>
+      <details class="chart-table"><summary>Ver tabela (inclui linhas sem percentual)</summary><div id="table-causas"></div></details>
+    </figure>
+    <figure class="chart-card">
+      <figcaption class="chart-title">RS: contagens que <strong class="text-danger">não se somam</strong></figcaption>
+      <div class="rs-panels">
+        <div>
+          <p class="rs-sub">Malha estadual e federal · estruturas</p>
+          <div class="chart-box" style="--h: 260px"><canvas id="chart-rs-a" role="img" aria-label="RS, malha estadual e federal: estruturas afetadas por base"></canvas></div>
+        </div>
+        <div>
+          <p class="rs-sub">Carteira de obras (municipal/mista) · pontes</p>
+          <div class="chart-box" style="--h: 260px"><canvas id="chart-rs-b" role="img" aria-label="RS, carteira municipal e mista de obras em pontes por base"></canvas></div>
+        </div>
+      </div>
+      <p class="small"><span class="tag tag--danger">NÃO SOMAR</span> Cada barra é uma base diferente (DAER, Painel RBS, MIDR, SERS) com definição e jurisdição próprias. 10 + 14 + 330 + 730 + 836 contaria a mesma travessia várias vezes e misturaria colapso com reparo.</p>
+      <details class="chart-table"><summary>Ver tabela</summary><div id="table-rs"></div></details>
+    </figure>
+  </div>
+
+  <section class="block" aria-labelledby="regioes-title">
+    <div class="block-head">
+      <h2 class="block-title" id="regioes-title">Indicadores regionais</h2>
+      <p class="muted">Transparência: Santa Catarina (2008 e 2023), Paraná e Centro-Oeste não têm censo consolidado e aberto de pontes colapsadas — as linhas dizem isso em vez de inventar a conta.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filtros dos indicadores">
+      <label class="field field--grow"><span>Buscar</span><input id="regioes-search" class="input" type="search" placeholder="Evento, indicador, fonte…" autocomplete="off"></label>
+      <label class="field"><span>Região</span><select id="regioes-regiao" class="input"><option value="">Todas</option></select></label>
+      <label class="field"><span>Jurisdição</span><select id="regioes-jurisdicao" class="input"><option value="">Todas</option></select></label>
+      <p class="filters-count mono" id="regioes-count" aria-live="polite"></p>
+    </div>
+    <div class="regioes-list" id="regioes-list"></div>
+  </section>
+
+  <section class="block" aria-labelledby="casos-title">
+    <div class="block-head">
+      <h2 class="block-title" id="casos-title">Casos emblemáticos</h2>
+    </div>
+    <div class="chips chips--wrap" id="casos-regiao" role="group" aria-label="Filtrar casos por região"></div>
+    <div class="casos-grid" id="casos-list"></div>
+  </section>
+</section>
+
+<!-- =====================================================================
+     ABA 7 — TIETÊ & FOBIA
+     ===================================================================== -->
+<section class="panel panel--read" id="panel-tiete" role="tabpanel" aria-labelledby="tab-tiete" tabindex="-1" hidden>
+  <div class="panel-head">
+    <p class="eyebrow"><span class="mono">07</span> Tietê &amp; Fobia</p>
+    <h1 class="panel-title">A lenda do ônibus &amp; a ciência da gefirofobia</h1>
+    <p class="lead">Nos ônibus entre São Carlos, Jaú, Pederneiras, Barra Bonita e Bauru, circula há décadas a mesma história ao cruzar o Tietê: <em>“o engenheiro da ponte se matou — as duas metades não encaixaram no meio”</em>, ou <em>“a esposa recém-casada o deixou”</em>. O que é fato e o que é lenda?</p>
+  </div>
+
+  <aside class="callout callout--soft" role="note">
+    <p class="small">Este capítulo fala de suicídio em contexto histórico e folclórico. Se você ou alguém próximo estiver em sofrimento, o <strong>CVV</strong> atende 24 horas pelo telefone <strong>188</strong> (ligação gratuita) e em <a href="https://cvv.org.br" target="_blank" rel="noopener">cvv.org.br</a>.</p>
+  </aside>
+
+  <section class="block" aria-labelledby="dossie-title">
+    <h2 class="block-title" id="dossie-title">Dossiê fato × lenda: as pontes do Tietê</h2>
+    <ol class="timeline timeline--big">
+      <li><p class="tl-date mono">jan/1909</p><p><strong>Ponte Ferroviária do Barreto, Triunfo/RS</strong> — o engenheiro francês <strong>Cláudius Mathon</strong> tira a própria vida às vésperas da conclusão da ponte sobre o Rio Taquari. A tradição oral fixou a versão de um “erro de alinhamento” entre as frentes e de uma esposa que esperava na França. <span class="tag">fato + mito agregado</span></p></li>
+      <li><p class="tl-date mono">1911–1913</p><p><strong>Ponte Campos Salles</strong> é encomendada por articulação do ex-presidente Campos Salles; ele morre em 1913, sem ver a obra. <span class="tag tag--ok">fato</span></p></li>
+      <li><p class="tl-date mono">05/03/1915</p><p>Inauguração da <strong>Ponte Campos Salles (“Ponte dos Arcos”)</strong>, Barra Bonita/Igaraçu do Tietê: treliça metálica alemã (MAN), 149,6 m, 3 vãos de 45 m e um vão levadiço (“alçapão”) de 12 m. <span class="tag tag--ok">fato</span></p></li>
+      <li><p class="tl-date mono">1935 → 1990</p><p><strong>Ponte Novo Oriente, Pereira Barreto</strong> — projetada com participação do engenheiro Kazuo Nakashima; em 1990 fica totalmente submersa pelo lago da UHE Três Irmãos. <span class="tag tag--ok">fato</span></p></li>
+      <li><p class="tl-date mono">dez/1997</p><p>A ponte original da <strong>SP-225 sobre o Tietê</strong> (Jaú–Pederneiras) é interditada após avarias e choques de barcaças; a travessia passa a ser feita por balsas. <span class="tag tag--ok">fato</span></p></li>
+      <li><p class="tl-date mono">set/2001 · nov/2003</p><p>A Centrovias entrega a nova <strong>Ponte Prefeito Michel Neme</strong>, duplicada; a antiga é desmontada mecanicamente a partir de nov/2003. Duas gerações de ponte lado a lado alimentaram o imaginário dos viajantes. <span class="tag tag--ok">fato</span></p></li>
+      <li><p class="tl-date mono">dez/2015</p><p>A Ponte Campos Salles é tombada pelo <strong>CONDEPHAAT</strong>. <span class="tag tag--ok">fato</span></p></li>
+      <li><p class="tl-date mono">14/07/2016</p><p><strong>Ponte Ferroviária Ayrosa Galvão</strong> (Jaú–Pederneiras): a implosão do vão central de concreto (~30–35 m) para alargar o canal da hidrovia <strong>falha parcialmente</strong>; o bloco é cortado com guindastes antes do içamento de uma treliça de 1.400 t e ~115 m. <span class="tag tag--warn">fato que alimenta causos</span></p></li>
+    </ol>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <caption>Matriz comparativa — pesquisa em arquivos municipais, ALESP, CONDEPHAAT, jornais regionais e levantamentos de folclore.</caption>
+        <thead><tr><th scope="col">Ponte / localidade</th><th scope="col">O que está documentado</th><th scope="col">Relação com a lenda</th><th scope="col">Veredito</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Ponte Campos Salles · Barra Bonita / Igaraçu do Tietê (1915)</th><td>Estrutura metálica MAN intermediada pela Bromberg Hacker &amp; Co.; montada por técnicos alemães; o fato trágico real é a morte de Campos Salles em 1913.</td><td>Nenhum registro de suicídio de engenheiro ou erro de encaixe. Ponte centenária com “alçapão” no meio virou ímã de lendas.</td><td><span class="tag tag--danger">lenda transposta</span></td></tr>
+          <tr><th scope="row">Ponte Pref. Michel Neme · SP-225, Jaú / Pederneiras</th><td>Interdição em dez/1997, nova ponte em set/2001, desmonte da antiga a partir de nov/2003.</td><td>Nenhum registro de engenheiro suicida ou erro geométrico. As duas pontes lado a lado (1999–2003) alimentaram o imaginário.</td><td><span class="tag tag--danger">sem base</span></td></tr>
+          <tr><th scope="row">Ponte Ayrosa Galvão · Jaú / Pederneiras (Potunduva)</th><td>Implosão parcialmente falha em 14/07/2016, corte mecânico e treliça de 1.400 t.</td><td>“A ponte do Tietê que deu errado na obra” — episódio real, sem relação com suicídio.</td><td><span class="tag tag--warn">fato que vira causo</span></td></tr>
+          <tr><th scope="row">Ponte Novo Oriente · Pereira Barreto (1935)</th><td>Submersa em 1990 pelo lago da UHE Três Irmãos.</td><td>Fama vem da submersão, não do mito do engenheiro.</td><td><span class="tag tag--danger">sem base</span></td></tr>
+          <tr><th scope="row">Boracéia, Anhembi, Tietê, Laranjal Paulista, Pongaí (SP-333)</th><td>Balsas, represamentos da CESP, a Ponte Eng. Gilberto Paim Pamplona (2.410 m) e desabamentos reais da ponte vicinal do Bueninho em cheias.</td><td>Nenhum registro histórico ou folclórico catalogado ligando essas pontes a engenheiro suicida ou noiva abandonada.</td><td><span class="tag tag--danger">sem base</span></td></tr>
+          <tr><th scope="row">Ponte do Barreto · Triunfo/RS (1909)</th><td>Morte real de Cláudius Mathon às vésperas da conclusão; esposa na França recebeu a notícia como “doença tropical”.</td><td>É a origem brasileira do arquétipo; o “desencaixe” tem forte carga mitológica segundo pesquisadores locais.</td><td><span class="tag tag--ok">caso real (origem)</span></td></tr>
+          <tr><th scope="row">“Noiva da Ponte” · folclore pan-brasileiro</th><td>Documentada em dezenas de cidades (ex.: Noiva da Ponte de Ferro, Canoinhas/SC).</td><td>Empresta à história do Tietê o elemento passional da esposa.</td><td><span class="tag">folclore</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-2">
+      <article class="card">
+        <p class="eyebrow">De onde vem a lenda</p>
+        <h3>Contaminação folclórica (lenda migratória)</h3>
+        <p>O relato do ônibus funde o caso real de Mathon (RS, 1909) — que se irradiou pelo país e foi “localizado” em pontes como a Hercílio Luz e a Rio-Niterói — com o arquétipo internacional do “construtor desonrado” (como o <em>Tunnel No. 33</em> da ferrovia Kalka–Shimla, atribuído ao engenheiro Barog) e com a “Noiva da Ponte”.</p>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Engenharia</p>
+        <h3>Por que o “desencaixe no último metro” é mito</h3>
+        <p>Pontes em balanços sucessivos têm controle geodésico a cada aduela (3 a 5 m) e uma aduela de fechamento (chave) com macaqueamento e contraflechas que compensam temperatura e fluência. Desvios milimétricos são corrigidos antes de concretar a chave — o erro descoberto só no fim pertence ao drama, não à obra.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="fobia-title">
+    <h2 class="block-title" id="fobia-title">Gefirofobia: não é frescura nem raridade</h2>
+    <div class="grid-3">
+      <article class="card">
+        <p class="eyebrow">Etimologia</p>
+        <h3><span lang="grc">γέφυρα</span> + <span lang="grc">φόβος</span></h3>
+        <p>Do grego <em>géphyra</em> (“ponte”) e <em>phóbos</em> (“medo”). Em inglês, <em>gephyrophobia</em>.</p>
+      </article>
+      <article class="card">
+        <p class="eyebrow">DSM-5 / DSM-5-TR</p>
+        <h3>Fobia específica, subtipo situacional</h3>
+        <p>Sem código próprio; entra com túneis, elevadores e voos. Exige medo desproporcional, persistente (≥ 6 meses), com evitação (desvios longos) ou sofrimento intenso na travessia.</p>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Quantos têm</p>
+        <h3>Fobias específicas são comuns</h3>
+        <p><span class="mono">~5,5%</span> em 12 meses no mundo (World Mental Health); <span class="mono">7–9%</span> em adultos nos EUA; <span class="mono">~12,5%</span> ao longo da vida; cerca de <strong>2 mulheres para 1 homem</strong>. Não há censo isolado de gefirofobia.</p>
+      </article>
+    </div>
+
+    <h3 class="sub-title">Por que o corpo trava sobre a água</h3>
+    <div class="grid-2">
+      <article class="card card--flat"><p class="eyebrow">1 · Conflito vestibular</p><p>Sobre um reservatório aberto somem as referências periféricas (árvores, barrancos, postes). Com vento lateral, vibração e juntas, o cérebro produz ilusão de movimento (<em>vection</em>): tontura, vertigem, taquicardia.</p></article>
+      <article class="card card--flat"><p class="eyebrow">2 · Sensação de aprisionamento</p><p>Na ponte não dá para parar, voltar ou sair do carro — o cenário que amplifica o medo de ter pânico “sem fuga”.</p></article>
+      <article class="card card--flat"><p class="eyebrow">3 · Disponibilidade e mídia</p><p>Imagens de Tacoma Narrows (1940), Morandi (2018), Francis Scott Key (2024) e Ponte JK (2024) distorcem a percepção de um risco individual ínfimo.</p></article>
+      <article class="card card--flat"><p class="eyebrow">4 · Catastrofização antecipatória</p><p>O pico de ansiedade costuma vir antes da ponte, quando o espelho d'água aparece ao longe.</p></article>
+    </div>
+
+    <h3 class="sub-title">Travessia assistida no mundo</h3>
+    <div class="grid-3">
+      <article class="card"><p class="eyebrow">Michigan, EUA</p><h3>Mackinac Bridge</h3><p>Pênsil de ~8 km com pistas em grelha vazada. A Mackinac Bridge Authority mantém o <em>Driver Assistance Program</em>: no pedágio, um funcionário assume o volante e atravessa o carro com o dono no banco do passageiro.</p></article>
+      <article class="card"><p class="eyebrow">Maryland, EUA</p><h3>Chesapeake Bay Bridge</h3><p>~57 m de altura e rampas íngremes. Depois de anos de serviço público, a demanda passou a empresas de <em>drive-over</em> como a Kent Island Express, que atravessam milhares de motoristas por ano.</p></article>
+      <article class="card"><p class="eyebrow">Nova York, EUA</p><h3>Tappan Zee (antiga)</h3><p>Também teve protocolo oficial de assistência a motoristas em crise de pânico na travessia do Rio Hudson.</p></article>
+    </div>
+
+    <h3 class="sub-title">Guia prático para a SP-225 (ao volante ou de carona)</h3>
+    <ol class="guide">
+      <li><strong>Zero julgamento, plano antes.</strong> Combine quem dirige no trecho da ponte. A <strong>Ponte Prefeito Michel Neme fica 400 m depois da praça de pedágio de Jaú</strong> (pedágio no km 199+400, ponte no km 199,8): dá para trocar de motorista antes da travessia.</li>
+      <li><strong>Ponto focal fixo à frente.</strong> Olhe a faixa e a traseira do veículo da frente; evite olhar de lado para a lâmina d'água.</li>
+      <li><strong>Pista da direita, velocidade constante.</strong> A 90 km/h, os ~300 m sobre o espelho d'água duram cerca de <strong>12 segundos</strong>; mesmo os ~526 m totais, uns <strong>21 segundos</strong>.</li>
+      <li><strong>Âncoras sensoriais e respiração 4-2-4.</strong> Inspire contando 4, segure 2, solte em 4; ar fresco no rosto e conversa leve com quem está junto.</li>
+      <li><strong>Conheça a ponte antes.</strong> Veja no <a href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=-22.321144,-48.729270" target="_blank" rel="noopener">Street View</a> que a travessia tem pista dupla larga, acostamento e barreiras rígidas — sem surpresa no dia.</li>
+    </ol>
+    <p class="small muted">Tratamento com evidência: terapia cognitivo-comportamental com exposição gradual (de vídeos e Street View a travessias acompanhadas), exposição por realidade virtual e apoio psiquiátrico só em casos severos. Conteúdo informativo — não substitui avaliação de profissional de saúde mental.</p>
+    <p class="small muted">Fontes: American Psychiatric Association (DSM-5/DSM-5-TR), World Mental Health Surveys, Mackinac Bridge Authority, arquivos de Triunfo/RS, CONDEPHAAT, Prefeitura de Barra Bonita, ALESP, imprensa regional. Texto-base: <span class="mono">research/03-rota-sc-bauru-reconstituicao-tiete-fobia.md</span>, §4–5.</p>
+  </section>
+</section>
+
+</main>
+
+<footer class="site-footer" id="site-footer">
+  <div class="footer-grid">
+    <div>
+      <p class="footer-brand"><strong>OpenBridges</strong> · dados abertos de pontes e OAEs</p>
+      <p class="small muted">Pesquisa e coleta em 01/12/2026. Dados de terceiros seguem as licenças das fontes (OpenStreetMap: ODbL; DNIT, PNCP e órgãos públicos: dados públicos). Estimativas aparecem marcadas como estimativas.</p>
+      <p class="footer-links">
+        <a href="https://gustavopmenezes.github.io/pontes-set412-apresentacao/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>Apresentação SET 412</a>
+        <a href="https://github.com/gustavopmenezes/openbridges" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>Repositório GitHub</a>
+      </p>
+    </div>
+    <div>
+      <p class="footer-title">Baixar dados abertos</p>
+      <ul class="dl-list">
+        <li><a href="./data/rota_sc_bauru_bridges.geojson" download>rota_sc_bauru_bridges.geojson</a></li>
+        <li><a href="./data/rota_sc_bauru_route.geojson" download>rota_sc_bauru_route.geojson</a></li>
+        <li><a href="./data/fontes_oficiais.json" download>fontes_oficiais.json</a></li>
+        <li><a href="./data/licitacoes_oae_pncp_web.json" download>licitacoes_oae_pncp_web.json</a></li>
+        <li><a href="./data/mercado_players.json" download>mercado_players.json</a></li>
+        <li><a href="./data/colapsos_brasil.json" download>colapsos_brasil.json</a></li>
+        <li><a href="./data/academia_comparativo.json" download>academia_comparativo.json</a></li>
+        <li><a href="./data/negocio_modelos.json" download>negocio_modelos.json</a></li>
+        <li><a href="./data/dnit_vgeo_lite.json" download>dnit_vgeo_lite.json</a></li>
+        <li><a href="./data/SCHEMA.md">SCHEMA.md</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-title">Modelos LAI</p>
+      <ul class="dl-list">
+        <li><a href="./templates-lai/01-fala-br-dnit-projeto-sgo.md">01 · DNIT (Fala.BR)</a></li>
+        <li><a href="./templates-lai/02-sic-sp-der-sp-oae.md">02 · DER-SP (Fala.SP)</a></li>
+        <li><a href="./templates-lai/03-sic-sp-artesp-concessionaria.md">03 · ARTESP (Fala.SP)</a></li>
+        <li><a href="./templates-lai/04-recurso-lai-direito-autoral.md">04 · Recurso</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="false"></div>
+</body>
+</html>
