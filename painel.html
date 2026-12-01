@@ -174,7 +174,7 @@ function renderPontos(d){
   $('leg').innerHTML = Object.entries(TIPO).map(([t,c]) => `<span style="--c:${c}">${t}</span>`).join('') + `<span style="--c:${OUTRO}">Outros</span><span style="--c:#111;">Rota São Carlos → Bauru</span>`;
   if (!window.L) { $('map').textContent = 'Mapa indisponível (Leaflet não carregou).'; return; }
   const map = L.map('map', {preferCanvas: true, scrollWheelZoom: false}).setView([-15.5, -50], 4);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {maxZoom: 18, attribution: '&copy; OpenStreetMap, &copy; CARTO'}).addTo(map);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
   const rend = L.canvas({padding: .5});
   const sv = (la,lo) => `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${la},${lo}`;
   const g = L.layerGroup();
