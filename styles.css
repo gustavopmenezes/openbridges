@@ -861,3 +861,17 @@ details.more[open] > summary::before { content: "− "; }
   .panel[hidden] { display: block !important; }
   body { background: #fff; }
 }
+
+/* ---------- leitor de markdown (criado por js/main.js) ---------- */
+.md-reader { width: min(920px, calc(100vw - 32px)); max-height: min(88vh, 1000px); padding: 0; border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--surface); color: var(--ink); box-shadow: var(--shadow-pop); overflow: hidden; }
+.md-reader[open] { display: flex; flex-direction: column; }
+.md-reader::backdrop { background: rgba(0, 0, 0, .45); }
+.md-reader-head { display: grid; gap: 4px; padding: 14px 18px 10px; border-bottom: 1px solid var(--line); }
+.md-reader-head .eyebrow { margin: 0; font-family: var(--font-mono); }
+.md-reader-head h2 { margin: 0; font-size: 1.15rem; }
+.md-reader-body { padding: 14px 18px 22px; overflow-y: auto; font-size: .92rem; line-height: 1.6; }
+.univ { min-width: 0; }
+.univ-meta { overflow-wrap: anywhere; }
+.vgeo-filters select { min-width: 0; width: 100%; }
+/* a regra global img/svg/canvas { max-width: 100% } zera o canvas do Leaflet dentro do pane (largura 0) */
+.leaflet-container canvas { max-width: none !important; max-height: none !important; }
